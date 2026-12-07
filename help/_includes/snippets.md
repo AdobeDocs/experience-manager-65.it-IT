@@ -10,7 +10,7 @@ ht-degree: 91%
 
 >[!IMPORTANT]
 >
->L&#39;editor SPA [ è stato dichiarato obsoleto per i nuovi progetti.](/help/sites-developing/spa-editor-deprecation.md) Continua a essere supportato da Adobe per i progetti esistenti, ma non dovrebbe essere utilizzato per i nuovi progetti. Gli editor preferiti per la gestione dei contenuti headless in AEM sono ora i seguenti:
+>L&#39;editor SPA [&#x200B; è stato dichiarato obsoleto per i nuovi progetti.](/help/sites-developing/spa-editor-deprecation.md) Continua a essere supportato da Adobe per i progetti esistenti, ma non dovrebbe essere utilizzato per i nuovi progetti. Gli editor preferiti per la gestione dei contenuti headless in AEM sono ora i seguenti:
 >
 >* [Editor universale](/help/sites-developing/universal-editor/introduction.md) per la modifica visiva di contenuti headless.
 >* [Editor frammenti di contenuto](/help/sites-developing/universal-editor/introduction.md) per la modifica di contenuti headless basata su modulo.
