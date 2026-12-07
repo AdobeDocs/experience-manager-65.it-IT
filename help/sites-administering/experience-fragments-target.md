@@ -57,7 +57,7 @@ I Frammenti di esperienza AEM possono essere esportati nell’area di lavoro pre
 >Per ulteriori informazioni, consulta:
 >
 >* [Sviluppo Adobe Target](https://developers.adobetarget.com/)
->* [Componenti core: Frammenti di esperienza](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/wcm-components/experience-fragment.html)
+>* [Componenti core: Frammenti di esperienza](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/wcm-components/experience-fragment.html?lang=it)
 >
 
 ## Prerequisiti {#prerequisites}
@@ -109,7 +109,7 @@ Le opzioni richieste possono essere selezionate in **Proprietà pagina** della c
    >
    >Consulta il componente core:
    >
-   >[Componenti core: Frammenti di esperienza](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/wcm-components/experience-fragment.html)
+   >[Componenti core: Frammenti di esperienza](https://experienceleague.adobe.com/docs/experience-manager-core-components/using/wcm-components/experience-fragment.html?lang=it)
 
    Sotto **Adobe Target** seleziona:
 
