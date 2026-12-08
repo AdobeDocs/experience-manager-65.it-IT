@@ -19,9 +19,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 751e1826ed53df7522418e50a206f0fe622256a4
+source-git-commit: 49b72521720b6beccad9988379f154ee8074257e
 workflow-type: tm+mt
-source-wordcount: '3546'
+source-wordcount: '3617'
 ht-degree: 42%
 ---
 # Gestione dei progetti di traduzione{#managing-translation-projects}
@@ -99,11 +99,11 @@ Dopo aver tradotto, puoi [rivedere la traduzione](#reviewing-and-promoting-updat
 
    ![chlimage_1-241](assets/chlimage_1-241.png)
 
-1. Seleziona Copie per lingua, quindi seleziona le copie per lingua per le quali stai traducendo le pagine sorgente.
+1. Copie per lingua di Select, quindi selezionare le copie per lingua per le quali si stanno traducendo le pagine sorgente.
 1. Fai clic su Crea e traduci, quindi configura il processo di traduzione:
 
    * Utilizza il menu a discesa Lingue per selezionare una copia per lingua per cui desideri tradurre. Seleziona le lingue aggiuntive come richiesto. Le lingue visualizzate nell’elenco corrispondono alle [directory principali della lingua create](/help/sites-administering/tc-prep.md#creating-a-language-root).
-   * Per tradurre la pagina selezionata e tutte le pagine figlie, seleziona Seleziona tutte le sottopagine. Per tradurre solo la pagina selezionata, deseleziona l’opzione.
+   * Per tradurre la pagina selezionata e tutte le pagine figlie, seleziona Tutte le sottopagine di Select. Per tradurre solo la pagina selezionata, deseleziona l’opzione.
    * Per Progetto, seleziona Crea nuovo progetto di traduzione.
    * Digita un nome per il progetto.
 
@@ -121,10 +121,10 @@ Dopo aver tradotto, puoi [rivedere la traduzione](#reviewing-and-promoting-updat
 
    ![chlimage_1-243](assets/chlimage_1-243.png)
 
-1. Seleziona Copie per lingua, quindi seleziona le copie per lingua per le quali stai traducendo le pagine sorgente.
+1. Copie per lingua di Select, quindi selezionare le copie per lingua per le quali si stanno traducendo le pagine sorgente.
 1. Fai clic su Aggiorna copie per lingua quindi configura il processo di traduzione:
 
-   * Per tradurre la pagina selezionata e tutte le pagine figlie, seleziona Seleziona tutte le sottopagine. Per tradurre solo la pagina selezionata, deseleziona l’opzione.
+   * Per tradurre la pagina selezionata e tutte le pagine figlie, seleziona Tutte le sottopagine di Select. Per tradurre solo la pagina selezionata, deseleziona l’opzione.
    * Per Progetto, seleziona Crea nuovo progetto di traduzione.
    * Digita un nome per il progetto.
 
@@ -148,15 +148,15 @@ Come per la creazione di un progetto, quando si aggiungono pagine, se necessario
 
    ![chlimage_1-245](assets/chlimage_1-245.png)
 
-1. Seleziona Copie per lingua, quindi seleziona le copie per lingua per le quali stai traducendo le pagine sorgente.
+1. Copie per lingua di Select, quindi selezionare le copie per lingua per le quali si stanno traducendo le pagine sorgente.
 
    ![chlimage_1-35](assets/chlimage_1-35.jpeg)
 
 1. Fai clic su Aggiorna copie per lingua quindi configura le proprietà:
 
-   * Per tradurre la pagina selezionata e tutte le pagine figlie, seleziona Seleziona tutte le sottopagine. Per tradurre solo la pagina selezionata, deseleziona l’opzione.
+   * Per tradurre la pagina selezionata e tutte le pagine figlie, seleziona Tutte le sottopagine di Select. Per tradurre solo la pagina selezionata, deseleziona l’opzione.
    * Per Progetto, seleziona Aggiungi a progetto di traduzione esistente.
-   * Seleziona il progetto.
+   * Select il progetto.
 
    >[!NOTE]
    >
@@ -178,7 +178,7 @@ Puoi aggiungere pagine, risorse, tag o dizionari i18n al processo di traduzione 
 
    ![chlimage_1-247](assets/chlimage_1-247.png)
 
-1. Seleziona l’elemento più in alto del ramo da aggiungere, quindi fai clic sull’icona del segno di spunta. Puoi effettuare una selezione multipla.
+1. Select l’elemento più in alto del ramo che desideri aggiungere, quindi fai clic sull’icona del segno di spunta. Puoi effettuare una selezione multipla.
 
    ![chlimage_1-248](assets/chlimage_1-248.png)
 
@@ -187,6 +187,12 @@ Puoi aggiungere pagine, risorse, tag o dizionari i18n al processo di traduzione 
    ![chlimage_1-249](assets/chlimage_1-249.png)
 
 Le pagine e/o le risorse vengono aggiunte al processo di traduzione.
+
+>[!TIP]
+>
+>Questo metodo aggiunge al progetto le pagine/risorse e i relativi elementi secondari. Per aggiungere una pagina senza le relative pagine figlie nella gerarchia dei contenuti, seleziona **Risorsa/Pagina (senza pagine figlie)**.
+>
+>Questa opzione non esclude necessariamente le risorse di riferimento. Quando crei una copia per lingua, le risorse di riferimento e i frammenti di esperienza possono ancora essere inclusi nel processo di traduzione. Di conseguenza, il numero di pagine e risorse può superare il numero di pagine selezionate.
 
 ## Aggiunta di dizionari i18n a un processo di traduzione {#adding-i-n-dictionaries-to-a-translation-job}
 
@@ -228,7 +234,7 @@ Puoi aggiungere pagine, risorse, tag o dizionari i18n al processo di traduzione 
 
    ![chlimage_1-255](assets/chlimage_1-255.png)
 
-1. Selezionare i tag che si desidera aggiungere e quindi fare clic sull&#39;icona del segno di spunta. Puoi effettuare una selezione multipla.
+1. Select i tag da aggiungere, quindi fare clic sull&#39;icona del segno di spunta. Puoi effettuare una selezione multipla.
 
    ![chlimage_1-256](assets/chlimage_1-256.png)
 
@@ -369,7 +375,7 @@ Quando il contenuto viene tradotto per una copia per lingua esistente, rivedi le
 
 ![chlimage_1-269](assets/chlimage_1-269.png)
 
-1. Seleziona la pagina nel master lingua, fai clic su Riferimenti, quindi su Copie per lingua.
+1. Select la pagina nel master lingua, fai clic su Riferimenti, quindi su Copie per lingua.
 1. Fai clic sulla copia per lingua da rivedere.
 
    ![chlimage_1-270](assets/chlimage_1-270.png)
@@ -389,7 +395,7 @@ Per confrontare le copie per lingua con la lingua master:
 1. Nella console **Sites**, passa alla copia per lingua che desideri confrontare.
 1. Apri il pannello **[Riferimenti](/help/sites-authoring/basic-handling.md#references)**.
 1. Sotto l’intestazione **Copie** seleziona **Copie per lingua.**
-1. Seleziona la specifica copia per lingua e fai clic su **Confronta con &#x200B;** principaleo **Confronta con precedente &#x200B;** se applicabile.
+1. Select la copia per lingua specifica e puoi fare clic su **Confronta con &#x200B;** principaleo **Confronta con precedente &#x200B;** se applicabile.
 
    ![chlimage_1-37](assets/chlimage_1-37.jpeg)
 
@@ -416,13 +422,13 @@ Compila la copia per lingua in modo che contenga il contenuto del master lingua 
 
    ![chlimage_1-273](assets/chlimage_1-273.png)
 
-1. Seleziona Copie per lingua, quindi seleziona le copie per lingua che desideri compilare.
+1. Copie per lingua di Select, quindi seleziona le copie per lingua che desideri compilare.
 
    ![chlimage_1-38](assets/chlimage_1-38.jpeg)
 
 1. Fai clic su Aggiorna copie per lingua per visualizzare gli strumenti di traduzione e configurare le proprietà:
 
-   * Selezionare l&#39;opzione Seleziona tutte le sottopagine.
+   * Select l’opzione Select All Sub-pages (Tutte le sottopagine).
    * Per Progetto, seleziona Crea solo struttura.
 
    ![chlimage_1-39](assets/chlimage_1-39.jpeg)
@@ -434,11 +440,11 @@ Compila la copia per lingua in modo che contenga il contenuto del master lingua 
 Se una pagina di origine già tradotta deve essere [rinominata o spostata](/help/sites-authoring/managing-pages.md#moving-or-renaming-a-page), la traduzione della pagina verrà ripetuta dopo lo spostamento e verrà creata una copia per lingua basata sul nuovo nome/percorso della pagina. La copia per lingua precedente basata sul nome/posizione precedente è ancora presente. Per evitare questo problema, è possibile utilizzare la funzionalità di aggiornamento della copia per lingua dopo lo spostamento:
 
 1. Sposta una pagina contenente una copia per lingua.
-1. Seleziona la directory principale della copia lingua.
+1. Select la directory principale della copia lingua.
 1. Apri il pannello **Riferimenti**.
-1. Seleziona **Copie per lingua**.
-1. Seleziona le lingue di destinazione da aggiornare.
-1. Selezionare **Aggiorna copie per lingua**.
+1. **Copie per lingua** di Select.
+1. Select le lingue di destinazione da aggiornare.
+1. **Aggiorna copie per lingua di Select**.
 
    ![aggiorna-copie-lingua](assets/translation-move-to.png)
 
@@ -465,10 +471,10 @@ Quando crei manualmente un progetto di traduzione, devi fornire valori per le se
 * **Nome:** Nome progetto.
 * **Lingua Source:** lingua del contenuto di origine.
 * **Lingua di destinazione:** lingua in cui il contenuto viene tradotto.
-* **Metodo di traduzione:** Selezionare Traduzione umana per indicare che la traduzione deve essere eseguita manualmente.
+* **Metodo di traduzione:** Select Human Translation per indicare che la traduzione deve essere eseguita manualmente.
 
 1. Sulla barra degli strumenti della console Progetti, fai clic su Crea.
-1. Seleziona il modello Progetto di traduzione e fai clic su Avanti.
+1. Select il modello Progetto di traduzione e quindi fai clic su Avanti.
 1. Immetti i valori per le proprietà Base.
 1. Fai clic su Avanzate e fornisci i valori per le proprietà relative alla traduzione.
 1. Fai clic su crea. Nella casella di conferma, fai clic su Fine per tornare alla console Progetti, oppure fai clic su Apri progetto per aprire e iniziare a gestire il progetto.
