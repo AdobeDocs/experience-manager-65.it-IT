@@ -38,7 +38,7 @@ ht-degree: 2%
 
 | Versione | Collegamento articolo |
 | -------- | ---------------------------- |
-| AEM as a Cloud Service | [Fai clic qui](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/add-rules-and-use-expressions-in-an-adaptive-form/rule-editor.html?lang=it) |
+| AEM as a Cloud Service | [Fai clic qui](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/adaptive-forms-authoring/authoring-adaptive-forms-foundation-components/add-rules-and-use-expressions-in-an-adaptive-form/rule-editor.html) |
 | AEM 6.5 | Questo articolo |
 
 ## Panoramica {#overview}
@@ -356,10 +356,10 @@ Per creare una funzione personalizzata, vedere [funzioni personalizzate nell&#39
 
 Per definire una regola basata su un modello dati modulo:
 
-1. Selezionare **Output servizio** dall&#39;elenco a discesa.
-1. Seleziona l’oggetto modello dati.
-1. Selezionare una proprietà oggetto modello dati dall&#39;elenco a discesa **Valore visualizzato**. Il numero di caselle di controllo nel modulo adattivo è derivato dal numero di istanze definite per tale proprietà nel database.
-1. Selezionare una proprietà dell&#39;oggetto modello dati dall&#39;elenco a discesa **Salva valore**.
+1. Output del servizio **Select** dall&#39;elenco a discesa.
+1. Select l’oggetto modello dati.
+1. Select una proprietà oggetto modello dati dall&#39;elenco a discesa **Valore visualizzato**. Il numero di caselle di controllo nel modulo adattivo è derivato dal numero di istanze definite per tale proprietà nel database.
+1. Select una proprietà dell&#39;oggetto modello dati dall&#39;elenco a discesa **Valore salvataggio**.
 
 ![Opzioni set FDM](assets/fdm_set_options_new.png)
 
@@ -370,13 +370,13 @@ L’editor di regole fornisce un’interfaccia utente completa ma semplice per s
 Per avviare l’interfaccia utente dell’editor di regole:
 
 1. Apri un modulo adattivo in modalità di authoring.
-1. Selezionare l&#39;oggetto modulo per il quale si desidera scrivere una regola e nella barra degli strumenti del componente selezionare ![edit-rules](assets/edit-rules.png). Viene visualizzata l’interfaccia utente dell’editor di regole.
+1. Select l&#39;oggetto modulo per il quale si desidera scrivere una regola e nella barra degli strumenti del componente selezionare ![edit-rules](assets/edit-rules.png). Viene visualizzata l’interfaccia utente dell’editor di regole.
 
    ![create-rules](assets/create-rules.png)
 
    Tutte le regole esistenti sugli oggetti modulo selezionati sono elencate in questa visualizzazione. Per informazioni sulla gestione delle regole esistenti, vedere [Gestire le regole](#manage-rules).
 
-1. Seleziona **[!UICONTROL Crea]** per scrivere una nuova regola. L’editor visivo dell’interfaccia utente dell’editor di regole si apre per impostazione predefinita quando si avvia l’editor di regole la prima volta.
+1. Select **[!UICONTROL Crea]** per scrivere una nuova regola. L’editor visivo dell’interfaccia utente dell’editor di regole si apre per impostazione predefinita quando si avvia l’editor di regole la prima volta.
 
    ![Interfaccia utente editor regole](assets/rule-editor-ui.png)
 
@@ -453,7 +453,7 @@ Per scrivere le regole, effettua le seguenti operazioni:
 
 1. Innanzitutto, scrivi la regola per controllare la visibilità del campo Stipendio coniuge in base all’opzione selezionata dall’utente per il pulsante di opzione Stato civile.
 
-   Apri il modulo di richiesta di prestito in modalità di creazione. Selezionare il componente **Stato civile** e selezionare ![edit-rules](assets/edit-rules.png). Quindi, seleziona **[!UICONTROL Crea]** per avviare l&#39;editor di regole.
+   Apri il modulo di richiesta di prestito in modalità di creazione. Select il componente **Stato civile** e seleziona ![modifica-regole](assets/edit-rules.png). Quindi, seleziona **[!UICONTROL Crea]** per avviare l&#39;editor di regole.
 
    ![write-rules-visual-editor-1](assets/write-rules-visual-editor-1.png)
 
@@ -461,7 +461,7 @@ Per scrivere le regole, effettua le seguenti operazioni:
 
    Sebbene non sia possibile modificare l&#39;oggetto selezionato, è possibile utilizzare l&#39;elenco a discesa delle regole, come illustrato di seguito, per selezionare un altro tipo di regola. Se desideri creare una regola su un altro oggetto, seleziona Annulla per uscire dall’editor di regole e riavviarlo dall’oggetto modulo desiderato.
 
-1. Seleziona l&#39;elenco a discesa **[!UICONTROL Seleziona stato]** e seleziona **[!UICONTROL è uguale a]**. Viene visualizzato il campo **[!UICONTROL Enter a String]**.
+1. Il menu a discesa Select **[!UICONTROL Select State]** e la selezione di **[!UICONTROL è uguale a]**. Viene visualizzato il campo **[!UICONTROL Enter a String]**.
 
    ![write-rules-visual-editor-2](assets/write-rules-visual-editor-2.png)
 
@@ -475,7 +475,7 @@ Per scrivere le regole, effettua le seguenti operazioni:
 
    La condizione è stata definita come `When Marital Status is equal to Married`. Quindi, definisci l’azione da eseguire se questa condizione è True.
 
-1. Nell&#39;istruzione Then, selezionare **[!UICONTROL Show]** dal menu a discesa **[!UICONTROL Select Action]**.
+1. Nell&#39;istruzione Then, selezionare **[!UICONTROL Show]** dal menu a discesa **[!UICONTROL Azione Select]**.
 
    ![write-rules-visual-editor-5](assets/write-rules-visual-editor-5.png)
 
@@ -503,7 +503,7 @@ Per scrivere le regole, effettua le seguenti operazioni:
 
    In modalità creazione, seleziona il campo **[!UICONTROL Idoneità prestito]** e seleziona ![modifica-regole](assets/edit-rules.png). Quindi, seleziona **[!UICONTROL Crea]** per avviare l&#39;editor di regole.
 
-1. Selezionare **[!UICONTROL Imposta valore di]** regola dal menu a discesa delle regole.
+1. Select **[!UICONTROL Imposta il valore di]** regola dal menu a discesa delle regole.
 
    ![write-rules-visual-editor-10](assets/write-rules-visual-editor-10.png)
 
@@ -513,11 +513,11 @@ Per scrivere le regole, effettua le seguenti operazioni:
 
 1. Nel campo espressione:
 
-   * Seleziona o trascina dalla scheda Oggetto Forms il campo **Stipendio** nel primo campo **Rilascia oggetto o seleziona qui**.
+   * Select o trascinate dalla scheda Oggetto Forms il campo **Stipendio** nel primo campo **Rilascia oggetto o seleziona qui**.
 
-   * Seleziona **Plus** dal campo **Seleziona operatore**.
+   * Select **Plus** dal campo **Operatore Select**.
 
-   * Seleziona o trascina dalla scheda Oggetto Forms il campo **Stipendio coniuge** nell&#39;altro campo **Rilascia oggetto o seleziona qui**.
+   * Select o trascinate dalla scheda Oggetto Forms il campo **Stipendio coniuge** nell&#39;altro campo **Rilascia oggetto o seleziona qui**.
 
    ![write-rules-visual-editor-12](assets/write-rules-visual-editor-12.png)
 
@@ -531,21 +531,21 @@ Per scrivere le regole, effettua le seguenti operazioni:
 
    >[!NOTE]
    >
-   >È possibile creare espressioni complesse utilizzando componenti, funzioni, espressioni matematiche e valori di proprietà dal campo Seleziona opzione.
+   >È possibile creare espressioni complesse utilizzando componenti, funzioni, espressioni matematiche e valori di proprietà dal campo Opzione Select.
 
    Quindi, crea una condizione, che quando restituisce True, l’espressione viene eseguita.
 
-1. Selezionare **Aggiungi condizione** per aggiungere un&#39;istruzione When.
+1. Select **Aggiungi condizione** per aggiungere un&#39;istruzione When.
 
    ![write-rules-visual-editor-15](assets/write-rules-visual-editor-15.png)
 
    Nell&#39;istruzione When:
 
-   * Seleziona o trascina dalla scheda Oggetto Forms il campo **Stato civile** nel primo campo **Rilascia oggetto o seleziona qui**.
+   * Select o trascinate dalla scheda Oggetto Forms il campo **Stato civile** nel primo campo **Rilascia oggetto o seleziona qui**.
 
-   * Seleziona i **s uguale a** dal campo **Seleziona operatore**.
+   * Select i **s uguale a** dal campo **Operatore Select**.
 
-   * Seleziona Stringa nell&#39;altro **Rilascia l&#39;oggetto o seleziona qui** campo e specifica **Sposato** nel campo **Immetti una stringa**.
+   * Stringa Select nell&#39;altro **Rilasciare l&#39;oggetto o selezionare qui** campo e specificare **Sposato** nel campo **Immettere una stringa**.
 
    La regola viene infine visualizzata come segue nell’editor di regole.  ![write-rules-visual-editor-16](assets/write-rules-visual-editor-16.png)
 
@@ -770,7 +770,7 @@ Puoi eseguire le seguenti azioni sulle regole:
 * **Riordina**: tutte le nuove regole create sono sovrapposte nella parte inferiore dell&#39;elenco di regole. Le regole vengono eseguite dall&#39;alto verso il basso. La regola nella parte superiore viene eseguita per prima seguita da altre regole dello stesso tipo. Ad esempio, se le regole When, Show, Enable e When si trovano rispettivamente nella prima, seconda, terza e quarta posizione dall&#39;alto, la regola When nella parte superiore viene eseguita per prima seguita dalla regola When nella quarta posizione. Quindi, vengono eseguite le regole Mostra e Abilita.
 È possibile modificare l&#39;ordine di una regola toccando ![sort-rules](assets/sort-rules.png) o trascinandola nell&#39;ordine desiderato nell&#39;elenco.
 
-* **Modifica**: per modificare una regola, selezionare la casella di controllo accanto al titolo della regola. Vengono visualizzate ulteriori opzioni per modificare ed eliminare la regola. Seleziona **Modifica** per aprire la regola selezionata nell&#39;editor di regole in modalità visiva o editor di codice, a seconda della modalità utilizzata per creare la regola.
+* **Modifica**: per modificare una regola, selezionare la casella di controllo accanto al titolo della regola. Vengono visualizzate ulteriori opzioni per modificare ed eliminare la regola. Select **Modifica** per aprire la regola selezionata nell&#39;editor di regole in modalità editor di codice o visivo a seconda della modalità utilizzata per creare la regola.
 
 * **Elimina**: per eliminare una regola, selezionarla e selezionare **Elimina**.
 
@@ -784,17 +784,17 @@ Per risparmiare tempo, puoi copiare e incollare una regola da un campo ad altri 
 
 Per copiare e incollare le regole, effettuare le seguenti operazioni:
 
-1. Selezionare l&#39;oggetto modulo da cui si desidera copiare una regola e nella barra degli strumenti del componente selezionare ![editrule](assets/editrule.png). Viene visualizzata l’interfaccia utente dell’editor di regole con l’oggetto modulo selezionato e le regole esistenti.
+1. Select l&#39;oggetto modulo da cui si desidera copiare una regola e nella barra degli strumenti del componente selezionare ![editrule](assets/editrule.png). Viene visualizzata l’interfaccia utente dell’editor di regole con l’oggetto modulo selezionato e le regole esistenti.
 
    ![copyrule](assets/copyrule.png)
 
    Per informazioni sulla gestione delle regole esistenti, vedere [Gestire le regole](#manage-rules).
 
-1. Selezionare la casella di controllo accanto al titolo della regola. Vengono visualizzate ulteriori opzioni per gestire la regola. Seleziona **Copia**.
+1. Select la casella di controllo accanto al titolo della regola. Vengono visualizzate ulteriori opzioni per gestire la regola. Seleziona **Copia**.
 
    ![copyrule2](assets/copyrule2.png)
 
-1. Selezionare un altro oggetto modulo in cui incollare la regola e selezionare **Incolla**. Inoltre, puoi modificare la regola per apportarvi modifiche.
+1. Select un altro oggetto modulo in cui si desidera incollare la regola e selezionare **Incolla**. Inoltre, puoi modificare la regola per apportarvi modifiche.
 
    >[!NOTE]
    >
@@ -810,7 +810,7 @@ Di seguito è riportato un esempio di regola nidificata che visualizza un messag
 
 ![espressione complessa](assets/complexexpression.png)
 
-Puoi anche trascinare le condizioni all’interno di una regola per modificarla. Seleziona e passa il puntatore del mouse sull&#39;handle ( ![handle](assets/handle.png)) prima di una condizione. Una volta che il puntatore si trasforma nel simbolo della mano, come illustrato di seguito, trascinare e rilasciare la condizione in qualsiasi punto della regola. La struttura della regola cambia.
+Puoi anche trascinare le condizioni all’interno di una regola per modificarla. Select e passa il puntatore sull&#39;handle ( ![handle](assets/handle.png)) prima di una condizione. Una volta che il puntatore si trasforma nel simbolo della mano, come illustrato di seguito, trascinare e rilasciare la condizione in qualsiasi punto della regola. La struttura della regola cambia.
 
 ![trascinamento della selezione](assets/drag-and-drop.png)
 

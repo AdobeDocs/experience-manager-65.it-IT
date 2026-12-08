@@ -98,7 +98,7 @@ Per ulteriori informazioni sui calendari aziendali, tra cui le modalità di mapp
 
 Limitare il nome a meno di 53 caratteri. Un nome più breve consente di evitare problemi durante la visualizzazione della chiave del calendario aziendale nelle pagine Gestione processi della console di amministrazione.
 
-**ID utente:** (obbligatorio) ID utente utilizzato dall’utente per accedere. L’ID utente non distingue tra maiuscole e minuscole e deve essere univoco in tutto il dominio.
+**ID utente:** (obbligatorio) ID utente utilizzato dall’utente per accedere. L’ID utente non è soggetto a distinzione maiuscole/minuscole e deve essere univoco in tutto il dominio.
 
 Nei domini enterprise, utilizzare un attributo non DN come ID utente, in quanto il DN di un utente può cambiare se si sposta in un’altra parte dell’organizzazione. Questa impostazione dipende dal server delle directory. Il valore è `objectGUID` per Active Directory 2003, `nsuniqueID` per Sun™ One e `guid` per eDirectory.
 
@@ -183,7 +183,7 @@ Se un utente senza le autorizzazioni AEM Forms e CQ richieste tenta di accedere 
 * Soluzione di gestione della corrispondenza
 * Area di lavoro di AEM Forms
 
-  ***nota &#x200B;**: Flex Workspace è obsoleto per la versione di AEM Forms.*
+  ***nota **: Flex Workspace è obsoleto per la versione di AEM Forms.*
 
 * Gestione moduli
 * Rapporti sui processi

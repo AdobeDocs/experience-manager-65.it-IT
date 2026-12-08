@@ -515,7 +515,7 @@ SocialEvent `topic` = com/adobe/cq/social/qna
 | POST | il membro crea una domanda di controllo qualità |
 | AGGIUNGI | il membro crea una risposta QnA |
 | AGGIORNA | domanda o risposta QnA del membro modificata |
-| SELEZIONA | risposta del membro selezionata |
+| SELECT | risposta del membro selezionata |
 | DESELEZIONA | la risposta del membro è deselezionata |
 | ELIMINA | la domanda o la risposta QnA del membro viene eliminata |
 
@@ -595,25 +595,25 @@ Se la funzione non funziona come previsto, assicurati che i dati siano stati imm
 
   * **Nome**: `badgingRules`
   * **Tipo**: `String`
-  * Seleziona **Più**
-  * Seleziona **Aggiungi**
+  * Select **Multi**
+  * Select **Aggiungi**
   * Immetti `/libs/settings/community/badging/rules/forums-badging`
-  * Seleziona **+**
+  * Select **+**
   * Immetti `/libs/settings/community/badging/rules/comments-badging`
-  * Seleziona **OK**
+  * Select **OK**
 
 * Aggiungere la proprietà scoringRules:
 
   * **Nome**: `scoringRules`
   * **Tipo**: `String`
-  * Seleziona **Più**
-  * Seleziona **Aggiungi**
+  * Select **Multi**
+  * Select **Aggiungi**
   * Immetti `/libs/settings/community/scoring/rules/forums-scoring`
-  * Seleziona **+**
+  * Select **+**
   * Immetti `/libs/settings/community/scoring/rules/comments-scoring`
-  * Seleziona **OK**
+  * Select **OK**
 
-* Seleziona **Salva tutto**.
+* Select **Salva tutto**.
 
 ![test-scoring-badging](assets/test-scoring-badging.png)
 
@@ -643,7 +643,7 @@ Infine,
 
   * Esci e accedi come membro diverso della community (ad esempio: aaron.mcdonald@mailinator.com/password).
 
-* Selezionare il forum.
+* Select il forum.
 
 Questo dovrebbe far sì che il membro della community riceva un distintivo in bronzo visibile con il suo post sul forum, poiché la prima soglia della regola di assegnazione del badge ai forum è un punteggio di 1.
 

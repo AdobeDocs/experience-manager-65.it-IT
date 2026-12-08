@@ -171,7 +171,7 @@ Per visualizzare i riferimenti di pagina:
 
    ![schermata_shot_2012-02-16at83127pm](assets/screen_shot_2012-02-16at83127pm.png)
 
-1. Seleziona **Mostra riferimenti...** AEM apre la finestra Riferimenti e visualizza le pagine che si riferiscono alla pagina selezionata, inclusi i relativi percorsi.
+1. Select **Mostra riferimenti...** AEM apre la finestra Riferimenti e visualizza le pagine che fanno riferimento alla pagina selezionata, inclusi i relativi percorsi.
 
    ![schermata_shot_2012-02-16at83311pm](assets/screen_shot_2012-02-16at83311pm.png)
 

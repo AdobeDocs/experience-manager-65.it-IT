@@ -89,7 +89,7 @@ Quando MySQL Workbench viene avviato per la prima volta, a meno che non sia già
 
 ### Nuove impostazioni di connessione {#new-connection-settings}
 
-1. Selezionare l&#39;icona `+` a destra di `MySQL Connections`.
+1. Select l&#39;icona `+` a destra di `MySQL Connections`.
 1. Nella finestra di dialogo `Setup New Connection`, immetti i valori appropriati per la tua piattaforma
 
    A scopo dimostrativo, con l’istanza AEM di authoring e MySQL sullo stesso server:
@@ -101,7 +101,7 @@ Quando MySQL Workbench viene avviato per la prima volta, a meno che non sia già
    * Password: `no password by default`
    * Schema predefinito: `leave blank`
 
-1. Selezionare `Test Connection` per verificare la connessione al servizio MySQL in esecuzione
+1. Select `Test Connection` per verificare la connessione al servizio MySQL in esecuzione
 
 **Note**:
 
@@ -126,17 +126,17 @@ Lo script SQL viene ottenuto dal repository di AEM:
 
    * Ad esempio, [http://localhost:4502/crx/de](http://localhost:4502/crx/de)
 
-1. Seleziona la cartella /libs/social/config/datastore/dsrp/schema
+1. Select la cartella /libs/social/config/datastore/dsrp/schema
 1. Scarica `init-schema.sql`
 
    ![database-schema-crxde](assets/database-schema-crxde.png)
 
 Un metodo per scaricare lo schema è:
 
-* Selezionare il nodo `jcr:content` per il file SQL
+* Select il nodo `jcr:content` per il file sql
 * Nota che il valore della proprietà `jcr:data` è un collegamento di visualizzazione
 
-* Selezionare il collegamento di visualizzazione per salvare i dati in un file locale
+* Select il collegamento di visualizzazione per salvare i dati in un file locale
 
 ### Creare il database DSRP {#create-the-dsrp-database}
 
@@ -149,7 +149,7 @@ Se il nome del database viene modificato nello script, assicurarsi di modificarl
 Nel workbench MySQL
 
 * Dal menu a discesa File, selezionare l&#39;opzione **[!UICONTROL Apri script SQL]**
-* Seleziona lo script `init_schema.sql` scaricato
+* Select lo script `init_schema.sql` scaricato
 
 ![select-sql-script](assets/select-sql-script.png)
 
@@ -169,7 +169,7 @@ Una volta eseguito lo script, è necessario aggiornare la sezione `SCHEMAS` di `
 
 ## Configura connessione JDBC {#configure-jdbc-connection}
 
-La configurazione OSGi per il pool di connessioni JDBC Day Commons **&#x200B;**&#x200B;configura il driver JDBC MySQL.
+La configurazione OSGi per il pool di connessioni JDBC Day Commons **** configura il driver JDBC MySQL.
 
 Tutte le istanze AEM di pubblicazione e creazione devono puntare allo stesso server MySQL.
 
@@ -182,7 +182,7 @@ Quando MySQL viene eseguito su un server diverso da AEM, è necessario specifica
   * Ad esempio, [http://localhost:4502/system/console/configMgr](http://localhost:4502/system/console/configMgr)
 
 * Individua `Day Commons JDBC Connections Pool`
-* Selezionare l&#39;icona `+` per creare una configurazione di connessione.
+* Select l&#39;icona `+` per creare una configurazione di connessione.
 
   ![configure-jdbc-connection](assets/configure-jdbc-connection.png)
 
