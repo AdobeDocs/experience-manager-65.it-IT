@@ -88,7 +88,7 @@ Queste impostazioni configurano la protezione della password:
 
 **Richiedi una password per aprire il documento:** abilita le opzioni della password.
 
-**Password di apertura del documento:** impedisce agli utenti di aprire il documento a meno che non digitino la password da te specificata. Le password distinguono tra maiuscole e minuscole. Acrobat utilizza il metodo RC4 di protezione di RSA Security Inc. per proteggere i documenti PDF tramite password. Se desideri limitare la stampa e la modifica, aggiungi una password di apertura documento per migliorare la protezione.
+**Password di apertura del documento:** impedisce agli utenti di aprire il documento a meno che non digitino la password da te specificata. Le password sono soggette a distinzione maiuscole/minuscole. Acrobat utilizza il metodo RC4 di protezione di RSA Security Inc. per proteggere i documenti PDF tramite password. Se desideri limitare la stampa e la modifica, aggiungi una password di apertura documento per migliorare la protezione.
 
 **Ripeti password di apertura documento:** verifica che la password di apertura del documento sia corretta.
 

@@ -71,7 +71,7 @@ Utilizzando il filtro percorso risorsa, puoi limitare i risultati della ricerca 
 
 ### Modifica risorsa {#asset-modification}
 
-Seleziona una delle seguenti opzioni per eseguire ricerche in tutte le risorse modificate in un determinato periodo di tempo.
+Select: una delle opzioni seguenti per eseguire ricerche in tutte le risorse modificate in un determinato periodo di tempo.
 
 | **Opzione** | **Descrizione** |
 |---|---|
