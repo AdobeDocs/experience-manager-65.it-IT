@@ -35,7 +35,7 @@ ht-degree: 14%
 | Versione | 6.5.25.0 |
 | Tipo | Versione del Service Pack |
 | Data | 10 giugno 2026 |
-| URL di download | [Ultime versioni di AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html) |
+| URL di download | [Ultime versioni di AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it) |
 
 >[!NOTE]
 >
@@ -72,7 +72,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. Backup dell&#39;ambiente esistente
 
-1. Eseguire il backup del repository [Adobe CRX, dello schema del database e di GDS (Global Document Storage)](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
+1. Eseguire il backup del repository [Adobe CRX, dello schema del database e di GDS (Global Document Storage)](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 1. Esegui il backup della cartella &lt;*AEM_forms_root*>/deploy.
 
 >[!NOTE]
@@ -203,7 +203,7 @@ Per installare automaticamente il service pack [!DNL ExperienceManager] è possi
 * Inserire il pacchetto nella cartella `../crx-quickstart/install` quando il server è disponibile online.
 Il pacchetto viene installato automaticamente.
 
-* Utilizza l&#39;API HTTP [da Gestione pacchetti](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager). Utilizzare `cmd=install&recursive=true` per installare i pacchetti nidificati.
+* Utilizza l&#39;API HTTP [da Gestione pacchetti](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager). Utilizzare `cmd=install&recursive=true` per installare i pacchetti nidificati.
 
   >[!NOTE]
   >
@@ -237,7 +237,7 @@ Il pacchetto viene installato automaticamente.
 
 +++&#x200B;1. Backup dell&#39;ambiente esistente
 
-1. Esegui il backup del [repository Adobe CRX e dello schema di database](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
+1. Esegui il backup del [repository Adobe CRX e dello schema di database](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 
 >[!NOTE]
 >
@@ -268,7 +268,7 @@ Il pacchetto viene installato automaticamente.
 1. Riavvia l’istanza prima dell’installazione se l’istanza è in modalità di aggiornamento (quando l’istanza è stata aggiornata da una versione precedente). Adobe consiglia di riavviare il sistema se il tempo di attività corrente di un’istanza è elevato.
 1. Prima di eseguire l&#39;installazione, creare una copia istantanea o un nuovo backup dell&#39;istanza [!DNL Experience Manager].
 1. Scarica il service pack da [Distribuzione software](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases). <!-- UPDATE FOR EACH NEW RELEASE -->
-1. Apri Gestione pacchetti, quindi seleziona **[!UICONTROL Carica pacchetto]** per caricare il pacchetto. Per ulteriori informazioni, vedere [Gestione pacchetti](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager).
+1. Apri Gestione pacchetti, quindi seleziona **[!UICONTROL Carica pacchetto]** per caricare il pacchetto. Per ulteriori informazioni, vedere [Gestione pacchetti](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager).
 1. Select il pacchetto, quindi selezionare **[!UICONTROL Installa]**.
 
 **Installazione automatica**
@@ -276,7 +276,7 @@ Il pacchetto viene installato automaticamente.
 Per installare automaticamente il service pack [!DNL Experience Manager] è possibile utilizzare due metodi diversi.<!--  UPDATE FOR EACH NEW RELEASE -->
 
 * Inserire il pacchetto nella cartella `../crx-quickstart/install` quando il server è disponibile online. Il pacchetto viene installato automaticamente.
-* Utilizza l&#39;API HTTP [da Gestione pacchetti](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager). Utilizzare `cmd=install&recursive=true` per installare i pacchetti nidificati.
+* Utilizza l&#39;API HTTP [da Gestione pacchetti](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager). Utilizzare `cmd=install&recursive=true` per installare i pacchetti nidificati.
 
   >[!NOTE]
   >
