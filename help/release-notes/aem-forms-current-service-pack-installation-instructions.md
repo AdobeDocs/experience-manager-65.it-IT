@@ -21,10 +21,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: ed215ea94e2db8589da7734dd4533fb0e55043d4
+source-git-commit: 7d781d6f338b6f06230cf712b84080b92f600875
 workflow-type: tm+mt
-source-wordcount: '2293'
-ht-degree: 9%
+source-wordcount: '2296'
+ht-degree: 14%
 ---
 # Istruzioni di installazione di AEM 6.5 Forms Service Pack {#aem-form-patch-installation-instructions}
 
@@ -39,19 +39,19 @@ ht-degree: 9%
 
 >[!NOTE]
 >
->Per un elenco completo dei problemi risolti, consulta le ultime [note sulla versione di AEM Service Pack](https://experienceleague.adobe.com/docs/experience-manager-65/release-notes/release-notes.html?lang=it).
+>Per un elenco completo dei problemi risolti, consulta le ultime [note sulla versione di AEM Service Pack](/help/release-notes/release-notes.md).
 
 ## Cosa è incluso in Experience Manager Forms 6.5
 
-Il service pack di Adobe Experience Manager (AEM) Forms include funzioni nuove e aggiornate, quali miglioramenti chiave richiesti dai clienti, prestazioni, stabilità e sicurezza. AEM Forms rilascia i service pack a intervalli regolari per fornire funzioni e miglioramenti più recenti. A seconda dello stack di tecnologia, scegliere uno dei percorsi seguenti per scaricare e installare il service pack nell&#39;ambiente:
+Il Service Pack di Adobe Experience Manager (AEM) Forms include funzioni nuove e aggiornate, quali miglioramenti a livello di prestazioni, stabilità e sicurezza. AEM Forms rilascia Service Pack a intervalli regolari per fornire le funzioni e i miglioramenti più recenti. A seconda dello stack di tecnologia, scegliere uno dei percorsi seguenti per scaricare e installare il service pack nell&#39;ambiente:
 
-* [Scarica e installa Service Pack in un ambiente AEM Form su JEE](#download-and-install-for-jee-service-pack)
-* [Scarica e installa il Service Pack in un ambiente OSGi di AEM Form](#download-and-install-for-osgi-service-pack)
+* [Scarica e installa Service Pack per AEM Forms su JEE](#download-and-install-for-jee-service-pack)
+* [Scarica e installa Service Pack per AEM Forms su OSGi](#download-and-install-for-osgi-service-pack)
 
 >[!NOTE]
 >
-> * Adobe rilascia un programma di installazione completo ogni sei Service Pack. AEM 6.5 Forms Service Pack 18 (6.5.18.0) è l&#39;ultimo programma di installazione completo di JEE. Il programma di installazione completo supporta le nuove piattaforme, mentre il programma di installazione dei Service Pack standard include nuove funzionalità, correzioni di bug e miglioramenti generali. Se stai eseguendo una nuova installazione o stai pianificando di utilizzare il software più recente per il tuo ambiente AEM 6.5 Forms su JEE, Adobe consiglia di utilizzare il programma di installazione completo di AEM 6.5.18.0 Forms su JEE rilasciato il 31 agosto 2023 invece del programma di installazione di AEM 6.5 Forms rilasciato il 8 aprile 2019 o di AEM 6.5.12.0 Forms Installer rilasciato il 3 marzo 2022. Dopo aver utilizzato il programma di installazione completo, installare il service pack più recente.
-> * La funzionalità di AEM Forms, ad esempio Forms adattivo, disponibile in [AEM 6.5 QuickStart](https://experienceleague.adobe.com/docs/experience-manager-65/deploying/deploying/deploy.html?lang=it), è destinata esclusivamente a scopi di esplorazione e valutazione. Per l’utilizzo in produzione, è essenziale ottenere una licenza valida per AEM Forms.
+> * Adobe rilascia un programma di installazione completo ogni sei Service Pack. AEM 6.5 Forms Service Pack 18 (6.5.18.0) è l&#39;ultimo programma di installazione completo di JEE. Il programma di installazione completo supporta nuove piattaforme, mentre il programma di installazione dei Service Pack standard include nuove funzionalità, correzioni di bug e miglioramenti generali. Per le nuove installazioni o per utilizzare il software più recente per AEM 6.5 Forms su JEE, Adobe consiglia di utilizzare il programma di installazione completo di AEM 6.5.18.0 Forms su JEE invece delle versioni precedenti. Dopo aver utilizzato il programma di installazione completo, installare il service pack più recente.
+> * Le funzionalità di AEM Forms, come Forms adattivo, disponibili in [AEM 6.5 QuickStart](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/implementing/deploying/deploying/deploy), sono destinate esclusivamente alla valutazione. Per l’utilizzo in produzione, è essenziale ottenere una licenza valida per AEM Forms.
 
 <!--
 
@@ -64,7 +64,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 -->
 
-## Scaricare e installare Service Pack in un ambiente AEM Form su JEE {#download-and-install-for-jee-service-pack}
+## Scaricare e installare Service Pack per AEM Forms su JEE {#download-and-install-for-jee-service-pack}
 
 <!--
 ![JEE Installation](/help/forms/using/assets/jeeinstallation.png)
@@ -72,23 +72,23 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. Backup dell&#39;ambiente esistente
 
-1. Eseguire il backup dell&#39;[archivio CRX, dello schema di database e di GDS (Global Document Storage)](https://experienceleague.adobe.com/docs/experience-manager-65/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data.html?lang=it).
+1. Eseguire il backup del repository [Adobe CRX, dello schema del database e di GDS (Global Document Storage)](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 1. Esegui il backup della cartella &lt;*AEM_forms_root*>/deploy.
 
 >[!NOTE]
 >
-> Prima di eseguire il programma di installazione di AEM Service Pack, accertarsi di disporre dei privilegi di accesso in scrittura per la directory di installazione di AEM.
+> Prima di eseguire il programma di installazione di AEM Service Pack, verificare di disporre dei privilegi di accesso in scrittura per la directory di installazione di AEM.
 
 +++
 
 +++&#x200B;2. Scaricare il software richiesto
 
-* [AEM Forms su JEE Service Pack](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it)
+* [AEM Forms su JEE Service Pack](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)
 
 * [Servlet frammento](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq650%2Ffeaturepack%2Forg.apache.felix.http.servlet-api-1.2.0_fragment_full.jar)
 
-* [AEM Service Pack](https://experienceleague.adobe.com/docs/experience-manager-65/release-notes/release-notes.html?lang=it)
-* [Pacchetto di componenti aggiuntivi per Forms](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it)
+* [AEM Service Pack](/help/release-notes/release-notes.md)
+* [Pacchetto di componenti aggiuntivi per Forms](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)
 
 
 +++
@@ -99,7 +99,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 >[!NOTE]
 >
-> Assicurati di installare la versione ridistribuibile, anche se è installata una versione precedente, per garantire la disponibilità della versione più recente.
+> Per garantire la disponibilità della versione più recente, installare Redistributable, anche se è installata una versione precedente.
 
 +++
 
@@ -115,18 +115,18 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      * (Windows a 64 bit) `Windows_64Bit`\ `Disk1\InstData\VM`
 
    * **Linux®**
-     Passare alla directory appropriata e da una shell e digitare `./aem65_cfp_install.bin`.
+     Passare alla directory appropriata e da un tipo di shell `./aem65_cfp_install.bin`.
 
      * (Linux®) `Linux/Disk1/InstData/NoVM`
 
    Viene avviata una procedura di installazione guidata.
 
 1. Nel pannello introduttivo, fai clic su **[!UICONTROL Avanti]**.
-1. Nella schermata **Scegli cartella di installazione**, verifica che il percorso predefinito visualizzato sia corretto per l&#39;installazione esistente oppure fai clic su **[!UICONTROL Sfoglia]** per selezionare la cartella alternativa in cui è installato AEM Forms, quindi fai clic su **[!UICONTROL Avanti]**.
+1. Nella schermata **Scegli cartella di installazione**, verifica che il percorso predefinito sia corretto per l&#39;installazione esistente oppure fai clic su **[!UICONTROL Sfoglia]** per selezionare la cartella alternativa in cui è installato AEM Forms, quindi fai clic su **[!UICONTROL Avanti]**.
 1. Leggere le informazioni di riepilogo del Service Pack e fare clic su **[!UICONTROL Avanti]**.
 1. Leggi le informazioni di riepilogo di pre-installazione e fai clic su **[!UICONTROL Installa]**.
 1. Al termine dell’installazione, fai clic su **[!UICONTROL Avanti]** per applicare gli aggiornamenti della correzione rapida ai file installati.
-1. **[Solo per Windows]:** Eseguire uno dei passaggi seguenti:
+1. **[Solo per Windows]:** Effettuare una delle seguenti operazioni:
 
    * Deselezionare l&#39;opzione **Avvia Configuration Manager** prima di fare clic su **[!UICONTROL Fine]**. Eseguire **Configuration Manager** utilizzando il file **ConfigurationManager.bat** in `[aem-forms root]\configurationManager\bin`.
 
@@ -136,13 +136,13 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      >
      >* L&#39;aggiornamento o la sostituzione del file **ConfigurationManager.bat** consente di evitare l&#39;aggiornamento manuale dei file con estensione lax.
 
-1. **[Solo per Unix]:** La casella di controllo **Avvia Configuration Manager** è selezionata per impostazione predefinita. Fai clic su **[!UICONTROL Fine]** per eseguire Configuration Manager immediatamente o su **Configuration Manager** in un secondo momento, deseleziona l&#39;opzione **Avvia Configuration Manager** prima di fare clic su **[!UICONTROL Fine]**. È possibile avviare **Configuration Manager** in un secondo momento utilizzando lo script appropriato nella directory `[AEM_forms_root]/configurationManager/bin`.
+1. **[Solo per Unix]:** Il sistema seleziona la casella di controllo **Avvia Configuration Manager** per impostazione predefinita. Fai clic su **[!UICONTROL Fine]** per eseguire Configuration Manager immediatamente o su **Configuration Manager** in un secondo momento, deseleziona l&#39;opzione **Avvia Configuration Manager** prima di fare clic su **[!UICONTROL Fine]**. È possibile avviare **Configuration Manager** in un secondo momento utilizzando lo script appropriato nella directory `[AEM_forms_root]/configurationManager/bin`.
 
 1. A seconda del server applicazioni in uso, scegliere uno dei seguenti documenti e seguire le istruzioni riportate nella sezione *Configurazione e distribuzione di AEM Forms*.
 
-   * [Installazione e distribuzione di AEM Forms per JBoss®](https://www.adobe.com/go/learn_aemforms_installJBoss_65_it)
-   * [Installazione e distribuzione di AEM Forms per WebSphere®](https://www.adobe.com/go/learn_aemforms_installWebSphere_65_it)
-   * [Installazione e distribuzione di AEM Forms per WebLogic](https://www.adobe.com/go/learn_aemforms_installWebLogic_65_it)
+   * [Installazione e distribuzione di AEM Forms per JBoss®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-jboss.pdf)
+   * [Installazione e distribuzione di AEM Forms per WebSphere®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-websphere.pdf)
+   * [Installazione e distribuzione di AEM Forms per WebLogic](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-weblogic.pdf)
    * [Installazione e distribuzione di AEM Forms per il cluster JBoss®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-cluster-jboss.pdf)
    * [Installazione e distribuzione di AEM Forms per il cluster WebSphere®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-cluster-websphere.pdf)
    * [Installazione e distribuzione di AEM Forms per il cluster WebLogic](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-cluster-weblogic.pdf)
@@ -150,9 +150,9 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 >[!NOTE]
 >
->* Dopo aver installato AEM Forms nel service pack di JEE, è necessario rimuovere il pacchetto del componente aggiuntivo Forms dalla cartella `crx-repository\install` prima di riavviare l&#39;appserver. Scarica il pacchetto del componente aggiuntivo Forms più recente dal [portale di distribuzione software](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it).
->* Si consiglia di utilizzare il comando “Ctrl + C” per riavviare SDK. Il riavvio di AEM SDK utilizzando metodi alternativi, ad esempio l’arresto dei processi Java, può causare incoerenze nell’ambiente di sviluppo AEM.
->* Per [Hotfix per Mitigare le vulnerabilità del framework di primavera per AEM Forms su JEE](/help/release-notes/aem-forms-hotfix.md), durante la distribuzione in un ambiente cluster è essenziale assicurarsi che i localizzatori vengano avviati utilizzando JDK 17.
+>* Dopo aver installato il service pack di AEM Forms su JEE, è necessario rimuovere il pacchetto del componente aggiuntivo Forms dalla cartella `crx-repository\install` prima di riavviare l&#39;appserver. Scarica il pacchetto del componente aggiuntivo Forms più recente dal [portale di distribuzione software](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases).
+>* Si consiglia di utilizzare il comando &#39;Ctrl + C&#39; per arrestare SDK. Il riavvio di AEM SDK utilizzando metodi alternativi, ad esempio l’arresto dei processi Java, genera incongruenze nell’ambiente di sviluppo AEM.
+>* Per [Hotfix per Mitigare le vulnerabilità del framework di primavera per AEM Forms su JEE](/help/release-notes/aem-forms-hotfix.md), durante la distribuzione in un ambiente cluster, è essenziale assicurarsi che i localizzatori vengano avviati utilizzando JDK 17.
 
 ### Errore di convalida della topologia WebLogic {#weblogic-topology-validation}
 
@@ -182,7 +182,7 @@ Per scaricare e installare il frammento del servlet:
 
 3. Apri i bundle della console web. URL predefinito: `http://[Server]:[Port]/system/console/bundles`.
 
-4. Fai clic su Installa/Aggiorna. Scegliere il frammento scaricato, `org.apache.felix.http.servlet-api-1.2.0_fragment_full.jar`. Fai clic su **Installa** o **Aggiorna**. Attesa della stabilizzazione del server applicazioni
+4. Fai clic su Installa/Aggiorna. Scegliere il frammento scaricato, `org.apache.felix.http.servlet-api-1.2.0_fragment_full.jar`. Fai clic su **Installa** o **Aggiorna**. Per stabilizzare il server applicazioni, attendere.
 
 5. Arrestare il server applicazioni.
 
@@ -192,18 +192,18 @@ Per scaricare e installare il frammento del servlet:
 
 1. Riavvia l’istanza prima dell’installazione se l’istanza è in modalità di aggiornamento (quando l’istanza è stata aggiornata da una versione precedente). Adobe consiglia di riavviare il sistema se il tempo di attività corrente di un’istanza è elevato.
 1. Prima di eseguire l&#39;installazione, creare una copia istantanea o un nuovo backup dell&#39;istanza [!DNL Experience Manager].
-1. Scarica il service pack da [Distribuzione software](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it). <!-- UPDATE FOR EACH NEW RELEASE -->
+1. Scarica il service pack da [Distribuzione software](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases). <!-- UPDATE FOR EACH NEW RELEASE -->
 1. Apri Gestione pacchetti, quindi seleziona **[!UICONTROL Carica pacchetto]** per caricare il pacchetto. Per ulteriori informazioni, vedere [Gestione pacchetti](/help/sites-administering/package-manager.md).
-1. Selezionare il pacchetto, quindi selezionare **[!UICONTROL Installa]**.
+1. Select il pacchetto, quindi selezionare **[!UICONTROL Installa]**.
 
 **Installazione automatica**
 
-Esistono due metodi diversi che è possibile utilizzare per installare automaticamente il service pack [!DNL ExperienceManager].<!--       UPDATE FOR EACH NEW RELEASE -->
+Per installare automaticamente il service pack [!DNL ExperienceManager] è possibile utilizzare due metodi diversi.<!--       UPDATE FOR EACH NEW RELEASE -->
 
 * Inserire il pacchetto nella cartella `../crx-quickstart/install` quando il server è disponibile online.
 Il pacchetto viene installato automaticamente.
 
-* Utilizza l&#39;API HTTP [da Gestione pacchetti](https://experienceleague.adobe.com/docs/experience-manager-65/administering/contentmanagement/package-manager.html?lang=it). Utilizzare `cmd=install&recursive=true` per installare i pacchetti nidificati.
+* Utilizza l&#39;API HTTP [da Gestione pacchetti](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager). Utilizzare `cmd=install&recursive=true` per installare i pacchetti nidificati.
 
   >[!NOTE]
   >
@@ -222,13 +222,13 @@ Il pacchetto viene installato automaticamente.
 +++&#x200B;7. Installare il pacchetto del componente aggiuntivo AEM Experience Manager Forms
 
 1. Verificare di aver installato il service pack [!DNL Experience Manager].
-1. Scarica il pacchetto corrispondente dei componenti aggiuntivi per Forms elencato in [Versioni di AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it) per il sistema operativo in uso.
-1. Installare il pacchetto del componente aggiuntivo Forms come descritto in [Installazione dei pacchetti del componente aggiuntivo AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it).
-1. Se si utilizzano lettere in Experience Manager 6.5 Forms, installare il [pacchetto di compatibilità AEMFD più recente](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it).
+1. Scarica il pacchetto corrispondente dei componenti aggiuntivi per Forms elencato in [Versioni di AEM Forms](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases) per il sistema operativo in uso.
+1. Installare il pacchetto del componente aggiuntivo Forms come descritto in [Installazione dei pacchetti del componente aggiuntivo AEM Forms](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases).
+1. Se si utilizzano lettere in Experience Manager 6.5 Forms, installare il [pacchetto di compatibilità AEMFD più recente](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases).
 
 +++
 
-## Scaricare e installare Service Pack in un ambiente AEM Form su OSGi {#download-and-install-for-osgi-service-pack}
+## Scarica e installa Service Pack per AEM Forms su OSGi {#download-and-install-for-osgi-service-pack}
 
 
 <!--
@@ -237,7 +237,7 @@ Il pacchetto viene installato automaticamente.
 
 +++&#x200B;1. Backup dell&#39;ambiente esistente
 
-1. Eseguire il backup dell&#39;[archivio CRX e dello schema di database](https://experienceleague.adobe.com/docs/experience-manager-65/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data.html?lang=it).
+1. Esegui il backup del [repository Adobe CRX e dello schema di database](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data).
 
 >[!NOTE]
 >
@@ -247,8 +247,8 @@ Il pacchetto viene installato automaticamente.
 
 +++&#x200B;2. Scaricare il software richiesto
 
-* [AEM Service Pack](https://experienceleague.adobe.com/docs/experience-manager-65/release-notes/release-notes.html?lang=it)
-* [Pacchetto di componenti aggiuntivi per Forms](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it)
+* [AEM Service Pack](/help/release-notes/release-notes.md)
+* [Pacchetto di componenti aggiuntivi per Forms](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)
 
 +++
 
@@ -259,7 +259,7 @@ Il pacchetto viene installato automaticamente.
 >[!NOTE]
 >
 >
-> Assicurati di installare la versione ridistribuibile, anche se è installata una versione precedente, per garantire la disponibilità della versione più recente.
+> Per garantire la disponibilità della versione più recente, installare Redistributable, anche se è installata una versione precedente.
 
 +++
 
@@ -267,16 +267,16 @@ Il pacchetto viene installato automaticamente.
 
 1. Riavvia l’istanza prima dell’installazione se l’istanza è in modalità di aggiornamento (quando l’istanza è stata aggiornata da una versione precedente). Adobe consiglia di riavviare il sistema se il tempo di attività corrente di un’istanza è elevato.
 1. Prima di eseguire l&#39;installazione, creare una copia istantanea o un nuovo backup dell&#39;istanza [!DNL Experience Manager].
-1. Scarica il service pack da [Distribuzione software](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it). <!-- UPDATE FOR EACH NEW RELEASE -->
-1. Apri Gestione pacchetti, quindi seleziona **[!UICONTROL Carica pacchetto]** per caricare il pacchetto. Per ulteriori informazioni, vedere [Gestione pacchetti](/help/sites-administering/package-manager.md).
-1. Selezionare il pacchetto, quindi selezionare **[!UICONTROL Installa]**.
+1. Scarica il service pack da [Distribuzione software](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases). <!-- UPDATE FOR EACH NEW RELEASE -->
+1. Apri Gestione pacchetti, quindi seleziona **[!UICONTROL Carica pacchetto]** per caricare il pacchetto. Per ulteriori informazioni, vedere [Gestione pacchetti](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager).
+1. Select il pacchetto, quindi selezionare **[!UICONTROL Installa]**.
 
 **Installazione automatica**
 
-Esistono due metodi diversi che è possibile utilizzare per installare automaticamente il service pack [!DNL Experience Manager].<!--  UPDATE FOR EACH NEW RELEASE -->
+Per installare automaticamente il service pack [!DNL Experience Manager] è possibile utilizzare due metodi diversi.<!--  UPDATE FOR EACH NEW RELEASE -->
 
 * Inserire il pacchetto nella cartella `../crx-quickstart/install` quando il server è disponibile online. Il pacchetto viene installato automaticamente.
-* Utilizza l&#39;API HTTP [da Gestione pacchetti](https://experienceleague.adobe.com/docs/experience-manager-65/administering/contentmanagement/package-manager.html?lang=it). Utilizzare `cmd=install&recursive=true` per installare i pacchetti nidificati.
+* Utilizza l&#39;API HTTP [da Gestione pacchetti](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager). Utilizzare `cmd=install&recursive=true` per installare i pacchetti nidificati.
 
   >[!NOTE]
   >
@@ -297,15 +297,15 @@ Esistono due metodi diversi che è possibile utilizzare per installare automatic
 +++&#x200B;5. Installare il pacchetto del componente aggiuntivo Adobe Experience Manager Forms (AEM)
 
 1. Verificare di aver installato il service pack [!DNL Experience Manager].
-1. Scarica il pacchetto corrispondente dei componenti aggiuntivi per Forms elencato in [Versioni di AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it) per il sistema operativo in uso.
-1. Installare il pacchetto del componente aggiuntivo Forms come descritto in [Installazione dei pacchetti del componente aggiuntivo AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it).
-1. Se si utilizzano lettere in Experience Manager 6.5 Forms, installare il [pacchetto di compatibilità AEMFD più recente](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it).
+1. Scarica il pacchetto corrispondente dei componenti aggiuntivi per Forms elencato in [Versioni di AEM Forms](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases) per il sistema operativo in uso.
+1. Installare il pacchetto del componente aggiuntivo Forms come descritto in [Installazione dei pacchetti del componente aggiuntivo AEM Forms](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases).
+1. Se si utilizzano lettere in Experience Manager 6.5 Forms, installare il [pacchetto di compatibilità AEMFD più recente](https://experienceleague.adobe.com/it/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases).
 
 +++
 
 ## Risoluzione di problemi
 
-* Se durante l&#39;installazione del service pack viene chiuso il **dialogo sull&#39;interfaccia utente di Gestione pacchetti**, attendere che i registri degli errori vengano stabilizzati prima di accedere alla distribuzione. Attendi i registri specifici relativi alla disinstallazione del bundle di aggiornamento prima di essere certi che le installazioni siano riuscite. In genere, questo problema si verifica nel browser Safari ma può verificarsi in modo intermittente su qualsiasi browser.
+* Se durante l&#39;installazione del service pack si chiude la **finestra di dialogo sull&#39;interfaccia utente di Gestione pacchetti**, per accedere alla distribuzione attendere la stabilizzazione dei log degli errori. Attendi i registri specifici relativi alla disinstallazione del bundle di aggiornamento prima di confermare che le installazioni sono state completate correttamente. In genere, questo problema si verifica nel browser Safari ma può verificarsi in modo intermittente su qualsiasi browser.
 
 * Una volta completata l’installazione, controlla i registri di monitoraggio (error.log) per qualsiasi attività. Attendi alcuni minuti fino a quando non ci sarà alcuna attività nei registri. Riavvia l’istanza di AEM.
 

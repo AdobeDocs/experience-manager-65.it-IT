@@ -21,22 +21,22 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: bd56f95cfef9cca10d142d375dcfe45e974eb7db
 workflow-type: tm+mt
-source-wordcount: '4809'
+source-wordcount: '4787'
 ht-degree: 6%
 ---
 # Hotfix per Adobe Experience Manager 6.5 Forms{#aem-form-hotfix}
 
-In questo articolo sono elencate le correzioni critiche implementate per risolvere problemi noti, migliorare la stabilità del sistema e migliorare le prestazioni complessive di AEM Forms.
+In questo articolo sono elencate le correzioni critiche implementate per risolvere i problemi noti, migliorare la stabilità del sistema e migliorare le prestazioni di AEM Forms.
 
 Questo articolo si applica ad AEM 6.5 Forms (non-LTS). Per le distribuzioni di AEM 6.5 LTS, vedere [Hotfix di Adobe Experience Manager Forms 6.5 LTS](https://experienceleague.adobe.com/it/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes).
 
 >[!NOTE]
 >
-> Gli hotfix sono progettati per essere cumulativi e comprendono tutte le correzioni precedenti. Quando applichi l’aggiornamento rapido più recente a una versione, questo non solo risolve il problema più recente, ma incorpora anche tutte le correzioni di bug e i miglioramenti precedenti.
+> Gli hotfix sono cumulativi e comprendono tutte le correzioni precedenti. Quando applichi l’aggiornamento rapido più recente a una versione, questo non solo risolve il problema più recente, ma incorpora anche tutte le correzioni di bug e i miglioramenti precedenti.
 >
-> Poiché l’hotfix è cumulativo, la sua applicazione in un Service Pack precedente consente di aggiornare la distribuzione con tutte le correzioni rilasciate fino al Service Pack su cui è basato l’hotfix, non solo con i problemi elencati per tale hotfix.
+> L&#39;hotfix è cumulativo. L’applicazione aggiorna la distribuzione con tutte le correzioni rilasciate fino al Service Pack incluso su cui è basato l’hotfix.
 
 ## Hotfix per AEM Forms {#hotfix-for-aem-forms}
 
@@ -74,7 +74,7 @@ Questo articolo si applica ad AEM 6.5 Forms (non-LTS). Per le distribuzioni di A
     <ol>
     <li>Apri la console OSGi in <code>http://&lt;host&gt;:&lt;port&gt;/lc/system/console/bundles</code>.</li>
     <li>Fare clic su <strong>Installa/Aggiorna</strong>.</li>
-    <li>Selezionare le caselle di controllo <strong>Avvia bundle</strong> e <strong>Aggiorna pacchetti</strong>.</li>
+    <li>Select le caselle di controllo <strong>Avvia bundle</strong> e <strong>Aggiorna pacchetti</strong>.</li>
     <li>Fare clic su <strong>Scegli file</strong>, quindi caricare il bundle scaricato.</li>
     <li>Attendi che il registro venga settato e che il bundle venga visualizzato come <strong>Attivo</strong>.</li>
     </ol>
@@ -388,9 +388,9 @@ Questo articolo si applica ad AEM 6.5 Forms (non-LTS). Per le distribuzioni di A
 Per scaricare e installare l’Hotfix, effettua le seguenti operazioni:
 
 1. Scarica [Hotfix](#hotfix-for-adaptive-forms) dal collegamento Software Distribution.
-1. Estrai il file di archivio Hotfix per ottenere un pacchetto Experience Manager (.zip) e i file bundle (.jar).
-1. Carica e installa il pacchetto (.zip) tramite [Gestione pacchetti](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=es#accessing).
-1. Apri i bundle di Gestione configurazione `https://server:host/system/console/bundles`, carica e installa il bundle (.jar). L&#39;aggiornamento rapido è installato.
+1. Per ottenere i file dei pacchetti (.zip) e dei bundle (.jar) di Experience Manager, estrai il file di archivio Hotfix.
+1. Carica e installa il pacchetto (.zip) utilizzando [Gestione pacchetti](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=es#accessing).
+1. Passa ai bundle di Gestione configurazione in `https://server:host/system/console/bundles` e carica e installa il bundle (.jar). L&#39;aggiornamento rapido è installato.
 
 ## Installare una patch JEE {#download-install-jee-patch}
 
