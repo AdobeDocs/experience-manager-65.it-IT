@@ -54,8 +54,8 @@ La soluzione di gestione della corrispondenza supporta due tipi di elementi di d
 
 ### Crea testo {#create-text}
 
-1. Seleziona **Forms** > **Frammenti di documento**.
-1. Seleziona **Crea** > **Testo** oppure seleziona una risorsa di testo e seleziona **Modifica**.
+1. Select **Forms** > **Frammenti di documenti**.
+1. Select **Crea** > **Testo** Oppure seleziona una risorsa di testo e seleziona **Modifica**.
 1. Specificare le seguenti informazioni per il testo:
 
    * **Titolo: (facoltativo)** Inserisci il titolo della risorsa di testo. I titoli non devono necessariamente essere univoci e possono contenere caratteri speciali e non inglesi. I testi sono indicati dai rispettivi titoli (se disponibili), ad esempio nelle miniature e nelle proprietà della risorsa.
@@ -76,15 +76,15 @@ La soluzione di gestione della corrispondenza supporta due tipi di elementi di d
 
    * **Collegamento**: inserire il collegamento [ipertesto](#insert-hyperlink) nel testo.
    * **Ripeti**: ripeti stampa l&#39;elemento della raccolta nel dizionario dati utilizzando un delimitatore.
-   * **Condizione**: selezionare per inserire una condizione. Inserisce testo in base alla condizione. Se la condizione è true, il testo è visibile nella lettera, altrimenti no.
+   * **Condizione**: Select per inserire una condizione. Inserisce testo in base alla condizione. Se la condizione è true, il testo è visibile nella lettera, altrimenti no.
    * **Aggiungi descrizione**: aggiungi un&#39;annotazione a un testo. Si tratta di metadati visibili all’autore, ma che non fanno parte della lettera creata.
    * **Interruzione di pagina**: se si imposta l&#39;attributo di interruzione di pagina di un modulo di testo su false, il modulo di testo non si interrompe tra le pagine.
 
    Viene aperto un editor di testo. Immettere il testo. La barra degli strumenti cambia a seconda del tipo di modifiche che si sceglie di apportare: Paragrafo, Allineamento o Elenco:
 
-   ![Seleziona tipo di barra degli strumenti](assets/toolbarselection.png)
+   ![Tipo di barra degli strumenti di Select](assets/toolbarselection.png)
 
-   Seleziona il tipo di barra degli strumenti: Paragrafo, Allineamento o Elenco
+   Tipo di barra degli strumenti di Select: Paragrafo, Allineamento o Elenco
 
    ![Barra degli strumenti paragrafo](assets/fonteditingtoolbar.png)
 
@@ -123,9 +123,9 @@ La soluzione di gestione della corrispondenza supporta due tipi di elementi di d
 
    ![textbackgroundcolorapply](assets/textbackgroundcolorapplied.png)
 
-   È possibile selezionare direttamente un colore di base `**[A]**` presente nella tavolozza Colori di base oppure selezionare **Seleziona** dopo aver utilizzato il cursore `**[B]**` per scegliere la tonalità appropriata del colore.
+   È possibile selezionare direttamente un colore di base `**[A]**` presente nella tavolozza Colori di base oppure selezionare **Select** dopo aver utilizzato il dispositivo di scorrimento `**[B]**` per scegliere la tonalità appropriata del colore.
 
-   Se necessario, è anche possibile passare alla scheda Avanzate per selezionare la tonalità, la luminosità e la saturazione `**[C]**` appropriate per creare il colore preciso, quindi selezionare Seleziona `**[D]**` per applicare il colore per evidenziare il testo.
+   Se necessario, è anche possibile passare alla scheda Avanzate per selezionare la tonalità, la luminosità e la saturazione `**[C]**` appropriate per creare il colore preciso, quindi selezionare Select `**[D]**` per applicare il colore per evidenziare il testo.
 
    ![textbackgroundcolor-1](assets/textbackgroundcolor-1.png)
 
@@ -153,9 +153,9 @@ La soluzione di gestione della corrispondenza supporta due tipi di elementi di d
 
 Per creare un collegamento ipertestuale in una risorsa di testo, effettua le seguenti operazioni:
 
-1. Seleziona il testo o l’oggetto modello dati nell’editor di testo.
+1. Select l’oggetto testo o modello dati nell’editor di testo.
 
-2. Seleziona **[!UICONTROL Collegamento]**. Selezionare il campo **[!UICONTROL Testo alternativo]** per rimuovere il testo o il nome dell&#39;oggetto modello dati esistente.
+2. **[!UICONTROL Collegamento]** Select. Campo **[!UICONTROL Testo alternativo]** di Select per rimuovere il testo o il nome dell&#39;oggetto modello dati esistente.
 
 3. Specifica l&#39;URL e seleziona ![Salva](assets/save_icon.svg).
 
@@ -171,7 +171,7 @@ La funzione Trova e sostituisci consente di cercare (e sostituire) qualsiasi str
 
 1. Apri il modulo di testo nell’editor di testo.
 
-1. Selezionare Trova e sostituisci.
+1. Trova e sostituisci Select.
 1. Immettere il testo da cercare nella casella di testo Trova e premere Trova. Il testo da cercare viene evidenziato nel modulo di testo.
 1. Per cercare l&#39;istanza successiva del testo, premere nuovamente Trova.
 
@@ -198,7 +198,7 @@ La funzione Trova e sostituisci consente di cercare (e sostituire) qualsiasi str
 #### Per cercare e sostituire il testo in un modulo di testo {#to-search-and-replace-text-in-a-text-module}
 
 1. Apri il modulo di testo nell’editor di testo.
-1. Selezionare Trova e sostituisci.
+1. Trova e sostituisci Select.
 1. Immettere il testo da cercare nella casella Trova e il testo con cui sostituire il testo da cercare e premere Sostituisci.
 1. Se viene trovato il testo da cercare, il testo viene sostituito dal testo Sostituisci.
 
@@ -244,9 +244,9 @@ Un elenco è un gruppo di contenuti correlati che è possibile utilizzare in un 
 * **Lettered**: un elenco alfabetico con la scelta delle lettere minuscole (a, b,...) e maiuscole (A,B,...) lettere.
 * **Personalizzato**: puoi creare qualsiasi tipo numerato/lettera e valori di prefisso e suffisso a tua scelta.
 
-1. Seleziona **Forms** > **Frammenti di documento**.
+1. Select **Forms** > **Frammenti di documenti**.
 
-1. Selezionare **Crea** > **Elenco**.
+1. Select **Crea** > **Elenco**.
 
 1. Specificare le seguenti informazioni per l&#39;elenco:
 
@@ -254,13 +254,13 @@ Un elenco è un gruppo di contenuti correlati che è possibile utilizzare in un 
    * **Nome:** Il nome univoco dell&#39;elenco. Non possono esistere due risorse (testo, condizione o elenco) in nessuno stato con lo stesso nome. Nel campo Nome è possibile immettere solo caratteri, numeri e trattini in lingua inglese. Nel campo Nome viene inserito automaticamente il valore specificato nel campo Titolo. I caratteri speciali, gli spazi, i numeri e i caratteri non inglesi immessi nel campo Titolo vengono sostituiti da trattini nel campo Nome. Anche se il valore nel campo Titolo viene copiato automaticamente nel Nome, è possibile modificarlo.
    * **Descrizione (facoltativo)**: digitare una descrizione della risorsa.
    * **Dizionario dati (facoltativo)**: è possibile selezionare il dizionario dati a cui connettersi. È possibile aggiungere all’elenco solo le risorse che utilizzano lo stesso dizionario dati dell’elenco, oppure le risorse a cui non è assegnato alcun dizionario dati. L’assegnazione di un dizionario dati a un elenco semplifica la ricerca dell’elenco appropriato da parte di chi crea un modello di lettera.
-   * **Tag (facoltativo)**: selezionare i tag da applicare. Puoi anche digitare il nome di un nuovo tag e crearlo. Il nuovo tag viene creato quando si seleziona **Salva**.
+   * **Tag (facoltativo)**: esegui il Select dei tag da applicare. Puoi anche digitare il nome di un nuovo tag e crearlo. Il nuovo tag viene creato quando si seleziona **Salva**.
 
 1. Seleziona **Avanti**.
-1. Seleziona **Aggiungi risorsa**.
-1. Per aggiungere risorse all&#39;elenco, selezionale nella pagina Seleziona Assets e seleziona **Fine**.
+1. Select **Aggiungi risorsa**.
+1. Per aggiungere risorse all&#39;elenco, selezionale nella pagina Select Assets e seleziona **Fine**.
 
-   ![Selezionare le risorse da aggiungere all&#39;elenco](assets/selectassets.png)
+   ![Risorse Select da aggiungere all&#39;elenco](assets/selectassets.png)
 
 1. Le risorse vengono aggiunte alla pagina Elementi di elenco.
 Per modificare l&#39;ordine delle risorse all&#39;interno dell&#39;elenco, seleziona e tieni premuto l&#39;icona delle frecce ( ![trascinamento](assets/dragndrop.png) ) e trascina. Quando l’utente apre un modello di lettera nell’interfaccia utente Crea corrispondenza, il contenuto viene assemblato nell’ordine definito qui.
@@ -273,7 +273,7 @@ Per modificare l&#39;ordine delle risorse all&#39;interno dell&#39;elenco, selez
    * **Blocca ordine**: per bloccare l&#39;ordine delle risorse nell&#39;elenco in modo che l&#39;Aggiustatore richieste di rimborso non possa modificarlo, selezionare Blocca ordine. Se non si seleziona questa opzione, l&#39;Aggiustatore richieste di rimborso può modificare l&#39;ordine delle voci di elenco.
 
    * **Aggiungi punti elenco**: utilizza questa opzione per applicare al modulo uno stile di punto elenco o di numerazione. È possibile utilizzare uno stile di elenco predefinito o personalizzato. È inoltre possibile specificare il testo da visualizzare prima e dopo ogni voce dell&#39;elenco.
-   * **Interruzione di pagina**: selezionare questa opzione ( ![interruzione](assets/break.png)) per aggiungere un&#39;interruzione di pagina tra i contenuti dell&#39;elenco. Se questa opzione non è selezionata ( ![nobreak](assets/nobreak.png)), se il contenuto dell&#39;elenco viene riportato alla pagina successiva, l&#39;intero elenco viene spostato alla pagina successiva invece di essere interrotto nella pagina tra le due.
+   * **Interruzione di pagina**: Select questa opzione ( ![interruzione](assets/break.png)) per aggiungere un&#39;interruzione di pagina tra i contenuti dell&#39;elenco. Se questa opzione non è selezionata ( ![nobreak](assets/nobreak.png)), se il contenuto dell&#39;elenco viene riportato alla pagina successiva, l&#39;intero elenco viene spostato alla pagina successiva invece di essere interrotto nella pagina tra le due.
 
    * **Configurazione assegnazione**: utilizzare questa opzione per specificare il numero minimo e massimo di risorse che è possibile aggiungere all&#39;elenco.
 
@@ -318,8 +318,8 @@ L’editor delle condizioni consente di specificare una condizione predefinita. 
 
 ### Creare una condizione {#create-a-condition}
 
-1. Seleziona **Forms** > **Frammenti di documento**.
-1. Selezionare **Crea > Condizione**.
+1. Select **Forms** > **Frammenti di documenti**.
+1. Select **Crea > Condizione**.
 1. Specificare le seguenti informazioni per l&#39;elenco:
 
    * **Titolo (facoltativo):** Immettere il titolo per la condizione. Il titolo non deve necessariamente essere univoco e può contenere caratteri speciali e non inglesi. Le condizioni sono indicate dai relativi titoli (se disponibili), ad esempio nelle miniature e nelle proprietà della risorsa.
@@ -329,17 +329,17 @@ L’editor delle condizioni consente di specificare una condizione predefinita. 
    * **Tag (facoltativo)**: è possibile selezionare i tag da applicare. Puoi anche digitare il nome di un nuovo tag e crearlo. Il nuovo tag viene creato quando si seleziona **Salva**.
 
 1. Seleziona **Avanti**.
-1. Seleziona **Aggiungi risorsa**.
-1. Per aggiungere una risorsa alla condizione, selezionala nella pagina Seleziona Assets e seleziona **Fine**. Le risorse vengono aggiunte al riquadro Espressione.
+1. Select **Aggiungi risorsa**.
+1. Per aggiungere una risorsa alla condizione, selezionala nella pagina Select Assets e seleziona **Fine**. Le risorse vengono aggiunte al riquadro Espressione.
 1. Per specificare il comportamento della condizione in fase di esecuzione, è possibile selezionare le opzioni seguenti:
 
    * **Disabilita valutazione risultati multipli\Abilita valutazione risultati multipli**: quando questa opzione è abilitata (appare come &quot;Abilita più...&quot;), tutte le condizioni vengono valutate e il risultato è la somma di tutte le condizioni vere. Se questa opzione è disabilitata (viene visualizzato &quot;Disable Multiple...&quot; (Disabilita più...)) quindi solo la prima condizione che si trova true viene valutata e diventa l’output della condizione.
-   * **Interruzione di pagina**: seleziona questa opzione ( ![interruzione](assets/break.png)) per aggiungere un&#39;interruzione di pagina tra i moduli delle condizioni. Se questa opzione non è selezionata ( ![nobreak](assets/nobreak.png)), se una condizione sta per essere riportata alla pagina successiva, l&#39;intera condizione viene spostata alla pagina successiva invece di interrompere la pagina tra le condizioni.
+   * **Interruzione di pagina**: Select questa opzione ( ![interruzione](assets/break.png)) per aggiungere un&#39;interruzione di pagina tra i moduli delle condizioni. Se questa opzione non è selezionata ( ![nobreak](assets/nobreak.png)), se una condizione sta per essere riportata alla pagina successiva, l&#39;intera condizione viene spostata alla pagina successiva invece di interrompere la pagina tra le condizioni.
 
 1. Per modificare l&#39;ordine delle risorse all&#39;interno della condizione, seleziona e tieni premuto l&#39;icona delle frecce ( ![trascinamento](assets/dragndrop.png) ) e trascina. Quando l’utente apre un modello di lettera nell’interfaccia utente Crea corrispondenza, il contenuto viene assemblato nell’ordine definito qui.
-1. Selezionare **Elimina** per eliminare la riga. Se selezioni Elimina per la riga predefinita, cancella solo le informazioni sulla risorsa.
-1. Seleziona **Copia** per duplicare una riga.
-1. Seleziona **Modifica** per modificare la risorsa o l&#39;espressione.
+1. Select **Elimina** per eliminare la riga. Se selezioni Elimina per la riga predefinita, cancella solo le informazioni sulla risorsa.
+1. **Copia** di Select per duplicare una riga.
+1. Select **Modifica** per modificare la risorsa o l&#39;espressione.
 
    Ulteriori informazioni:
 
@@ -407,8 +407,8 @@ Per un esempio dettagliato dell&#39;utilizzo di tabelle statiche e dinamiche nei
 
 ### Creazione di un frammento di layout {#creating-a-layout-fragment}
 
-1. Seleziona **Crea** > **Frammento layout**.
-1. Gestione corrispondenza visualizza gli XDP disponibili. Seleziona l&#39;XDP su cui vuoi basare il frammento di layout e seleziona **Successivo**.
+1. Select **Crea** > **Frammento layout**.
+1. Gestione corrispondenza visualizza gli XDP disponibili. Select l&#39;XDP su cui desideri basare il frammento di layout e seleziona **Avanti**.
 1. Specificare le seguenti informazioni per il layout:
 
    * **Titolo (facoltativo):** Immettere il titolo per il frammento di layout. Il titolo non deve necessariamente essere univoco e può contenere caratteri speciali e non inglesi. I frammenti di layout sono indicati dai relativi titoli (se disponibili), ad esempio nelle miniature e nelle proprietà della risorsa.
@@ -416,11 +416,11 @@ Per un esempio dettagliato dell&#39;utilizzo di tabelle statiche e dinamiche nei
    * **Descrizione (facoltativo)**: descrizione visualizzata nell&#39;elenco dell&#39;interfaccia utente Gestisci Assets.
    * **Tag (facoltativo)**: è possibile selezionare i tag da applicare alla condizione. Puoi anche digitare il nome di un nuovo tag e crearlo.
 
-1. Selezionare la scheda **Tabella** e specificare le informazioni seguenti per il layout:
+1. Select la scheda **Tabella** e specifica le seguenti informazioni per il layout:
 
-   * **Configurazione per**: selezionare la tabella da configurare.Come suffisso al nome della tabella nel menu a discesa è (Statico) se la tabella è statica oppure (Dinamico) se la tabella è dinamica. Le tabelle statiche contengono un numero fisso di righe. Le tabelle statiche possono contenere aree e campi di destinazione. Questi campi e aree di destinazione non possono essere associati a DDE ripetute. I dati associati alle celle di tabella determinano il numero di righe per le tabelle dinamiche.
+   * **Configurazione per**: Select la tabella da configurare.Come suffisso al nome della tabella nel menu a discesa è (Statico) se la tabella è statica oppure (Dinamico) se la tabella è dinamica. Le tabelle statiche contengono un numero fisso di righe. Le tabelle statiche possono contenere aree e campi di destinazione. Questi campi e aree di destinazione non possono essere associati a DDE ripetute. I dati associati alle celle di tabella determinano il numero di righe per le tabelle dinamiche.
 
-   * **Righe**: selezionare il numero di righe per il layout. Il numero di righe configurato deve essere maggiore o uguale al numero di righe originale.
+   * **Righe**: Select il numero di righe per il layout. Il numero di righe configurato deve essere maggiore o uguale al numero di righe originale.
    * **Colonne**: selezionare il numero di colonne per il layout. Il numero di colonne configurato deve essere maggiore o uguale al numero di colonne originale.
 
    Per ogni colonna sono richiesti i seguenti dettagli:
@@ -561,7 +561,7 @@ In questo esempio viene illustrato come creare una tabella dinamica e una tabell
 Per creare rapidamente un frammento di documento con proprietà e contenuto simili a quelli di un frammento di documento esistente, è possibile copiarlo e incollarlo.
 
 1. Dall’elenco dei frammenti di documento, seleziona uno o più frammenti di documento. Nell’interfaccia utente viene visualizzata l’icona Copia.
-1. Seleziona Copia. Nell’interfaccia viene visualizzata l’icona Incolla. Puoi anche scegliere di entrare in una cartella prima di incollarla. Cartelle diverse possono contenere risorse con gli stessi nomi. Per ulteriori informazioni sulle cartelle, consulta [Cartelle e organizzazione delle risorse](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
-1. Seleziona Incolla. Viene visualizzata la finestra di dialogo Incolla. Se i frammenti di documento vengono copiati e incollati nello stesso punto, il sistema assegna automaticamente nomi e titoli alle nuove copie di lettere, ma è possibile modificare i titoli e i nomi delle lettere.
+1. Select Copy Nell’interfaccia viene visualizzata l’icona Incolla. Puoi anche scegliere di entrare in una cartella prima di incollarla. Cartelle diverse possono contenere risorse con gli stessi nomi. Per ulteriori informazioni sulle cartelle, consulta [Cartelle e organizzazione delle risorse](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
+1. Incolla Select. Viene visualizzata la finestra di dialogo Incolla. Se i frammenti di documento vengono copiati e incollati nello stesso punto, il sistema assegna automaticamente nomi e titoli alle nuove copie di lettere, ma è possibile modificare i titoli e i nomi delle lettere.
 1. Se necessario, modifica il Titolo e il Nome con cui vuoi salvare la copia del frammento di documento.
-1. Seleziona Incolla. Viene creata la copia del frammento di documento.
+1. Incolla Select. Viene creata la copia del frammento di documento.

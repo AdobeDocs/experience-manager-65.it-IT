@@ -114,13 +114,13 @@ Per utilizzare le API del Servizio di contenuti avanzati, crea un’integrazione
 * [!UICONTROL ID ORGANIZZAZIONE],
 * e [!UICONTROL SEGRETO CLIENT], per [!UICONTROL Impostazioni servizio di assegnazione tag avanzati Assets] della configurazione cloud in [!DNL Experience Manager].
 
-1. Accedi a [https://developer.adobe.com](https://developer.adobe.com/) in un browser. Selezionare l&#39;account appropriato e verificare che il ruolo organizzazione associato sia **amministratore** di sistema.
+1. Accedi a [https://developer.adobe.com](https://developer.adobe.com/) in un browser. Select l&#39;account appropriato e verificare che il ruolo dell&#39;organizzazione associata sia **amministratore**.
 
 1. Crea un progetto con il nome desiderato. Fai clic su **[!UICONTROL Aggiungi API]**.
 
 1. Nella pagina **[!UICONTROL Aggiungi un’API]**, seleziona **[!UICONTROL Experience Cloud]** e **[!UICONTROL Contenuti avanzati]**. Fai clic su **[!UICONTROL Avanti]**.
 
-1. Selezionare **[!UICONTROL OAuth Server-to-Server]**. Fai clic su **[!UICONTROL Avanti]**.
+1. Server-to-Server OAuth **[!UICONTROL Select]**. Fai clic su **[!UICONTROL Avanti]**.
 Per informazioni dettagliate su come eseguire questa configurazione, consulta la documentazione di Developer Console, a seconda dei requisiti:
 
    * Per una panoramica, vedere *Autenticazione da server a server* su developer.adobe.com.
@@ -128,7 +128,7 @@ Per informazioni dettagliate su come eseguire questa configurazione, consulta la
    * Per eseguire la migrazione di una credenziale JWT esistente a una credenziale OAuth, vedere *Migrazione delle credenziali dall&#39;account di servizio (JWT) alle credenziali server-to-server OAuth* in developer.adobe.com.
 
 
-1. Nella pagina **[!UICONTROL Seleziona profili di prodotto]**, seleziona **[!UICONTROL Servizi di contenuti avanzati]**, quindi fai clic sull&#39;opzione **[!UICONTROL Salva API configurata]**.
+1. Nella pagina **[!UICONTROL Profili di prodotto Select]**, seleziona **[!UICONTROL Servizi di contenuti avanzati]**, quindi fai clic sull&#39;opzione **[!UICONTROL Salva API configurata]**.
 
    In una pagina vengono visualizzate ulteriori informazioni sulla configurazione. Tieni aperta questa pagina per copiare e aggiungere questi valori nelle [!UICONTROL Impostazioni del servizio di assegnazione tag avanzati di Assets] della configurazione cloud in [!DNL Experience Manager] per configurare gli smart tag.
 
@@ -156,7 +156,7 @@ Devi creare una configurazione dell’account tecnico IMS seguendo questi passag
    | Ambito | Da fornire tramite la [console Adobe Developer](https://developer.adobe.com/console/). |
    | ID organizzazione | Da fornire tramite la [console Adobe Developer](https://developer.adobe.com/console/). |
 
-1. Selezionare la configurazione creata e fare clic su **[!UICONTROL Verifica stato]**.
+1. Select la configurazione creata e fare clic su **[!UICONTROL Verifica stato]**.
 
 1. Confermare la finestra di dialogo Verifica stato e fare clic su Chiudi una volta che la configurazione è nello stato integro.
 
@@ -466,7 +466,7 @@ Per verificare se il Servizio di contenuti avanzati è stato addestrato sui tag 
 
 1. Nell&#39;interfaccia [!DNL Experience Manager], vai a **[!UICONTROL Strumenti]** > **[!UICONTROL Assets]** > **[!UICONTROL Rapporti]**.
 1. Nella pagina **[!UICONTROL Rapporti risorse]**, fai clic su **[!UICONTROL Crea]**.
-1. Seleziona il report **[!UICONTROL Apprendimento dei tag avanzati]** e fai clic su **[!UICONTROL Avanti]** nella barra degli strumenti.
+1. Select il report **[!UICONTROL Apprendimento dei tag avanzati]**, quindi fare clic su **[!UICONTROL Avanti]** nella barra degli strumenti.
 1. Specifica un titolo e una descrizione per il rapporto. In **[!UICONTROL Pianifica rapporto]**, lascia selezionata l’opzione **[!UICONTROL Now (Ora)]**. Se vuoi pianificare il rapporto per un momento successivo, seleziona **[!UICONTROL Later (Più tardi)]** e specifica una data e un’ora. Quindi fare clic su **[!UICONTROL Crea]** nella barra degli strumenti.
 1. Nella pagina **[!UICONTROL Rapporti su risorse]**, seleziona il rapporto generato. Per visualizzare il report, fare clic su **[!UICONTROL Visualizza]** nella barra degli strumenti.
 1. Esamina i dettagli del rapporto.
@@ -491,4 +491,4 @@ Per verificare se il Servizio di contenuti avanzati è stato addestrato sui tag 
 >
 >* [Panoramica e formazione dei tag avanzati](enhanced-smart-tags.md)
 >* [Risoluzione dei problemi relativi agli smart tag per le credenziali OAuth](config-oauth.md)
->* [Esercitazione video sugli smart tag](https://experienceleague.adobe.com/it/docs/experience-manager-learn/assets/metadata/image-smart-tags)
+>* [Esercitazione video sugli smart tag](https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/metadata/image-smart-tags)

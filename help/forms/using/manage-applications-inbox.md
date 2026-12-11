@@ -49,8 +49,8 @@ In sintesi, Casella in entrata consente di creare un&#39;applicazione e gestire 
 ## Crea applicazione {#create-application}
 
 1. Vai a Casella in entrata AEM all&#39;indirizzo https://&#39;[server]:[porta]&#39;/aem/inbox.
-1. Nell&#39;interfaccia utente Posta in arrivo, selezionare **[!UICONTROL Crea > Applicazione]**. Viene visualizzata la pagina Seleziona applicazione.
-1. Selezionare un&#39;applicazione e fare clic su **[!UICONTROL Crea]**. Viene aperto il modulo adattivo associato all’applicazione. Inserisci le informazioni nel modulo adattivo e seleziona **[!UICONTROL Invia]**. Avvia il flusso di lavoro associato e crea un&#39;attività nella Posta in arrivo dell&#39;assegnatario.
+1. Nell&#39;interfaccia utente Posta in arrivo, selezionare **[!UICONTROL Crea > Applicazione]**. Viene visualizzata la pagina Applicazione Select.
+1. Select un&#39;applicazione e fare clic su **[!UICONTROL Crea]**. Viene aperto il modulo adattivo associato all’applicazione. Inserisci le informazioni nel modulo adattivo e seleziona **[!UICONTROL Invia]**. Avvia il flusso di lavoro associato e crea un&#39;attività nella Posta in arrivo dell&#39;assegnatario.
 
 ## Gestione attività {#manage-tasks}
 
@@ -60,17 +60,17 @@ Quando viene attivato un flusso di lavoro di Forms e l&#39;utente è un assegnat
 
 Le attività assegnate a un gruppo vengono visualizzate nella cartella Posta in arrivo di tutti i membri del gruppo. Qualsiasi membro del gruppo può rivendicare tale attività o delegarla a un altro membro del gruppo. Per eseguire questa operazione:
 
-1. Selezionare per selezionare la miniatura dell&#39;attività. Le opzioni per aprire o delegare l&#39;attività vengono visualizzate nella parte superiore.
+1. Select per selezionare la miniatura dell’attività. Le opzioni per aprire o delegare l&#39;attività vengono visualizzate nella parte superiore.
 
    ![attività selezionata](assets/select-task.png)
 
 1. Effettua una delle seguenti operazioni:
 
-   * Per delegare l&#39;attività, selezionare **[!UICONTROL Delega]**. Viene visualizzata la finestra di dialogo Delega elemento. Selezionare un utente, aggiungere un commento e selezionare **[!UICONTROL OK]**.
+   * Per delegare l&#39;attività, selezionare **[!UICONTROL Delega]**. Viene visualizzata la finestra di dialogo Delega elemento. Select utente, aggiungere un commento e selezionare **[!UICONTROL OK]**.
 
    ![delegato](assets/delegate.png)
 
-   * Per richiedere l&#39;attività, selezionare **[!UICONTROL Apri]**. Viene visualizzata la finestra di dialogo Assegna a sé. Seleziona **[!UICONTROL Procedi]** per richiedere l&#39;attività. L&#39;attività richiesta viene visualizzata come assegnatario nella cartella Posta in arrivo.
+   * Per richiedere l&#39;attività, selezionare **[!UICONTROL Apri]**. Viene visualizzata la finestra di dialogo Assegna a sé. Select **[!UICONTROL Procedi]** per richiedere l&#39;attività. L&#39;attività richiesta viene visualizzata come assegnatario nella cartella Posta in arrivo.
 
    ![attestazione](assets/claim.png)
 
@@ -78,8 +78,8 @@ Le attività assegnate a un gruppo vengono visualizzate nella cartella Posta in 
 
 Quando si apre un&#39;attività, è possibile visualizzarne i dettagli ed eseguire le azioni disponibili. Le azioni disponibili per un&#39;attività sono definite nel passaggio Assegna attività del flusso di lavoro Forms associato.
 
-1. Selezionare per selezionare la miniatura dell&#39;attività. Le opzioni per aprire o delegare l&#39;attività selezionata vengono visualizzate nella parte superiore.
-1. Seleziona **Apri** per visualizzare i dettagli dell&#39;attività. Viene visualizzata la vista dettagliata dell&#39;operazione. In questa visualizzazione è possibile visualizzare i dettagli dell&#39;attività e lavorare sull&#39;attività.
+1. Select per selezionare la miniatura dell’attività. Le opzioni per aprire o delegare l&#39;attività selezionata vengono visualizzate nella parte superiore.
+1. Select **Apri** per visualizzare i dettagli dell&#39;attività. Viene visualizzata la vista dettagliata dell&#39;operazione. In questa visualizzazione è possibile visualizzare i dettagli dell&#39;attività e lavorare sull&#39;attività.
 
    >[!NOTE]
    >
@@ -121,11 +121,11 @@ Mentre si lavora sull&#39;attività, questa procede ulteriormente nel flusso di 
 Nella casella in entrata di AEM sono visualizzate solo le attività attive. Le attività completate non vengono visualizzate nell&#39;elenco. È tuttavia possibile utilizzare i filtri Posta in arrivo per filtrare le attività in base a diversi parametri, ad esempio il tipo di attività, lo stato e le date di inizio e fine. Per visualizzare le attività completate:
 
 1. Nella casella in entrata di AEM, seleziona ![toggle-side-panel1](assets/toggle-side-panel1.png) per aprire il selettore di filtri.
-1. Seleziona il pannello a soffietto **[!UICONTROL Stato attività]** e seleziona **[!UICONTROL Completa]**. Vengono visualizzate tutte le attività completate.
+1. Select **[!UICONTROL Stato attività]** e selezionare **[!UICONTROL Completa]**. Vengono visualizzate tutte le attività completate.
 
    ![filtro](assets/filter.png)
 
-1. Seleziona per selezionare un&#39;attività e fai clic su **[!UICONTROL Apri]**.
+1. Select per selezionare un&#39;attività e fare clic su **[!UICONTROL Apri]**.
 
 L’attività si apre per visualizzare il documento o il modulo adattivo associato all’attività. Per il modulo adattivo, l&#39;attività visualizza il modulo adattivo di sola lettura o il relativo documento di record PDF come configurato nella scheda Modulo/Documento del passaggio [Assegna attività flusso di lavoro](/help/sites-developing/workflows-step-ref.md).
 
@@ -133,7 +133,7 @@ Nella sezione dei dettagli dell&#39;attività vengono visualizzate informazioni 
 
 ![attività completata](assets/completed-task.png)
 
-La scheda **[!UICONTROL Dettagli flusso di lavoro]** mostra ogni passaggio del flusso di lavoro. Selezionare **[!UICONTROL Visualizza dettagli]** per un passaggio per informazioni dettagliate.
+La scheda **[!UICONTROL Dettagli flusso di lavoro]** mostra ogni passaggio del flusso di lavoro. Select **[!UICONTROL Visualizza i dettagli]** di un passaggio per informazioni dettagliate.
 
 ![attività-flusso di lavoro completato](assets/completed-task-workflow.png)
 

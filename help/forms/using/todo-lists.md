@@ -173,7 +173,7 @@ Può essere consentito lavorare su un’attività offline e successivamente invi
 **Aggiungi un allegato**
 
 1. Nella scheda **Allegati**, fare clic su **Sfoglia** per selezionare il file da allegare.
-1. Selezionare il livello **Autorizzazioni** per l&#39;allegato per gli altri utenti che partecipano al processo. Se selezioni **Leggi**, gli altri utenti potranno salvare il file localmente. Se selezioni una delle autorizzazioni di modifica, anche altri utenti possono caricare un nuovo file per sostituire l’allegato.
+1. Select il livello **Autorizzazioni** per l&#39;allegato per altri utenti che partecipano al processo. Se selezioni **Leggi**, gli altri utenti potranno salvare il file localmente. Se selezioni una delle autorizzazioni di modifica, anche altri utenti possono caricare un nuovo file per sostituire l’allegato.
 
    >[!NOTE]
    >
@@ -191,7 +191,7 @@ Può essere consentito lavorare su un’attività offline e successivamente invi
 
 **Aggiorna un allegato**
 
-1. Fare clic su **Modifica** per l&#39;allegato. Selezionare il file con cui sostituire l&#39;allegato esistente facendo clic su **Sfoglia**.
+1. Fare clic su **Modifica** per l&#39;allegato. Select il file con cui sostituire l&#39;allegato esistente facendo clic su **Sfoglia**.
 
 **Eliminare un allegato**
 
@@ -246,7 +246,7 @@ Quando si completa un&#39;attività, a seconda dell&#39;attività, potrebbe esse
 
 1. Effettua una delle seguenti operazioni:
 
-   * Selezionare l&#39;attività e fare clic sul pulsante appropriato per il passaggio successivo richiesto nel processo nella parte inferiore dell&#39;elenco.
+   * Select l&#39;attività e fare clic sul pulsante appropriato per il passaggio successivo richiesto nel processo nella parte inferiore dell&#39;elenco.
    * Se il modulo non contiene pulsanti e il pulsante Completa nell&#39;area di lavoro di AEM Forms è disponibile, fare clic su **Completa**.
    * Se il modulo include pulsanti e il pulsante Completa nell’area di lavoro di AEM Forms non è disponibile, fai clic sul pulsante appropriato nel modulo per il passaggio successivo richiesto nel processo.
 
@@ -270,13 +270,13 @@ Quando si completa un&#39;attività, a seconda dell&#39;attività, potrebbe esse
 >Questa opzione è disponibile se il campo isMustOpenToComplete non è selezionato nel passaggio Assegna attività di Workbench durante la progettazione di un processo.
 
 1. Nella pagina Da fare, nel riquadro a sinistra, selezionare il singolo elenco Da fare. Tutte le attività vengono visualizzate nel riquadro centrale.
-1. Selezionare **Abilita modalità collettiva**. Le caselle di controllo vengono visualizzate davanti alle attività dell&#39;elenco.
+1. Select **Attiva modalità collettiva**. Le caselle di controllo vengono visualizzate davanti alle attività dell&#39;elenco.
 
    >[!NOTE]
    >
    >Questa opzione non è disponibile per le attività per le quali è selezionato il campo isMustOpenToComplete nel passaggio Assegna attività di Workbench durante la progettazione di un processo. Le caselle di controllo di tali attività nell&#39;elenco Da fare rimangono sempre disattivate.
 
-1. Selezionare le attività per l&#39;approvazione in blocco. È possibile selezionare più attività dello stesso processo, con gli stessi nomi di attività e le stesse opzioni di instradamento. Dopo aver selezionato un&#39;attività per l&#39;approvazione, rimangono abilitate solo le attività con lo stesso processo, con gli stessi nomi di attività e le stesse opzioni di instradamento. Gli altri sono disabilitati.
+1. Attività Select per approvazione in blocco. È possibile selezionare più attività dello stesso processo, con gli stessi nomi di attività e le stesse opzioni di instradamento. Dopo aver selezionato un&#39;attività per l&#39;approvazione, rimangono abilitate solo le attività con lo stesso processo, con gli stessi nomi di attività e le stesse opzioni di instradamento. Gli altri sono disabilitati.
 
    ![1_bulkapproval](assets/1_bulkapproval.png)
 
@@ -359,7 +359,7 @@ Per consentire a un utente di visualizzare un&#39;operazione in una coda condivi
 1. Nella scheda **Code** della scheda **Preferenze**, fare clic sull&#39;icona &#39;+&#39; per &#39;Utenti che condividono la coda&#39;.
 1. Cerca e seleziona il nome dell’utente.
 1. Fai clic sul pulsante **Condividi** per condividere la coda con l&#39;utente selezionato.
-1. Selezionare il nome dell&#39;utente e fare clic su **Condividi**.
+1. Select il nome dell&#39;utente e fare clic su **Condividi**.
 
    >[!NOTE]
    >
@@ -377,7 +377,7 @@ Se si dispone dell&#39;accesso all&#39;elenco attività di un altro utente, non 
 
 1. Nella scheda **Preferenze** aprire la scheda **Code**.
 1. Fare clic su &#39;+&#39; per selezionare &#39;Code utente a cui si ha accesso&#39;. Cercare il nome dell&#39;utente nella finestra di dialogo a comparsa.
-1. Selezionare il nome dell&#39;utente e fare clic su **Richiesta**.
+1. Select il nome dell&#39;utente e fare clic su **Richiesta**.
 
    >[!NOTE]
    >
@@ -405,8 +405,8 @@ Se si prevede di uscire dall&#39;ufficio, è possibile specificare l&#39;andamen
 
 1. Per specificare la modalità di gestione delle attività per impostazione predefinita, selezionare una delle opzioni seguenti dall&#39;elenco **Attività fuori sede: Utente predefinito per attività fuori sede**:
 
-   * Seleziona **Non assegnare** per mantenere le attività nell&#39;elenco attività fino a quando non torni.
-   * Seleziona **Trova utente** per cercare un utente a cui assegnare le attività. Quando selezioni un utente, puoi anche visualizzare la pianificazione fuori sede.
+   * Select **Non assegnare** per mantenere le attività nell&#39;elenco attività fino a quando non torni.
+   * Select **Trova utente** per cercare un utente a cui assegnare le attività. Quando selezioni un utente, puoi anche visualizzare la pianificazione fuori sede.
 
 1. Per impostare le eccezioni sul valore predefinito, fare clic su + per **Elabora eccezioni**, selezionare il processo per il quale creare un&#39;eccezione, quindi selezionare un altro utente oppure selezionare **Non assegnare** dall&#39;elenco **è assegnato a**.
 

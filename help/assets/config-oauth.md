@@ -173,7 +173,7 @@ Per utilizzare le API del Servizio di contenuti avanzati, creare un&#39;integraz
 
 1. Aggiungi/modifica **[!UICONTROL Nome credenziali]** come richiesto. Fai clic su **[!UICONTROL Avanti]**.
 
-1. Selezionare il profilo di prodotto **[!UICONTROL Servizi di contenuti avanzati]**. Fare clic su **[!UICONTROL Salva API configurata]**. L’API OAuth viene aggiunta alle credenziali connesse per un ulteriore utilizzo. È possibile copiare la [!UICONTROL chiave API (ID client)] o [!UICONTROL generare il token di accesso] da essa.
+1. Select il profilo di prodotto **[!UICONTROL Servizi di contenuti avanzati]**. Fare clic su **[!UICONTROL Salva API configurata]**. L’API OAuth viene aggiunta alle credenziali connesse per un ulteriore utilizzo. È possibile copiare la [!UICONTROL chiave API (ID client)] o [!UICONTROL generare il token di accesso] da essa.
 <!--
 1. On the **[!UICONTROL Select product profiles]** page, select **[!UICONTROL Smart Content Services]**. Click **[!UICONTROL Save configured API]**.
 
@@ -211,4 +211,4 @@ Per configurare l&#39;integrazione, utilizzare i valori dei campi [!UICONTROL ID
 >
 >* [Panoramica e formazione dei tag avanzati](enhanced-smart-tags.md)
 >* [Configura assegnazione tag avanzati](config-smart-tagging.md)
->* [Esercitazione video sugli smart tag](https://experienceleague.adobe.com/docs/experience-manager-learn/assets/metadata/image-smart-tags.html?lang=it)
+>* [Esercitazione video sugli smart tag](https://experienceleague.adobe.com/docs/experience-manager-learn/assets/metadata/image-smart-tags.html)

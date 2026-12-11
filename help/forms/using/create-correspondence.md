@@ -36,14 +36,14 @@ Dopo aver creato un modello di [lettere in Gestione corrispondenza](../../forms/
 
 ### Visualizzare in anteprima una corrispondenza {#preview-a-correspondence}
 
-Selezionare la lettera da visualizzare in anteprima seguendo la procedura descritta di seguito.
+Select la lettera da visualizzare in anteprima seguendo la procedura descritta di seguito.
 
-1. Nella pagina Lettere selezionare **Seleziona**.
-1. Seleziona la lettera appropriata toccandola.
+1. Nella pagina Lettere selezionare **Select**.
+1. Select la lettera appropriata toccandola.
 
-   ![Seleziona lettera](assets/1_selectletter.png)
+   ![Lettera Select](assets/1_selectletter.png)
 
-   Seleziona lettera
+   Lettera Select
 
 1. Per una lettera basata sul dizionario dati, selezionare **Anteprima** > **Anteprima**. In alternativa, per una lettera non basata sul dizionario dati, selezionare **Anteprima**. Puoi anche passare il cursore su una lettera (senza selezionarla) e selezionare l’icona Anteprima lettera per visualizzarne l’anteprima.
 
@@ -78,7 +78,7 @@ Nella scheda Dati, compila i campi di layout e i segnaposto disponibili.
 
 1. Immetti i dati e le variabili di contenuto nei campi, in base alle esigenze. Compila tutti i campi obbligatori contrassegnati da un asterisco (&#42;) per abilitare il pulsante **Invia**.
 
-   Selezionare un valore del campo dati nell&#39;anteprima lettera di HTML per evidenziare il campo dati corrispondente nella scheda Dati.
+   Select un valore di campo dati nell’anteprima lettera di HTML per evidenziare il campo dati corrispondente nella scheda Dati.
 
    ![Immettere i dati nella lettera](assets/2_enterdata.png) ![2_1_enterdata](assets/2_1_enterdata.png)
 
@@ -101,7 +101,7 @@ Nella scheda del contenuto, gestisci il contenuto, ad esempio frammenti di docum
    Per ulteriori informazioni sulle azioni disponibili per vari moduli nell&#39;interfaccia utente Crea corrispondenza, vedere [Azioni e informazioni disponibili nell&#39;interfaccia utente Crea corrispondenza](#actions-and-info-available-in-the-create-correspondence-content-tab).
 
 1. Per individuare i moduli di contenuto, utilizzare il campo Trova. Inserisci il nome o il titolo completo o parziale del modulo di contenuto per cercarlo nella corrispondenza.
-1. Selezionare l&#39;icona di visualizzazione ( ![visualizzazione](assets/display.png)) davanti a un elenco, testo, condizione o area di destinazione per visualizzarla o nasconderla nella lettera.
+1. Select l&#39;icona Schermo ( ![visualizzazione](assets/display.png)) davanti a un elenco, testo, condizione o area di destinazione per mostrarlo o nasconderlo nella lettera.
 1. Per modificare un modulo di testo in linea o modificabile, seleziona l&#39;icona **Modifica** pertinente ( ![edittextmodule](assets/edittextmodule.png)) oppure fai doppio clic sul modulo di testo corrispondente nell&#39;anteprima della lettera.
 
    Il sistema visualizza un editor di testo per modificare e formattare il testo.
@@ -150,18 +150,18 @@ Nella scheda del contenuto, gestisci il contenuto, ad esempio frammenti di docum
 
    ![letterbackgroundcolor](assets/letterbackgroundcolor.png)
 
-   È possibile selezionare direttamente un colore di base `**[A]**` presente nella tavolozza Colori di base oppure selezionare **Seleziona** dopo aver utilizzato il cursore `**[B]**` per scegliere la tonalità appropriata del colore.
+   È possibile selezionare direttamente un colore di base `**[A]**` presente nella tavolozza Colori di base oppure selezionare **Select** dopo aver utilizzato il dispositivo di scorrimento `**[B]**` per scegliere la tonalità appropriata del colore.
 
-   Se necessario, è anche possibile passare alla scheda Avanzate per selezionare la tonalità, la luminosità e la saturazione `**[C]**` appropriate per creare il colore preciso, quindi selezionare Seleziona `**[D]**` per applicare il colore per evidenziare il testo.
+   Se necessario, è anche possibile passare alla scheda Avanzate per selezionare la tonalità, la luminosità e la saturazione `**[C]**` appropriate per creare il colore preciso, quindi selezionare Select `**[D]**` per applicare il colore per evidenziare il testo.
 
    ![textbackgroundcolor](assets/textbackgroundcolor.png)
 
-1. Apporta le modifiche appropriate al contenuto e al formato e seleziona **Salva**. Selezionare ( ![editnextmoduleccr](assets/editnextmoduleccr.png)) per spostarsi tra moduli di testo modificabili oppure selezionare **Salva e Successivo** per salvare le modifiche e passare al successivo modulo di testo modificabile.
+1. Apporta le modifiche appropriate al contenuto e al formato e seleziona **Salva**. Select ( ![editnextmoduleccr](assets/editnextmoduleccr.png)) per spostarsi tra moduli di testo modificabili oppure selezionare **Salva e Successivo** per salvare le modifiche e passare al successivo modulo di testo modificabile.
 1. Il sistema visualizza anche le variabili non compilate per ciascuno dei rami. Quando non ci sono variabili vuote, le variabili vuote vengono visualizzate come 0. Se è presente una variabile non compilata, puoi selezionare un ramo per espanderla e individuare la variabile non compilata. Utilizza la barra degli strumenti del contenuto per eliminare il contenuto, aumentare/ridurre il rientro del contenuto e inserire interruzioni di pagina prima/dopo il contenuto.
 
    È possibile inserire interruzioni di pagina al di sopra e al di sotto dei moduli dati anche quando fanno parte di elenchi e condizioni.
 
-1. Selezionare Apri/chiudi variabile di contenuto ( ![opencontentvariables](assets/opencontentvariables.png)) per aprire le variabili di contenuto e compilarle in modo appropriato.
+1. Select Apri/chiudi variabile di contenuto ( ![opencontentvariables](assets/opencontentvariables.png)) per aprire le variabili di contenuto e compilarle in modo appropriato.
 1. Una volta compilata correttamente la variabile non compilata, il conteggio della variabile non compilata viene impostato su 0.
 
    Nell’interfaccia utente per la creazione di corrispondenza, il conteggio delle variabili non compilate viene visualizzato a ogni livello della gerarchia di qualsiasi modulo che contiene almeno una variabile. Se un modulo contiene variabili non compilate, il conteggio viene visualizzato a livello di variabile, modulo, area di destinazione e modello di lettera.
@@ -218,9 +218,9 @@ Nella scheda del contenuto, gestisci il contenuto, ad esempio frammenti di docum
 
 ### Gestisci allegati {#manage-attachments}
 
-1. Seleziona **Allegati**. Gestione corrispondenza visualizza gli allegati disponibili, in base alle impostazioni configurate durante la creazione del modello di lettera.
+1. **Allegati** Select. Gestione corrispondenza visualizza gli allegati disponibili, in base alle impostazioni configurate durante la creazione del modello di lettera.
 1. È possibile scegliere di non inviare un allegato insieme alla lettera toccando l&#39;icona di visualizzazione e selezionare la croce nell&#39;allegato per eliminarlo dalla lettera. Per gli allegati specificati, durante la creazione di un modello di lettera, come Obbligatorio, le icone Visualizza ed Elimina sono disattivate.
-1. Seleziona l&#39;icona Accesso libreria ( ![accesso libreria](assets/libraryaccess.png)) per accedere alla libreria dei contenuti e inserire risorse DAM come allegati.
+1. Select: icona Accesso libreria ( ![accesso libreria](assets/libraryaccess.png)) per accedere alla libreria dei contenuti e inserire risorse DAM come allegati.
 
    >[!NOTE]
    >
@@ -369,7 +369,7 @@ Di seguito sono riportati i vantaggi e le funzionalità disponibili nell’antep
 
 **Vantaggi di Mobile Forms/Anteprima HTML**
 
-* **Selezionare un valore di campo dati per evidenziare il campo dati corrispondente**: nell&#39;interfaccia utente Crea corrispondenza è possibile selezionare un valore di campo dati nella lettera per evidenziare il campo dati corrispondente nella scheda Dati. Per ulteriori informazioni, vedere [Immettere i dati](#enterdata).
+* **Select un valore di campo dati per evidenziare il campo dati corrispondente**: nell&#39;interfaccia utente Crea corrispondenza è possibile selezionare un valore di campo dati nella lettera per evidenziare il campo dati corrispondente nella scheda Dati. Per ulteriori informazioni, vedere [Immettere i dati](#enterdata).
 
 * **Supporto browser**: i browser ritirano gradualmente il supporto per NPAPI, influendo sull&#39;anteprima PDF della lettera. Questo non influisce sull’anteprima di una lettera nei moduli HTML/mobili.
 * **Evidenzia contenuto modificabile in una lettera**: nell&#39;interfaccia utente Crea corrispondenza è possibile selezionare Evidenzia contenuto modificabile per evidenziare tutto il contenuto modificabile nella lettera in grigio. Per ulteriori informazioni, vedere [Gestione contenuto](#managecontent).
