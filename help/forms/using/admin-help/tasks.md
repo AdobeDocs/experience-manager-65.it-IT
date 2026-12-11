@@ -96,7 +96,7 @@ Per ogni assegnazione di attività, l’elenco mostra le informazioni seguenti:
 
 **Rifiuto:** un’attività inoltrata è stata rifiutata oppure un’attività è stata restituita a un elenco di lavoro senza essere stata completata.
 
-**Reclamo:** l’utente ha reclamato l’attività in un elenco di lavoro condiviso.
+**Presa in carico:** l’utente ha preso i carico l’attività in un elenco di lavoro condiviso.
 
 **Escalation:** è trascorso un tempo predeterminato (come impostato nell’azione utente in Workbench) senza interazione da parte dell’utente e l’attività è stata assegnata a un altro utente.
 

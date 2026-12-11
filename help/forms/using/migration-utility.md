@@ -51,13 +51,13 @@ L&#39;utilità di migrazione converte le [risorse Forms adattive](../../forms/us
 
 **Se è presente un aggiornamento sul posto**
 
-Se hai eseguito un aggiornamento sul posto, l’istanza aggiornata dispone già delle risorse e dei documenti. Tuttavia, prima di poter utilizzare le risorse e i documenti, è necessario installare il [pacchetto di compatibilità AEMFD](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it) (incluso il pacchetto di compatibilità per Gestione corrispondenza)
+Se hai eseguito un aggiornamento sul posto, l’istanza aggiornata dispone già delle risorse e dei documenti. Tuttavia, prima di poter utilizzare le risorse e i documenti, è necessario installare il [pacchetto di compatibilità AEMFD](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=en) (incluso il pacchetto di compatibilità per Gestione corrispondenza)
 
 È quindi necessario aggiornare le risorse e i documenti [eseguendo l&#39;utilità di migrazione](#runningmigrationutility).
 
 **In caso di installazione fuori sede**
 
-Se si tratta di un&#39;installazione fuori sede (nuova), prima di poter utilizzare le risorse e i documenti, è necessario installare il [pacchetto di compatibilità AEMFD](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it) (incluso il pacchetto di compatibilità per Gestione corrispondenza).
+Se si tratta di un&#39;installazione fuori sede (nuova), prima di poter utilizzare le risorse e i documenti, è necessario installare il [pacchetto di compatibilità AEMFD](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=en) (incluso il pacchetto di compatibilità per Gestione corrispondenza).
 
 Quindi devi importare il pacchetto di risorse (zip o cmp) nella nuova configurazione e quindi aggiornare le risorse e i documenti eseguendo [l&#39;utilità di migrazione](#runningmigrationutility). Adobe consiglia di creare le risorse nella nuova configurazione solo dopo aver eseguito l’utility di migrazione.
 
@@ -130,7 +130,7 @@ Quando si esegue l&#39;utilità di migrazione per la prima volta, viene creato u
 
    * Eseguire la migrazione dei servizi di configurazione cloud di AEM Forms per utilizzare il nuovo paradigma del servizio cloud in base al contesto, che include l&#39;interfaccia utente touch (in `/conf`). Durante la migrazione dei servizi di configurazione cloud di AEM Forms, i servizi cloud in `/etc` vengono spostati in `/conf`. Se non si dispone di personalizzazioni dei servizi cloud che dipendono dai percorsi legacy (`/etc`), Adobe consiglia di eseguire l&#39;utilità di migrazione dopo l&#39;aggiornamento alla versione 6.5. Per ulteriori informazioni, utilizzare l&#39;interfaccia utente touch della configurazione cloud. Se sono presenti personalizzazioni di servizi cloud esistenti, continuare a utilizzare l&#39;interfaccia utente classica nella configurazione aggiornata fino a quando le personalizzazioni non vengono aggiornate in modo da allinearle ai percorsi migrati (`/conf`), quindi eseguire l&#39;utilità di migrazione.
 
-   Per eseguire la migrazione di **AEM Forms Cloud Services**, che include quanto segue, selezionare Migrazione configurazione cloud AEM Forms (la migrazione della configurazione cloud è indipendente dal pacchetto di compatibilità AEMFD). Seleziona AEM Forms Cloud Configurations Migration (Migrazione configurazioni cloud), quindi nella pagina Configuration Migration (Migrazione configurazione) seleziona **Start Migration** (Avvia migrazione):
+   Per eseguire la migrazione di **AEM Forms Cloud Services**, che include quanto segue, selezionare Migrazione configurazione cloud AEM Forms (la migrazione della configurazione cloud è indipendente dal pacchetto di compatibilità AEMFD). Select AEM Forms Cloud Configurations Migration (Migrazione configurazioni Cloud), quindi nella pagina Configuration Migration (Migrazione configurazione), selezionare **Start Migration** (Avvia migrazione):
 
    * Servizi cloud del modello dati modulo
 

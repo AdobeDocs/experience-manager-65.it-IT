@@ -93,7 +93,7 @@ Il connettore supporta quanto segue:
 
 ### Installazione standard {#standard-installation}
 
-La Distribuzione di software viene utilizzata per distribuire funzionalità, esempi e hotfix dei prodotti. Per informazioni dettagliate, vedere la [documentazione sulla distribuzione software](https://experienceleague.adobe.com/docs/experience-cloud/software-distribution/home.html?lang=it#software-distribution).
+La Distribuzione di software viene utilizzata per distribuire funzionalità, esempi e hotfix dei prodotti. Per informazioni dettagliate, vedere la [documentazione sulla distribuzione software](https://experienceleague.adobe.com/docs/experience-cloud/software-distribution/home.html#software-distribution).
 
 
 #### Integrazione con AEM {#integrating-with-aem}
@@ -142,7 +142,7 @@ Per elenco consentiti dei bundle in AEM, effettua le seguenti operazioni:
 
 1. Passa alla console di gestione OSGi: http://localhost:4502/system/console/configMgr.
 1. Cerca il servizio &quot;Apache Sling Login Admin Whitelist&quot;.
-1. Seleziona **Ignora la whitelist**.
+1. Select **Ignora la whitelist**.
 1. Aggiungi `com.day.cq.dam.cq-dam-jcr-connectors` nei bundle della whitelist per impostazione predefinita
 1. Fai clic su Salva.
 

@@ -230,7 +230,7 @@ In questa tabella vengono fornite alcune linee guida che è possibile utilizzare
 
 ## Panoramica sulla creazione di una lettera {#overview-of-creating-a-letter}
 
-1. Selezionare il layout appropriato che funge da base per la lettera e creare una lettera.
+1. Select il layout appropriato che funge da base per la lettera e la creazione di una lettera.
 1. Aggiungi moduli di dati o frammenti di layout alla lettera e configurali.
 1. Scegli di visualizzare in anteprima la corrispondenza.
 1. Modifica e imposta campi, variabili, contenuto e allegati.
@@ -248,17 +248,17 @@ Per creare una corrispondenza è necessario disporre quanto segue:
 
 ## Creare un modello di lettera {#create-a-letter-template}
 
-### Seleziona un layout e immetti le proprietà della lettera {#select-a-layout-and-enter-the-letter-properties}
+### Select un layout e immetti le proprietà della lettera {#select-a-layout-and-enter-the-letter-properties}
 
-1. Selezionare **Forms** > **Lettere**.
+1. Select **Forms** > **Lettere**.
 
-1. Selezionare **Crea > Lettera**. Gestione della corrispondenza visualizza i layout disponibili (XDP). Questi layout provengono da Designer. I layout includono anche i modelli di lettera forniti da Gestione corrispondenza. Per ulteriori informazioni sui modelli di Gestione della corrispondenza, vedere [Modelli di lettere di riferimento](/help/forms/using/reference-cm-layout-templates.md). Per aggiungere layout personalizzati, crea file XDP (layout) in Designer e quindi [caricali in AEM Forms](/help/forms/using/get-xdp-pdf-documents-aem.md).
+1. Select **Crea > Lettera**. Gestione della corrispondenza visualizza i layout disponibili (XDP). Questi layout provengono da Designer. I layout includono anche i modelli di lettera forniti da Gestione corrispondenza. Per ulteriori informazioni sui modelli di Gestione della corrispondenza, vedere [Modelli di lettere di riferimento](/help/forms/using/reference-cm-layout-templates.md). Per aggiungere layout personalizzati, crea file XDP (layout) in Designer e quindi [caricali in AEM Forms](/help/forms/using/get-xdp-pdf-documents-aem.md).
 
    ![create-letter](assets/create-letter.png)
 
-1. Seleziona un layout toccandolo e seleziona **Avanti**.
+1. Per Select un layout, toccarlo e selezionare **Avanti**.
 
-   ![Seleziona il layout per creare una lettera](assets/selectlayout.png)
+   ![Layout Select per creare una lettera](assets/selectlayout.png)
 
 1. Immetti le proprietà per la corrispondenza e seleziona **Salva:**
 
@@ -266,12 +266,12 @@ Per creare una corrispondenza è necessario disporre quanto segue:
    * **Nome:** Il nome univoco della lettera. Non possono esistere due lettere con lo stesso nome in nessuno stato. Nel campo Nome è possibile immettere solo caratteri, numeri e trattini in lingua inglese. Il campo Nome viene compilato automaticamente in base al campo Titolo. I caratteri speciali, gli spazi, i numeri e i caratteri non inglesi immessi nel campo Titolo vengono sostituiti da trattini nel campo Nome. Anche se il valore nel campo Titolo viene copiato automaticamente nel Nome, è possibile modificarlo.
    * **Descrizione (facoltativo):** Descrivere la lettera per il riferimento.
    * **Dizionario dati (facoltativo)**: il dizionario dati può essere associato alla corrispondenza. Le risorse inserite successivamente in questa corrispondenza devono avere lo stesso dizionario dati scelto per la corrispondenza in questo campo o nessun dizionario dati.
-   * **Tag (facoltativo):** Selezionare i tag da applicare alla corrispondenza. Puoi anche immettere un nome di tag nuovo/personalizzato e premere Invio per crearlo.
-   * **Processo post (facoltativo):** Selezionare il processo di post da applicare al modello di lettera. Esistono processi di post predefiniti e quelli creati con AEM, ad esempio e-mail e stampa.
+   * **Tag (facoltativo):** Select i tag da applicare alla corrispondenza. Puoi anche immettere un nome di tag nuovo/personalizzato e premere Invio per crearlo.
+   * **Processo post (facoltativo):** Select il processo di post da applicare al modello di lettera. Esistono processi di post predefiniti e quelli creati con AEM, ad esempio e-mail e stampa.
 
    ![Proprietà corrispondenza](assets/createcorrespondenceproperties.png)
 
-1. Il sistema visualizza un messaggio: &quot;Lettera creata correttamente&quot;. (nel messaggio di avviso) Seleziona **Apri** per configurare i moduli di dati e i frammenti di layout in esso contenuti. Oppure seleziona **Fine** per tornare alla pagina precedente.
+1. Il sistema visualizza un messaggio: &quot;Lettera creata correttamente&quot;. (nel messaggio di avviso) Select **Apri** per configurare i moduli di dati e i frammenti di layout in esso contenuti. Oppure seleziona **Fine** per tornare alla pagina precedente.
 
    ![Messaggio di avviso: lettera creata correttamente](assets/createcorrespondencecreated.png)
 
@@ -285,11 +285,11 @@ Quando, dopo aver creato una corrispondenza, selezioni Apri, Gestione corrispond
 >
 >Puoi anche scegliere di selezionare l’icona Modifica per una lettera nella pagina Lettere per inserire in una lettera moduli di dati e frammenti di layout e configurarli.
 
-1. Selezionare **Inserisci** per ciascuna sottomaschera e selezionare Moduli dati o un frammento di layout da inserire in ciascuna sottomaschera.
+1. Select **Inserisci** per ciascuna sottomaschera e seleziona Moduli dati o un frammento di layout da inserire in ciascuna sottomaschera.
 
    ![Inserire moduli di dati e frammenti di layout](assets/insertdmandlf.png)
 
-1. Seleziona Modulo dati o Frammento layout per queste opzioni per ciascuna sottomaschera, quindi scegli i Moduli dati o i Frammenti layout da inserire. Un frammento di layout consente di inserire ulteriori moduli di dati o frammenti di layout in esso in base alla progettazione (fino a quattro livelli).
+1. Modulo dati Select o frammento layout per queste opzioni per ciascuna sottomaschera, quindi scegliere i moduli dati o i frammenti layout da inserire. Un frammento di layout consente di inserire ulteriori moduli di dati o frammenti di layout in esso in base alla progettazione (fino a quattro livelli).
 
    ![nestedlf](assets/nestedlf.png)
 
@@ -315,8 +315,8 @@ Quando, dopo aver creato una corrispondenza, selezioni Apri, Gestione corrispond
    In questa pagina è inoltre possibile eseguire le operazioni seguenti per ciascuna delle risorse nelle sottomaschere:
 
    1. **Modifica l&#39;ordine delle risorse**: trascina una risorsa con l&#39;icona Riordina per una risorsa ( ![trascinala](assets/dragndrop.png)).
-   1. **Elimina risorse**: seleziona l&#39;icona Elimina accanto a una risorsa per eliminarla.
-   1. **Anteprima risorse**: seleziona l&#39;icona Mostra anteprima ( ![showpreview](assets/showpreview.png)) accanto a una risorsa.
+   1. **Elimina risorse**: Select l&#39;icona Elimina accanto a una risorsa per eliminarla.
+   1. **Anteprima risorse**: Select l&#39;icona mostra anteprima ( ![showpreview](assets/showpreview.png)) accanto a una risorsa.
 
 1. Seleziona **Avanti**.
 1. La pagina Dati descrive in dettaglio come vengono utilizzati i campi dati e le variabili nel modello. I dati possono essere collegati a origini dati quali un dizionario dati o un input utente. Ogni campo definisce le proprietà da cui il dizionario dati mappa i dati o quale didascalia viene visualizzata per i campi di input dell’utente.
@@ -352,13 +352,13 @@ Quando, dopo aver creato una corrispondenza, selezioni Apri, Gestione corrispond
 
 ### Impostare gli allegati {#set-up-the-attachments}
 
-1. Seleziona **Aggiungi risorsa**.
-1. Nella schermata Seleziona risorsa, seleziona le risorse da allegare alla lettera e fai clic su **Fine**. Devi prima caricare le risorse in Assets. È consigliabile allegare solo documenti di PDF e Microsoft Office, ma è anche possibile allegare immagini. Per ulteriori informazioni sul caricamento di risorse in DAM, vedi [Caricamento di Assets](/help/assets/manage-assets.md).
+1. Select **Aggiungi risorsa**.
+1. Nella schermata Select Asset, seleziona le risorse da allegare alla lettera e fai clic su **Fine**. Devi prima caricare le risorse in Assets. È consigliabile allegare solo documenti di PDF e Microsoft Office, ma è anche possibile allegare immagini. Per ulteriori informazioni sul caricamento di risorse in DAM, vedi [Caricamento di Assets](/help/assets/manage-assets.md).
 1. Per bloccare l&#39;ordine delle risorse nell&#39;elenco in modo che l&#39;Aggiustatore richieste di risarcimento non possa modificarlo, selezionare **Blocca ordine**. Se non si seleziona questa opzione, l&#39;Aggiustatore richieste di rimborso può modificare l&#39;ordine delle voci di elenco.
 1. Per modificare l&#39;ordine delle risorse, trascina e rilascia una risorsa contenente l&#39;icona Riordina per una risorsa ( ![trascinamento](assets/dragndrop.png)).
-1. Seleziona **Modifica** davanti a un allegato e specifica un allegato come Obbligatorio se non vuoi che l&#39;autore possa eliminarlo. Specificate un allegato come Selezionato se desiderate che sia preselezionato nell&#39;interfaccia CCR.
-1. Seleziona **Accesso libreria** per concedere l&#39;accesso alla libreria. Se l&#39;accesso alla libreria è abilitato, l&#39;Aggiustatore attestazioni può accedere alla libreria dei contenuti durante la creazione di una lettera e l&#39;inserimento di allegati.
-1. Selezionare **Configurazione allegati** e specificare il numero massimo di allegati.
+1. Select **Modifica** davanti a un allegato e specifica un allegato come Obbligatorio se non vuoi che l&#39;autore possa eliminarlo. Specificate un allegato come Selezionato se desiderate che sia preselezionato nell&#39;interfaccia CCR.
+1. **Accesso alla libreria** di Select per concedere l&#39;accesso alla libreria. Se l&#39;accesso alla libreria è abilitato, l&#39;Aggiustatore attestazioni può accedere alla libreria dei contenuti durante la creazione di una lettera e l&#39;inserimento di allegati.
+1. Configurazione degli allegati **di Select** e specificare il numero massimo di allegati.
 
 1. Seleziona **Salva**. La corrispondenza viene creata ed elencata nella pagina Lettere.
 
@@ -484,7 +484,7 @@ I seguenti valori nella tabella
 È possibile utilizzare un modello di lettera esistente per creare rapidamente un modello di lettera con proprietà, contenuto e risorse ereditate simili, ad esempio frammenti di documento e dizionario dati. A questo scopo, copia e incolla una lettera.
 
 1. Nella pagina Lettere selezionare una o più lettere. Nell’interfaccia utente viene visualizzata l’icona Copia.
-1. Seleziona Copia. Nell’interfaccia viene visualizzata l’icona Incolla. Puoi anche scegliere di entrare in una cartella prima di incollarla. Cartelle diverse possono contenere risorse con gli stessi nomi. Per ulteriori informazioni sulle cartelle, consulta [Cartelle e organizzazione delle risorse](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
-1. Seleziona Incolla. Viene visualizzata la finestra di dialogo Incolla. Se si copiano e si incollano le lettere nello stesso punto, il sistema assegna automaticamente nomi e titoli alle nuove copie di lettere, ma è possibile modificare i titoli e i nomi delle lettere.
+1. Select Copy Nell’interfaccia viene visualizzata l’icona Incolla. Puoi anche scegliere di entrare in una cartella prima di incollarla. Cartelle diverse possono contenere risorse con gli stessi nomi. Per ulteriori informazioni sulle cartelle, consulta [Cartelle e organizzazione delle risorse](/help/forms/using/import-export-forms-templates.md#folders-and-organizing-assets).
+1. Incolla Select. Viene visualizzata la finestra di dialogo Incolla. Se si copiano e si incollano le lettere nello stesso punto, il sistema assegna automaticamente nomi e titoli alle nuove copie di lettere, ma è possibile modificare i titoli e i nomi delle lettere.
 1. Se necessario, modificare il Titolo e il Nome con cui si desidera salvare la copia della lettera.
-1. Seleziona Incolla. Viene creata la copia della lettera. Ora puoi apportare le modifiche richieste nella nuova lettera creata.
+1. Incolla Select. Viene creata la copia della lettera. Ora puoi apportare le modifiche richieste nella nuova lettera creata.

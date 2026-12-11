@@ -96,7 +96,7 @@ Per utenti e gruppi, puoi configurare le seguenti notifiche:
 * assegnazioni attività
 * scadenze
 
-Per generare notifiche e-mail per un gruppo, specifica un indirizzo e-mail per il gruppo in Gestione utenti. <!--Fix broken link See Setting up and organizing users -->Quando Forms Workflow invia una notifica e-mail a un gruppo, ogni membro del gruppo che dispone di un indirizzo e-mail specificato la riceva. Quando un membro del gruppo riceve una notifica e-mail e desidera richiedere l’attività, deve fare clic sul relativo collegamento nella notifica e-mail, che apre la pagina dei dettagli dell’attività nell’area di lavoro. Da questo punto, il membro può effettuare una richiesta, oppure effettuare una richiesta e aprire l’elemento di lavoro.
+Per generare notifiche e-mail per un gruppo, specifica un indirizzo e-mail per il gruppo in Gestione utenti. <!--Fix broken link See Setting up and organizing users -->Quando Forms Workflow invia una notifica e-mail a un gruppo, ogni membro del gruppo che dispone di un indirizzo e-mail specificato la riceva. Quando un membro del gruppo riceve una notifica e-mail e desidera prendere in carico l’attività, deve fare clic sul relativo collegamento nella notifica e-mail, che apre la pagina dei dettagli dell’attività nell’area di lavoro. Da questo punto, il membro può prendere in carico oppure prendere in carico e aprire l’elemento di lavoro.
 
 >[!NOTE]
 >
@@ -206,7 +206,7 @@ Solo per le notifiche di attività, Forms Workflow include due configurazioni di
 
   `https://@@notification-host@@:<PORT>/workpace/Main.html?taskId=@@taskid@@`
 
-* ClaimTask è disponibile per i tipi di notifica Gruppo - Promemoria e Gruppo - Assegnazione attività. Questo URL fornisce un collegamento alla pagina dei dettagli dell’attività nell’area di lavoro, in cui l’utente può effettuare una richiesta oppure effettuare una richiesta e aprire l’elemento di lavoro. Trascinando l’URL di ClaimTask nella casella Modello notifica, l’URL viene visualizzato nel formato seguente:
+* ClaimTask è disponibile per i tipi di notifica Gruppo - Promemoria e Gruppo - Assegnazione attività. Questo URL fornisce un collegamento alla pagina dei dettagli dell’attività nell’area di lavoro, in cui l’utente può prendere in carico oppure prendere in carico e aprire l’elemento di lavoro. Trascinando l’URL di ClaimTask nella casella Modello notifica, l’URL viene visualizzato nel formato seguente:
 
   `https://@@notification-host@@:<PORT>/workpace/Main.html?taskId=@@taskid@@`
 

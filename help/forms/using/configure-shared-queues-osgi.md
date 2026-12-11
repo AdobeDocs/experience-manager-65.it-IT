@@ -51,8 +51,8 @@ Casella in entrata AEM consente di condividere un singolo o tutti gli elementi d
 
 Per condividere tutti gli elementi di una casella in entrata con un altro utente, effettua le seguenti operazioni:
 
-1. Accedi all’istanza di AEM. Selezionare l&#39;icona ![Posta in arrivo](assets/bell.svg) e selezionare **[!UICONTROL Visualizza tutto]**. Viene visualizzato un elenco degli elementi della casella in entrata.
-1. Seleziona l&#39;icona ![Visualizza selettore](assets/viewlist.svg) o ![Visualizza selettore](assets/calendar.svg) accanto al pulsante **[!UICONTROL Crea]** e seleziona **[!UICONTROL Impostazioni]**. Viene visualizzata la finestra di dialogo delle impostazioni.
+1. Accedi all’istanza di AEM. Select l&#39;icona ![Posta in arrivo](assets/bell.svg) e selezionare **[!UICONTROL Visualizza tutto]**. Viene visualizzato un elenco degli elementi della casella in entrata.
+1. Select l&#39;icona ![Visualizza selettore](assets/viewlist.svg) o ![Visualizza selettore](assets/calendar.svg) accanto al pulsante **[!UICONTROL Crea]** e selezionare **[!UICONTROL Impostazioni]**. Viene visualizzata la finestra di dialogo delle impostazioni.
 1. Apri la scheda **[!UICONTROL Condividi]** nella finestra di dialogo delle impostazioni.
 1. Immettere il nome di un utente nella casella di testo **[!UICONTROL Concedi l&#39;accesso agli elementi della Posta in arrivo]** e selezionare **[!UICONTROL Concedi]**. Ripeti il passaggio per aggiungere altri utenti. Tutti gli utenti con accesso agli elementi vengono visualizzati nella sezione **Nome utente**.
 1. Seleziona **[!UICONTROL Salva]**.
@@ -65,8 +65,8 @@ Per condividere tutti gli elementi di una casella in entrata con un altro utente
 
 Per condividere un elemento della Casella in entrata con un altro utente, effettuare le seguenti operazioni:
 
-1. Accedi all’istanza di AEM. Selezionare l&#39;icona ![Posta in arrivo](assets/bell.svg) e selezionare **[!UICONTROL Visualizza tutto]**. Viene visualizzato un elenco degli elementi della casella in entrata.
-1. Selezionare un elemento e selezionare **[!UICONTROL Condividi]**. Viene visualizzata una finestra di dialogo.
+1. Accedi all’istanza di AEM. Select l&#39;icona ![Posta in arrivo](assets/bell.svg) e selezionare **[!UICONTROL Visualizza tutto]**. Viene visualizzato un elenco degli elementi della casella in entrata.
+1. Select un elemento e selezionare **[!UICONTROL Condividi]**. Viene visualizzata una finestra di dialogo.
 1. Immettere il nome di un utente nella casella di testo Aggiungi utenti per condividere l&#39;elemento e selezionare **[!UICONTROL Aggiungi]**. Ripeti il passaggio per aggiungere altri utenti. Tutti gli utenti con accesso agli elementi vengono visualizzati nella sezione **[!UICONTROL Nome utente]**.
 1. Seleziona **[!UICONTROL Salva]**.
 
@@ -79,8 +79,8 @@ Per condividere un elemento della Casella in entrata con un altro utente, effett
 
 Puoi richiedere l’accesso agli elementi della casella in entrata di un altro utente. Una volta concesso l’accesso, puoi visualizzare, richiedere e intraprendere azioni appropriate sugli elementi condivisi. Per richiedere l’accesso agli elementi della casella in entrata di un altro utente, effettua le seguenti operazioni:
 
-1. Accedi all’istanza di AEM. Seleziona l&#39;icona ![Visualizza selettore](assets/bell.svg) e seleziona **[!UICONTROL Visualizza tutto]**.
-1. Seleziona l&#39;icona ![Visualizza selettore](assets/viewlist.svg) o ![Visualizza selettore](assets/calendar.svg) accanto al pulsante **[!UICONTROL Crea]** e seleziona **[!UICONTROL Impostazioni]**. Viene visualizzata la finestra di dialogo delle impostazioni.
+1. Accedi all’istanza di AEM. Select l&#39;icona ![Visualizza selettore](assets/bell.svg) e selezionare **[!UICONTROL Visualizza tutto]**.
+1. Select l&#39;icona ![Visualizza selettore](assets/viewlist.svg) o ![Visualizza selettore](assets/calendar.svg) accanto al pulsante **[!UICONTROL Crea]** e selezionare **[!UICONTROL Impostazioni]**. Viene visualizzata la finestra di dialogo delle impostazioni.
 1. Immettere il nome di un utente nella casella di testo **[!UICONTROL Richiedi accesso agli elementi della casella in entrata dell&#39;utente]** e selezionare **[!UICONTROL Richiedi]**. Viene inviata una richiesta all’utente, il cui stato viene visualizzato in base al nome dell’utente. Ripeti il passaggio per aggiungere altri utenti.
 1. Seleziona **[!UICONTROL Salva]**. La richiesta viene inviata come elemento della casella in entrata agli utenti. L’utente può selezionare l’elemento e selezionare Approva o Rifiuta per concedere o rifiutare l’accesso.
 
@@ -89,10 +89,10 @@ Puoi richiedere l’accesso agli elementi della casella in entrata di un altro u
 
 Puoi iniziare a lavorare su un elemento condiviso solo dopo averlo richiesto. Impedisce a più utenti di lavorare su un singolo elemento. Per richiedere un oggetto, effettuare le seguenti operazioni:
 
-1. Accedi all’istanza di AEM. Selezionare l&#39;icona Posta in arrivo ![Posta in arrivo](assets/bell.svg) e selezionare **[!UICONTROL Visualizza tutto]**.
-1. Seleziona l&#39;icona ![Solo contenuto](assets/railleft.svg) per aprire il selettore di filtri.
-1. Selezionare l&#39;elenco a discesa **[!UICONTROL Seleziona assegnatario]** per visualizzare e selezionare gli utenti che hanno condiviso con te gli elementi della loro casella in entrata.
-1. Selezionare un elemento e selezionare **[!UICONTROL Attestazione]**. L&#39;elemento viene aggiunto alla Posta in arrivo.
+1. Accedi all’istanza di AEM. Select l&#39;icona Posta in arrivo ![Posta in arrivo](assets/bell.svg) e selezionare **[!UICONTROL Visualizza tutto]**.
+1. Select l&#39;icona ![Solo contenuto](assets/railleft.svg) per aprire il selettore di filtri.
+1. Select l&#39;elenco a discesa **[!UICONTROL Assegnatario Select]** per visualizzare e selezionare gli utenti che hanno condiviso con te gli elementi della loro casella in entrata.
+1. Select un elemento e selezionare **[!UICONTROL Attestazione]**. L&#39;elemento viene aggiunto alla Posta in arrivo.
 
 ## Rilascia articoli richiesti {#release-items}
 
@@ -100,8 +100,8 @@ Puoi lavorare su un elemento condiviso solo dopo averlo richiesto. Gli altri ute
 
 Per rilasciare un elemento, effettua le seguenti operazioni:
 
-1. Accedi all’istanza di AEM. Selezionare l&#39;icona Posta in arrivo ![Posta in arrivo](assets/bell.svg) e selezionare **[!UICONTROL Visualizza tutto]**. Viene visualizzato un elenco degli elementi della casella in entrata.
-1. Selezionare l&#39;elemento da rilasciare e selezionare **[!UICONTROL UnClaim]**. L&#39;elemento viene aggiunto nuovamente al pool. Gli altri utenti possono richiedere l&#39;oggetto.
+1. Accedi all’istanza di AEM. Select l&#39;icona Posta in arrivo ![Posta in arrivo](assets/bell.svg) e selezionare **[!UICONTROL Visualizza tutto]**. Viene visualizzato un elenco degli elementi della casella in entrata.
+1. Select l&#39;elemento da rilasciare e selezionare **[!UICONTROL UnClaim]**. L&#39;elemento viene aggiunto nuovamente al pool. Gli altri utenti possono richiedere l&#39;oggetto.
 
 ## Limitazioni {#limitations}
 

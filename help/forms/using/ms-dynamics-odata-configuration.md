@@ -32,7 +32,7 @@ ht-degree: 2%
 
 | Versione | Collegamento articolo |
 | -------- | ---------------------------- |
-| AEM as a Cloud Service | [Fai clic qui](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/integrate/use-form-data-model/ms-dynamics-odata-configuration.html?lang=it) |
+| AEM as a Cloud Service | [Fai clic qui](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/forms/integrate/use-form-data-model/ms-dynamics-odata-configuration.html) |
 | AEM 6.5 | Questo articolo |
 
 ![integrazione dei dati](assets/data-integeration.png)
@@ -133,7 +133,7 @@ Per registrare un client OAuth nel computer Active Directory Federation Services
 La configurazione di **MS Dynamics OData Cloud Service (servizio OData)** include la configurazione predefinita di OData. Per configurarlo per la connessione al servizio Microsoft Dynamics, eseguire le operazioni seguenti.
 
 1. Passa a **[!UICONTROL Strumenti > Servizi cloud > Origini dati]** e seleziona la cartella di configurazione `global`.
-1. Selezionare la configurazione di **MS Dynamics OData Cloud Service (servizio OData)** e selezionare **[!UICONTROL Proprietà]**. Viene visualizzata la finestra di dialogo della proprietà di configurazione del servizio cloud.
+1. Configurazione di Select **MS Dynamics OData Cloud Service (servizio OData)** e selezionare **[!UICONTROL Proprietà]**. Viene visualizzata la finestra di dialogo della proprietà di configurazione del servizio cloud.
 
    Nella scheda **Impostazioni autenticazione**:
 
@@ -158,7 +158,7 @@ Quando installi il pacchetto AEM Forms, nell&#39;istanza AEM viene distribuito u
 
 Quando si apre il modello dati del modulo per la prima volta, si connette al servizio Microsoft Dynamics configurato e recupera le entità dall’istanza Microsoft Dynamics. Le entità &quot;contatto&quot; e &quot;lead&quot; di Microsoft Dynamics sono già aggiunte nel modello dati del modulo.
 
-Per rivedere il modello dati del modulo, vai a **[!UICONTROL Forms > Integrazioni dati]**. Seleziona **Microsoft Dynamics FDM** e fai clic su **Modifica** per aprire il modello dati del modulo in modalità di modifica. In alternativa, è possibile aprire il modello dati del modulo direttamente dal seguente URL:
+Per rivedere il modello dati del modulo, vai a **[!UICONTROL Forms > Integrazioni dati]**. Select **Microsoft Dynamics FDM** e fare clic su **Modifica** per aprire il modello dati del modulo in modalità di modifica. In alternativa, è possibile aprire il modello dati del modulo direttamente dal seguente URL:
 
 `https://'[server]:[port]'/aem/fdm/editor.html/content/dam/formsanddocuments-fdm/ms-dynamics-fdm`
 
