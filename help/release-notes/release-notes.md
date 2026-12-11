@@ -23,9 +23,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 0619d81cc1270ec91062fc1f4e4ca0a59a388cfc
+source-git-commit: d54bbb093ae561356a73044f9e6fa8e2f8caf6f1
 workflow-type: tm+mt
-source-wordcount: '8294'
+source-wordcount: '8287'
 ht-degree: 3%
 ---
 # [!DNL Adobe Experience Manager] 6.5 Note sulla versione più recente del Service Pack {#aem-service-pack-release-notes}
@@ -89,20 +89,20 @@ Gli elementi di rilievo del Service Pack 26 sono i seguenti:
 
 * Gli autori possono ora visualizzare il pulsante Formato (&quot;T&quot;) attivo nel menu in linea del componente Testo. Dopo che gli autori hanno applicato la formattazione in grassetto o corsivo, l’icona del pulsante è rimasta scura su uno sfondo grigio scuro e non ha rispettato il rapporto di contrasto minimo di 4,5:1 delle linee guida WCAG 2.1 AA. Il CSS aggiornato schiarisce l’icona, ripristinando il contrasto fornito dai service pack precedenti. (SITES-51864)
 
-* Nella scheda Assets dell’Editor pagina ora viene visualizzata una stringa tradotta nel menu a discesa Seleziona componenti, dopo aver scelto Paragrafi dal menu a discesa Immagini. In precedenza, la stringa &quot;OTHER&quot; appariva in inglese perché mancava nelle risorse di localizzazione. Il dizionario aggiornato fornisce la traduzione in tutte le lingue. (SITES-24525)
+* La scheda Assets nell’Editor pagina ora visualizza una stringa tradotta nel menu a discesa Componenti Select dopo aver scelto Paragrafi dal menu a discesa Immagini. In precedenza, la stringa &quot;OTHER&quot; appariva in inglese perché mancava nelle risorse di localizzazione. Il dizionario aggiornato fornisce la traduzione in tutte le lingue. (SITES-24525)
 
 
 
 
 * L’iframe ContextHub nell’Editor pagina ora dispone di un attributo titolo descrittivo. In precedenza, l&#39;elemento `contexthub-ui-iframe` non aveva alcun titolo, pertanto gli utenti di utilità di lettura dello schermo non erano in grado di identificarlo quando lo stato attivo veniva spostato su di esso. Il titolo ora viene visualizzato in ogni pagina e visualizzazione dell’editor, inclusi Canvas, Side Rail e Layout Preview. (SITES-24650)
-* Il pulsante Filtri nella barra dei filtri della console Sites non aggiunge etichette visibili sopra i campi Ricerche salvate e Seleziona directory di ricerca. Un controllo di audit ha segnalato che le etichette venivano visualizzate quando lo stato attivo lasciava il pulsante, quando veniva premuto un tasto o quando si faceva clic sul pulsante. Il test non è riuscito a riprodurre il comportamento, quindi non è stata necessaria alcuna modifica. (SITES-24706)
+* Il pulsante Filtri nella barra dei filtri della console Sites non aggiunge etichette visibili sopra i campi Ricerche salvate e Directory di ricerca di Select. Un controllo di audit ha segnalato che le etichette venivano visualizzate quando lo stato attivo lasciava il pulsante, quando veniva premuto un tasto o quando si faceva clic sul pulsante. Il test non è riuscito a riprodurre il comportamento, quindi non è stata necessaria alcuna modifica. (SITES-24706)
 * Ora i collegamenti nella console Sites per la navigazione nelle app sono più visibili. Il testo del collegamento ha un rapporto di contrasto di 4,5:1, ma lo spessore sottile e le dimensioni ridotte del carattere hanno reso i collegamenti difficili da vedere. Un font più grande e dimensioni maggiori facilitano la lettura del testo per gli utenti ipovedenti. (SITES-24723)
 * Gli assistenti vocali non visualizzano più il messaggio &quot;vuoto&quot; prima del contenuto della descrizione comando nella finestra modale Preferenze utente. In precedenza, l&#39;icona Info utilizzava `role="tooltip"` con un riferimento `aria-labelledby`, quindi NVDA leggeva prima un&#39;etichetta vuota. L&#39;icona ora utilizza `role="button"` e un `aria-label` di &quot;informazioni&quot; e la modifica si applica ai componenti del modulo Coral che condividono il modello. (SITES-24732)
 * Il pulsante Elimina nella finestra modale Elimina ora soddisfa il requisito di contrasto di 4.5:1 delle linee guida WCAG 1.4.3. In precedenza, il testo bianco su sfondo rosso dava un rapporto di 3,9:1 dopo che gli autori avevano selezionato un elemento e fatto clic su Elimina nella barra degli strumenti Azione. Il colore più scuro del pulsante rende l’etichetta leggibile per gli autori ipovedenti. (SITES-24772)
 * L&#39;intestazione Riferimenti nella barra Riferimenti della console Sites ora utilizza un elemento intestazione invece di `div`. In precedenza, gli assistenti vocali non riuscivano ad annunciare il testo come intestazione, pertanto gli utenti non riuscivano a spostarsi per intestazione. L&#39;intestazione viene visualizzata anche nella parte superiore della vista Riferimenti iniziale. (SITES-24967)
 * L’indicatore di messa a fuoco per i pulsanti a soffietto nella barra dei filtri della console Sites ora soddisfa il requisito di contrasto 3:1 di WCAG 1.4.11. In precedenza, l’indicatore blu mostrava un rapporto di 2,3:1 sullo sfondo, il che rendeva difficile trovare il pulsante del Pannello a soffietto Tag per gli utenti che utilizzano la tastiera. Il colore aggiornato offre agli utenti della tastiera un chiaro segnale di messa a fuoco. (SITES-24986)
 * L’indicatore della messa a fuoco per i pulsanti di scelta nella barra dei filtri della console Sites ora soddisfa il requisito di contrasto WCAG 1.4.11 di 3:1. In precedenza, l&#39;indicatore blu chiaro mostrava un rapporto di 1,7:1 sullo sfondo. Gli utenti che utilizzano la tastiera ora possono tenere traccia della loro posizione nel pannello a soffietto Data di modifica. (SITES-24987)
-* Il pulsante Seleziona accanto ai campi Percorso e Tag nella barra laterale dell’Editor pagina non utilizza più un’icona di casella di controllo. In precedenza, l’icona suggeriva di attivare o disattivare il pulsante, ma quest’ultimo apriva una finestra modale contenente la directory ad albero. Il pulsante Select ora comunica correttamente la sua funzione e lo stesso vale per i moduli Image e Teaser. (SITES-25210)
+* Il pulsante Select accanto ai campi Percorso e Tag nella barra laterale dell’Editor pagina non utilizza più l’icona di una casella di controllo. In precedenza, l’icona suggeriva di attivare o disattivare il pulsante, ma quest’ultimo apriva una finestra modale contenente la directory ad albero. Il pulsante Select ora comunica correttamente la sua funzione e lo stesso vale per i moduli Image e Teaser. (SITES-25210)
 * Gli assistenti vocali ora ignorano le miniature delle risorse nella barra laterale dell’Editor pagina. Precedentemente, ogni immagine conteneva del testo alternativo che duplicava il nome della risorsa visibile, in modo che gli utenti potessero ascoltare lo stesso testo due volte. Un attributo `alt` vuoto contrassegna l&#39;immagine come decorativa e mantiene il nome nel titolo della scheda. (SITES-25213)
 * Gli assistenti vocali riconoscono l’elenco dei componenti della barra laterale come un elenco. Un controllo di audit ha segnalato gli elementi come elementi non correlati, ma il test ha confermato che il markup utilizza un elemento elenco e voci elenco. Non è stata necessaria alcuna modifica del codice. (SITES-25214)
 * Le icone delle informazioni per i componenti nella barra laterale dell’Editor pagina sono più grandi e più facili da visualizzare. Precedentemente, le icone utilizzavano dimensioni molto piccole, pari a circa 12 px, che gli utenti ipovedenti avevano difficoltà a vedere. Le icone ora utilizzano le dimensioni medie.(SITES-25217)
@@ -116,7 +116,7 @@ Gli elementi di rilievo del Service Pack 26 sono i seguenti:
 * I pulsanti Ordina nell’intestazione della tabella della Vista a elenco della console Sites soddisfano ora il requisito di contrasto 3:1 delle linee guida WCAG 1.4.11. In precedenza, le icone grigio chiaro mostravano un rapporto di 1,5:1 sullo sfondo dell’intestazione. Il colore più scuro dell&#39;icona rende i pulsanti visibili agli autori ipovedenti. (SITES-25372)
 * La scheda Assets nella barra laterale dell’Editor pagina non viene più ricaricata quando lo stato attivo si sposta sul campo Filtro. In precedenza, quando si selezionava il campo vuoto, veniva attivato un ricaricamento e gli assistenti vocali annunciavano ogni volta un messaggio di caricamento. La scheda ora viene ricaricata solo dopo aver modificato il valore del filtro e aver premuto Invio. (SITES-25377)
 * L’icona campione selezionata nella finestra modale Annotation soddisfa ora il requisito di contrasto WCAG 1.4.11 di 3:1. In precedenza, il segno di spunta bianco mostrava un rapporto di appena 1,58:1 sui campioni di colore giallo, arancione e verde. L’icona aggiornata fornisce agli autori ipovedenti un chiaro indicatore. (SITES-25523)
-* L’elenco Componenti nel pannello laterale dell’Editor pagina non è più attivo dalla tastiera. Gli utenti che utilizzano la tastiera selezionano e spostano i componenti con i controlli nella finestra del contenuto, pertanto l’elenco dei pannelli laterali ha ripetuto la funzione. Una nota sotto il filtro del componente indica agli utenti della tastiera dove trovare i controlli. (SITES-40752)
+* L’elenco Componenti nel pannello laterale dell’Editor pagina non è più attivo dalla tastiera. Gli utenti che utilizzano la tastiera selezionano e spostano i componenti con i controlli nella finestra del contenuto, pertanto l’elenco dei pannelli laterali ha ripetuto la funzione. Una nota sotto il filtro del componente indica agli utenti della tastiera dove individuare i controlli. (SITES-40752)
 
 
 #### Interfaccia utente amministratore{#sites-adminui-6526}
@@ -144,7 +144,7 @@ Gli elementi di rilievo del Service Pack 26 sono i seguenti:
 
 * Il pulsante Modifica frammento di contenuto viene visualizzato immediatamente per ogni riferimento a più campi nell’editor frammento di contenuto. In precedenza, il pulsante rimaneva nascosto fino a quando gli autori non salvavano il frammento principale e non faceva nulla dopo aver aperto il browser Percorsi. L’editor ora crea l’elenco delle azioni al primo rendering, in modo che gli autori aprano i frammenti di riferimento senza passaggi aggiuntivi. (SITES-43733)
 
-* I caratteri cinesi, giapponesi e coreani non vengono più visualizzati in corsivo nel segnaposto della finestra di dialogo Crea frammento di contenuto. In precedenza, lo stile corsivo veniva applicato ai caratteri CJK in **Assets** > **File**, rendendo difficile la lettura del testo. Gli stili aggiornati ignorano il corsivo per le lingue CJK. (SITES-43548)
+* I caratteri cinesi, giapponesi e coreani non vengono più visualizzati in corsivo nella finestra di dialogo Crea frammento di contenuto. In precedenza, lo stile corsivo veniva applicato ai caratteri CJK in **Assets** > **File**, rendendo difficile la lettura del testo. Gli stili aggiornati ignorano il corsivo per le lingue CJK. (SITES-43548)
 * L’editor del frammento di contenuto convalida correttamente i campi dopo l’aggiornamento dell’interfaccia utente Granite. Una recente modifica dell’interfaccia utente di Granite ha causato una regressione, pertanto le librerie client dell’editor non corrispondono più al nuovo comportamento di convalida. Le librerie e i test adattati risolvono la mancata corrispondenza. (SITES-46650)
 
 
@@ -211,7 +211,7 @@ Miglioramento: la vista Anteprima nell’amministratore headless ora passa il pe
 #### Lanci{#sites-launches-6526}
 
 * Le voci della timeline per i lanci promossi ora vengono visualizzate nella lingua dell’utente. In precedenza, le stringhe &quot;Created version of&quot; (Versione creata di) e &quot;before promotion launch&quot; (Prima di promuovere il lancio) rimanevano in inglese dopo che gli autori avevano promosso un lancio e aperto la Timeline per il sito in Sites. Le risorse aggiornate forniscono le traduzioni in tutte le lingue. (SITES-13389)
-* Il segnaposto Seleziona percorso di Launch Source nel pannello dei filtri Launches viene visualizzato completamente. In precedenza, il testo veniva tagliato nelle interfacce localizzate, come francese, italiano e portoghese, perché non rientrava nel campo. Il layout aggiornato mostra il segnaposto completo. (SITES-42792)
+* Il segnaposto Select Path of Launch Source nel pannello dei filtri Lanci viene visualizzato completamente. In precedenza, il testo veniva tagliato nelle interfacce localizzate, come francese, italiano e portoghese, perché non rientrava nel campo. Il layout aggiornato mostra il segnaposto completo. (SITES-42792)
 * La colonna Data attivazione in Strumenti > Siti > Lanci non mostra più AM o PM nelle lingue tedesca, francese, spagnola, italiana, portoghese brasiliana e cinese tradizionale. In precedenza, la colonna utilizzava un formato di 12 ore che non corrispondeva a tali impostazioni internazionali. Nella colonna viene ora visualizzato il formato 24 ore. (SITES-43178)
 
 
@@ -224,7 +224,7 @@ Miglioramento: la vista Anteprima nell’amministratore headless ora passa il pe
 
 * Le stringhe nelle pagine dei report di stato in **Strumenti** > **Operazioni** vengono ora visualizzate nella lingua dell&#39;utente. In precedenza, i messaggi relativi a Percorso di ricerca delle risorse, Manutenzione, Coda di replica, Errori di registro, Bundle attivi e Prestazioni richieste rimanevano in lingua inglese. Le risorse i18n aggiornate forniscono le traduzioni e un file di fallback mantiene le stringhe disponibili. (NPR-44279)
 
-* Il messaggio di errore &quot;Le impostazioni del percorso JSON vengono ignorate quando è selezionata l&#39;opzione &#39;Aggiungi manualmente&#39;&quot; ora viene visualizzato nella lingua dell&#39;utente nella console **Strumenti** > **Assets** > **Schemi di metadati**. In precedenza, il messaggio rimaneva in inglese dopo che gli autori avevano aggiunto un elemento a discesa, avevano selezionato Aggiungi tramite percorso JSON e avevano scelto Aggiungi manualmente. Le risorse aggiornate forniscono le traduzioni. (ASSETS-31575)
+* Il messaggio di errore &quot;Le impostazioni del percorso JSON vengono ignorate quando è selezionata l&#39;opzione &#39;Aggiungi manualmente&#39;&quot; ora viene visualizzato nella lingua dell&#39;utente nella finestra della console **Strumenti** > **Assets** > **Schemi di metadati**. In precedenza, il messaggio rimaneva in inglese dopo che gli autori avevano aggiunto un elemento a discesa, avevano selezionato Aggiungi tramite percorso JSON e avevano scelto Aggiungi manualmente. Le risorse aggiornate forniscono le traduzioni. (ASSETS-31575)
 * La stringa &quot;innalzato di livello&quot; in **Assets** > **Gestisci** tag ora viene visualizzata nella lingua dell&#39;utente. In precedenza, la stringa rimaneva in inglese quando si passava il cursore sopra uno smart tag dopo aver selezionato Promuovi. Le risorse aggiornate forniscono la traduzione in tutte le lingue. (ASSETS-36070)
 * L&#39;etichetta del pulsante Aggiungi non si sovrappone più al pulsante in **Proprietà cartella** > **Contributo risorsa**. In precedenza, il testo si scontrava con il pulsante nelle interfacce tedesca, italiana e portoghese brasiliana dopo aver creato una cartella con l’impostazione &quot;Contributo risorse&quot;. Gli stili aggiornati offrono alle etichette tradotte più a lungo spazio sufficiente. (ASSETS-36746)
 * I titoli delle colonne nella Vista a elenco di Assets ora vengono visualizzati orizzontalmente nell’interfaccia giapponese. In precedenza, i titoli venivano visualizzati in verticale nella Vista a elenco in **Assets** > **File** e nella vista a schede dell&#39;editor frammenti di contenuto. Il pacchetto `cq-dam-content` aggiornato corregge la direzione del testo.(ASSETS-43105)
@@ -240,7 +240,7 @@ Miglioramento: la vista Anteprima nell’amministratore headless ora passa il pe
 * Le stringhe nello strumento Diagnostica sincronizzazione utenti in **Strumenti** > **Operazioni** > **Diagnosi** vengono ora visualizzate nella lingua dell&#39;utente. In precedenza, lo strumento mostrava testo inglese nelle interfacce localizzate. Il bundle `com.adobe.granite.platform.i18n` aggiornato fornisce le traduzioni. (NPR-44481)
 * I flussi di configurazione ora mostrano messaggi di errore di facile utilizzo nella lingua dell’utente. Precedentemente, errori nelle pagine di configurazione di AEM generavano testo tecnico o non tradotto. Il bundle `com.adobe.granite.ui.content` aggiornato gestisce gli errori e fornisce messaggi localizzati. (NPR-44840)
 * Il messaggio di errore visualizzato quando si modificano le proprietà di un gruppo eliminato in **Sicurezza** > **Gruppi** viene ora visualizzato nella lingua dell&#39;utente. In precedenza, il messaggio rimaneva in inglese per le interfacce localizzate. Il bundle `com.adobe.granite.security.content` aggiornato fornisce le traduzioni. (NPR-44841)
-* Il messaggio di errore &quot;Si è verificato un errore durante il salvataggio delle modifiche nel gruppo!&quot; ora viene visualizzato nella lingua dell&#39;utente nella console **Sicurezza** > **Gruppi** > **Modifica gruppo**. In precedenza, il messaggio rimaneva in inglese per le interfacce localizzate. Il bundle `com.adobe.granite.security.content` aggiornato fornisce le traduzioni. (NPR-44842)
+* Il messaggio di errore &quot;Si è verificato un errore durante il salvataggio delle modifiche nel gruppo!&quot; ora viene visualizzato nella lingua dell&#39;utente nella finestra della console **Sicurezza** > **Gruppi** > **Modifica gruppo**. In precedenza, il messaggio rimaneva in inglese per le interfacce localizzate. Il bundle `com.adobe.granite.security.content` aggiornato fornisce le traduzioni. (NPR-44842)
 * I caratteri cinesi, giapponesi e coreani non vengono più visualizzati in corsivo nel messaggio di errore relativo all’icona Posta in arrivo. In precedenza, lo stile corsivo distorceva i caratteri e rendeva il testo più difficile da leggere. Il bundle `com.adobe.granite.ui.coralui3` aggiornato rimuove lo stile di tali lingue. (NPR-44843)
 * I numeri in **Operazioni** > **Monitoraggio** ora seguono il formato locale dell&#39;utente. In precedenza, la pagina mostrava numeri in un formato fisso indipendentemente dalla lingua dell’interfaccia. Il bundle `com.adobe.granite.monitoring.dashboard` aggiornato applica i separatori e il formato corretti. (NPR-44844)
 * Nella scheda Spiega query è ora visibile lo strumento Query Builder Debugger. nella lingua dell’utente. In precedenza, il testo del collegamento era mancante nelle interfacce localizzate perché la stringa non era esternalizzata. Il bundle `com.adobe.granite.monitoring.dashboard` aggiornato lo ripristina. (NPR-44845)
@@ -253,9 +253,9 @@ Miglioramento: la vista Anteprima nell’amministratore headless ora passa il pe
 * I collegamenti della Guida per i Componenti core nell’Editor modelli ora consentono di accedere alle pagine localizzate della documentazione. In precedenza, selezionando Aiuto nella finestra di dialogo di configurazione del componente, veniva aperta la pagina Inglese indipendentemente dalla lingua dell’interfaccia. Gli URL aggiornati ora indirizzano gli utenti alla pagina per la lingua. (SITES-15058)
 * Le descrizioni comandi delle informazioni nella finestra di dialogo Frammento di contenuto vengono ora visualizzate nella lingua dell’utente. In precedenza, il testo della descrizione comando per le modalità Elemento di testo singolo e Più elementi e per il percorso Frammento di contenuto rimaneva in inglese. Un dizionario aggiornato fornisce traduzioni per tutte le lingue. (SITES-17333)
 * I messaggi di errore nell’editor dei criteri dei componenti dell’Editor modelli ora vengono visualizzati nella lingua dell’utente. In precedenza, i messaggi &quot;La risorsa {} non è modificabile&quot; e &quot;Impossibile creare un nodo in&quot; rimanevano in inglese quando gli autori modificavano un criterio per un componente o ne creavano uno nuovo. Le risorse aggiornate forniscono traduzioni per tutte le lingue supportate. (SITES-17475)
-* Nella scheda Assets dell’Editor pagina ora viene visualizzata una stringa tradotta nel menu a discesa Seleziona componenti, dopo aver scelto Paragrafi dal menu a discesa Immagini. In precedenza, la stringa &quot;OTHER&quot; appariva in inglese perché mancava nelle risorse di localizzazione. Il dizionario aggiornato fornisce la traduzione in tutte le lingue. (SITES-21481)
+* La scheda Assets nell’Editor pagina ora visualizza una stringa tradotta nel menu a discesa Componenti Select dopo aver scelto Paragrafi dal menu a discesa Immagini. In precedenza, la stringa &quot;OTHER&quot; appariva in inglese perché mancava nelle risorse di localizzazione. Il dizionario aggiornato fornisce la traduzione in tutte le lingue. (SITES-21481)
 * Le descrizioni comandi nella finestra di dialogo Configura componente Editor pagina non mostrano più un&#39;interruzione di riga aggiuntiva. In precedenza, le descrizioni dei componenti, come PDF Viewer e Progress Bar, venivano racchiuse in modo errato in diverse lingue. Ora le descrizioni comandi vengono racchiuse correttamente e la sillabazione delle parole funziona come previsto. (SITES-38567)
-* La descrizione comando &quot;per uscire dall’editor di testo premi il tasto ESC&quot; viene ora visualizzata nella lingua dell’utente nella finestra di dialogo di configurazione del componente Testo. In precedenza, la stringa veniva visualizzata in inglese perché mancava nelle risorse di localizzazione. La descrizione comando ora si traduce in tutte le lingue. (SITES-43186)
+* Nella finestra di dialogo di configurazione del componente Testo, ora viene visualizzata la descrizione comando &quot;per uscire dall’editor di testo, premi il tasto Esc&quot;. In precedenza, la stringa veniva visualizzata in inglese perché mancava nelle risorse di localizzazione. La descrizione comando ora si traduce in tutte le lingue. (SITES-43186)
 * L&#39;etichetta STRUCTURE nell&#39;Editor modelli ora viene visualizzata nella lingua dell&#39;utente. In precedenza, l’etichetta rimaneva in inglese quando gli autori aprivano un modello di modulo adattivo, perché la stringa non era presente nelle risorse di localizzazione. L&#39;etichetta ora si traduce in tutte le lingue. (SITES-43599)
 
 
@@ -273,7 +273,7 @@ Miglioramento: la vista Anteprima nell’amministratore headless ora passa il pe
 
 * Gli autori possono modificare le pagine in modalità Layout quando i componenti principali e secondari definiscono punti di interruzione reattivi diversi. La funzione getResponsiveCssClasses non è riuscita in precedenza con un TypeError sui componenti che hanno omesso la larghezza di cq:responsive/telefono. Ora la funzione torna ai valori disponibili e continua il rendering. (SITES-46681)
 * I rapporti di ritaglio personalizzati ora vengono caricati in modalità di modifica in linea ibrida per i componenti con più destinazioni di rilascio delle immagini. In precedenza, l’Editor immagini inizializzava un ipeConfig generico per tutte le destinazioni di rilascio, quindi mostrava solo le proporzioni predefinite e ignorava le proporzioni di ciascuna destinazione. L’editor ora legge la configurazione della destinazione di rilascio selezionata e il ritaglio viene applicato sia nella vista in linea che nella vista a schermo intero. (SITES-45771)
-* Premendo Backspace nell’Editor Rich Text non vengono aggiunti al testo stili inline aggiuntivi. Un cliente ha segnalato che la rimozione di un’interruzione di riga dopo il testo in grassetto ha aggiunto style=&quot;font-size: 0.8125rem; background-color: transparent;&quot; al tag in grassetto. Il test sul service pack più recente non è riuscito a riprodurre il comportamento, pertanto non è stata necessaria alcuna modifica. (SITES-15883)
+* Premendo Backspace nell’Editor Rich Text, non vengono aggiunti al testo stili inline aggiuntivi. Un cliente ha segnalato che la rimozione di un’interruzione di riga dopo il testo in grassetto ha aggiunto style=&quot;font-size: 0.8125rem; background-color: transparent;&quot; al tag in grassetto. Il test sul service pack più recente non è riuscito a riprodurre il comportamento, pertanto non è stata necessaria alcuna modifica. (SITES-15883)
 
 
 <!--
@@ -298,7 +298,7 @@ Se si ripristina una versione precedente di una risorsa, la miniatura della sche
 
 #### Estensioni flusso di lavoro {#sites-workflow-extensions-6526}
 
-Visualizza payload ora apre l’editor di pacchetti dell’interfaccia utente touch per i flussi di lavoro che Gestisci pubblicazione viene avviato per più pagine. In precedenza, l’azione apriva l’editor di pacchetti dell’interfaccia classica obsoleto, anche se gli autori avevano avviato il flusso di lavoro nell’interfaccia touch. Gli autori ora esaminano il payload senza uscire dall’interfaccia utente touch. (SITES-40928)
+Visualizza payload ora apre l’editor di pacchetti dell’interfaccia utente touch per i flussi di lavoro che Gestisci pubblicazione viene avviato per più pagine. In precedenza, l’azione apriva l’editor di pacchetti dell’interfaccia classica obsoleto, anche se gli autori avevano avviato il flusso di lavoro nell’interfaccia touch. Gli autori ora esaminano il payload all’interno dell’interfaccia utente touch. (SITES-40928)
 
 
 ### [!DNL Assets] {#assets-6526}
@@ -325,7 +325,7 @@ Visualizza payload ora apre l’editor di pacchetti dell’interfaccia utente to
 * Miglioramento: il connettore IBM Content Manager ora supporta IBM Content Manager 8.7, perché IBM ha terminato il supporto per le versioni 8.5 e 8.6. (FORMS-6827)
 * In Windows, il servizio ConvertPDF non si blocca più quando si convertono determinati file Portable Document Format (PDF) in immagini come TIFF. (FORMS-25796)
 * L’autenticazione SAML (Security Assertion Markup Language) ora convalida le firme delle asserzioni con il certificato dai metadati del provider di identità caricato (IdP). L&#39;autenticazione non riesce quando il certificato IdP cambia e i metadati non vengono aggiornati. (FORMS-24679)
-* Dopo l&#39;aggiornamento a AEM Forms Service Pack 6.5.24.0, `server.log` e `error.log` non vengono più visualizzati `[XMLSecurity]` messaggi WARN, ad esempio &quot;Creazione della factory del parser protetto non riuscita. Qualsiasi parser XML creato potrebbe essere vulnerabile agli exploit basati su XML.&quot; I messaggi venivano visualizzati diverse volte al secondo, anche sui server inattivi, e consumavano spazio su disco rapidamente. (FORMS-23717)
+* Dopo l&#39;aggiornamento a AEM Forms Service Pack 6.5.24.0, `server.log` e `error.log` non riempiono più `[XMLSecurity]` messaggi WARN come &quot;Creazione della factory del parser sicuro non riuscita. I parser XML sono vulnerabili agli exploit basati su XML.&quot; I messaggi venivano visualizzati diverse volte al secondo, anche sui server inattivi, e consumavano spazio su disco rapidamente. (FORMS-23717)
 * I componenti sul lato JEE includono ora Apache POI 5.4.0. In precedenza, alcuni bundle includevano ancora Apache POI 3.17 e 3.9, contrassegnati per le scansioni di sicurezza dopo l&#39;aggiornamento ad AEM Forms Service Pack 6.5.24.0. (FORMS-23678)
 
 #### Forms Designer {#forms-designer-6526}
@@ -385,7 +385,7 @@ Miglioramento: l’integrazione di Adobe Analytics con Adobe Experience Manager 
 
 #### Platform{#foundation-platform-6526}
 
-* Il collegamento Aiuto nel piè di pagina della pagina di accesso di AEM ora apre una pagina di lavoro. In precedenza, il collegamento puntava a un URL marketing.adobe.com che non esiste più. La configurazione del piè di pagina ora utilizza l&#39;URL [documentazione di Adobe Experience Manager](https://experienceleague.adobe.com/it/docs/experience-manager). (NPR-44388)
+* Il collegamento Aiuto nel piè di pagina della pagina di accesso di AEM ora apre una pagina di lavoro. In precedenza, il collegamento puntava a un URL che non esiste più. La configurazione del piè di pagina ora utilizza l&#39;URL [documentazione di Adobe Experience Manager](https://experienceleague.adobe.com/en/docs/experience-manager). (NPR-44388)
 * Miglioramento: una richiesta del cliente ha richiesto l’API del grafico Microsoft come alternativa a SMTP quando AEM invia un’e-mail. Il ticket è stato risolto come duplicato, perché un altro ticket implementa già il flusso API di Graph. SMTP con OAuth 2.0 rimane disponibile per i clienti che devono abbandonare l’autenticazione di base SMTP. (GRANITE-57478)
 
 * Le stringhe nella finestra di dialogo Autorizzazioni effettive ora vengono allineate correttamente nel browser **Strumenti** > **Generale** > **Configurazione**. In precedenza, una stringa veniva visualizzata fuori linea dopo aver selezionato una cartella, fatto clic su Proprietà e su Autorizzazioni effettive. Le regole di layout aggiornate ripristinano l’allineamento. (CQ-4359166)
@@ -393,7 +393,7 @@ Miglioramento: l’integrazione di Adobe Analytics con Adobe Experience Manager 
 
 #### Progetti {#foundation-projects-6526}
 
-Ora viene visualizzata la stringa &quot;Seleziona directory principale&quot; nella finestra di dialogo Seleziona dizionario i18n. In precedenza, il testo veniva tagliato in diverse interfacce localizzate dopo la creazione di un progetto di traduzione e l’aggiunta di un dizionario i18n. Il pacchetto `cq-projects-translation-content` aggiornato fornisce alla stringa spazio sufficiente. (CQ-4355405)
+Ora viene visualizzata la stringa &quot;Directory principale Select&quot; nella finestra di dialogo del dizionario Select i18n. In precedenza, il testo veniva tagliato in diverse interfacce localizzate dopo la creazione di un progetto di traduzione e l’aggiunta di un dizionario i18n. Il pacchetto `cq-projects-translation-content` aggiornato fornisce alla stringa spazio sufficiente. (CQ-4355405)
 
 <!--
 #### Security{#foundation-security-6526}
@@ -406,7 +406,7 @@ Ora viene visualizzata la stringa &quot;Seleziona directory principale&quot; nel
 
 #### Traduzione{#foundation-translation-6526}
 
-Le opzioni di stile per il componente Elenco ora vengono visualizzate nella lingua dell’utente. In precedenza, stringhe come Blocca e Griglia rimanevano in inglese nel menu Stili dopo che gli autori avevano aggiunto il componente Elenco a un frammento di esperienza. Le risorse aggiornate forniscono le traduzioni, incluse le interfacce Coreano, Cinese semplificato e Cinese tradizionale. (CQ-4349666)
+Le opzioni di stile per il componente Elenco ora vengono visualizzate nella lingua dell’utente. In precedenza, stringhe come Blocca e Griglia rimanevano in inglese nel menu Stili dopo che gli autori avevano aggiunto il componente Elenco a una pagina Frammento esperienza. Le risorse aggiornate forniscono le traduzioni, incluse le interfacce Coreano, Cinese semplificato e Cinese tradizionale. (CQ-4349666)
 
 <!--
 #### User interface{#foundation-ui-6526}
@@ -442,7 +442,7 @@ Miglioramento: l’Editor pagina per l’interfaccia utente touch ora esegue il 
 
 1. Apri Gestione pacchetti, quindi seleziona **[!UICONTROL Carica pacchetto]** per caricare il pacchetto. Per ulteriori informazioni, vedere [Gestione pacchetti](/help/sites-administering/package-manager.md).
 
-1. Selezionare il pacchetto, quindi selezionare **[!UICONTROL Installa]**.
+1. Select il pacchetto, quindi selezionare **[!UICONTROL Installa]**.
 
 1. Per aggiornare il connettore S3, arresta l’istanza dopo l’installazione del Service Pack, sostituisci il connettore esistente con un nuovo file binario fornito nella cartella di installazione e riavvia l’istanza. Vedi [Archivio dati Amazon S3](/help/sites-deploying/data-store-config.md#upgrading-to-a-new-version-of-the-s-connector).
 
@@ -601,7 +601,7 @@ Per garantire il corretto funzionamento, è necessario aggiungere le seguenti pr
 * Gli utenti possono rinominare una cartella in [!DNL Assets] e pubblicarla in [!DNL Brand Portal]. Tuttavia, il titolo della cartella non viene aggiornato in [!DNL Brand Portal] finché la cartella principale non viene ripubblicata.
 
 * Durante l&#39;installazione di [!DNL Experience Manager] 6.5.x.x vengono visualizzati i seguenti errori e messaggi di avviso:
-  * &quot;Quando l&#39;integrazione Adobe Target è configurata in [!DNL Experience Manager] utilizzando l&#39;API Target Standard (autenticazione IMS), l&#39;esportazione di frammenti di esperienza in Target genera la creazione di tipi di offerta errati. Invece del tipo &quot;Frammento di esperienza&quot;/sorgente &quot;Adobe Experience Manager&quot;, Target crea diverse offerte con il tipo &quot;HTML&quot;/sorgente &quot;Adobe Target Classic&quot;.
+  * &quot;Quando l&#39;integrazione Adobe Target è configurata in [!DNL Experience Manager] utilizzando l&#39;API Target Standard (autenticazione IMS), l&#39;esportazione di frammenti di esperienza in Target genera tipi di offerta errati. Invece del tipo &quot;Frammento di esperienza&quot;/sorgente &quot;Adobe Experience Manager&quot;, Target crea diverse offerte con il tipo &quot;HTML&quot;/sorgente &quot;Adobe Target Legacy&quot;.
   * `com.adobe.granite.maintenance.impl.TaskScheduler`: nessuna finestra di manutenzione trovata in `granite/operations/maintenance`.
   * La convalida lato server di Moduli adattivi non riesce quando vengono utilizzate funzioni di aggregazione come SUM, MAX e MIN (CQ-4274424).
   * `com.adobe.granite.maintenance.impl.TaskScheduler`: nessuna finestra di manutenzione trovata in `granite/operations/maintenance`.
@@ -644,14 +644,14 @@ Per garantire il corretto funzionamento, è necessario aggiungere le seguenti pr
 
 * **Errore di conversione URL-PDF WebLogic.** Su WebLogic, la conversione da HTML a PDF con input URL tramite l’interfaccia utente o l’API di amministrazione non riesce in AEM Forms JEE 6.5.26.0 (Service Pack 26), come riportato nella patch 135. L&#39;errore è `ALC-PDG-052-018: Connection to host cannot be resolved (URL does not exist).` La conversione con l&#39;input binario di HTML non è influenzata.
 
-  L’errore è causato da un’incompatibilità tra il controllo della raggiungibilità dell’URL e il gestore di connessione HTTPS di WebLogic. Ciò non significa necessariamente che l’URL non sia valido. Non modificare un URL valido solo perché viene visualizzato questo errore.
+  L&#39;errore è causato da un&#39;incompatibilità tra il controllo della raggiungibilità dell&#39;URL e il gestore di connessione HTTPS di WebLogic. Ciò non significa necessariamente che l’URL non sia valido. Non modificare un URL valido solo perché viene visualizzato questo errore.
 
   La correzione per la conversione da URL a PDF di WebLogic non è inclusa nella patch 136 e richiede un hotfix separato.
 
 
-* In IBM WebSphere, il caricamento di un file WSDL (Web Services Description Language) tramite l&#39;attività Richiama servizio Web in AEM Forms Workbench può non riuscire con AEM Forms JEE 6.5.26.0 (Service Pack 26), come riportato nella patch 135. La stessa operazione funziona su JBoss. (FORMS-29972)
+* In IBM WebSphere, il caricamento di un file WSDL tramite l&#39;attività Invoke Web Service in AEM Forms Workbench può non riuscire con AEM Forms JEE 6.5.26.0 (Service Pack 26), come riportato nella patch 135. La stessa operazione funziona su JBoss. (FORMS-29972)
 
-  **Soluzione:** aggiungere un argomento Java Virtual Machine (JVM) nel server applicazioni WebSphere che ospita AEM Forms JEE. Si tratta di un’impostazione lato server, non di un’impostazione client di Workbench.
+  **Soluzione:** aggiungere un argomento Java Virtual Machine (JVM) nel server applicazioni WebSphere che ospita AEM Forms JEE. Questa impostazione è lato server, non client Workbench.
 
   1. Apri la configurazione JVM per l’Application Server WebSphere che ospita AEM Forms JEE.
   1. Aggiungere l&#39;argomento seguente agli argomenti JVM del server. Mantieni gli argomenti esistenti.
@@ -690,13 +690,13 @@ I seguenti file zip contengono i documenti di testo che elencano i bundle OSGi e
 Questi siti Web sono disponibili solo per i clienti. Se fai parte della clientela e necessiti dell’accesso, contatta il responsabile dell’account Adobe.
 
 * [Scarica il prodotto all’indirizzo licensing.adobe.com](https://licensing.adobe.com/)
-* Contatta l’[Assistenza Clienti di Adobe](https://experienceleague.adobe.com/it/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#).
+* Contatta l’[Assistenza Clienti di Adobe](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-customer-support-experience#).
 
 >[!MORELIKETHIS]
 >
 >* [[!DNL Experience Manager] pagina prodotto](https://business.adobe.com/it/products/experience-manager/adobe-experience-manager.html)
 >* [[!DNL Experience Manager] 6.5 documentazione](https://experienceleague.adobe.com/it/docs/experience-manager-65)
->* [Iscriviti agli aggiornamenti dei prodotti con priorità Adobe](https://www.adobe.com/it/subscription/priority-product-update.html)
+>* [Iscriviti agli aggiornamenti dei prodotti con priorità Adobe](https://www.adobe.com/subscription/priority-product-update.html)
 
 
 
