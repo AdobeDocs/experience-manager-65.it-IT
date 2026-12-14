@@ -23,10 +23,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: 095cb8e03dc9de007ce81380c8688150d4ec94cb
 workflow-type: tm+mt
-source-wordcount: '593'
-ht-degree: 26%
+source-wordcount: '594'
+ht-degree: 21%
 ---
 # Programma di installazione patch per AEM Forms JEE {#aem-forms-jee-patch-installer}
 
@@ -42,7 +42,7 @@ Il programma di installazione delle patch di AEM 6.5 Forms JEE include tutti i p
 
 * AEM 6.5 Forms
 
-## Installazione e configurazione della patch {#installing-and-configuring-the-patch}
+## Installare e configurare la patch {#installing-and-configuring-the-patch}
 
 1. Esegui un backup della cartella &lt;*AEM_forms_root*>/deploy. Sarà necessaria se decidi di disinstallare la correzione rapida.
 1. Arresta il server applicazioni.
@@ -63,7 +63,7 @@ Il programma di installazione delle patch di AEM 6.5 Forms JEE include tutti i p
    Viene avviata una procedura di installazione guidata.
 
 1. Nel pannello introduttivo, fai clic su **[!UICONTROL Avanti]**.
-1. Nella schermata **Scegli cartella di installazione**, verifica che il percorso predefinito visualizzato sia corretto per l&#39;installazione esistente oppure fai clic su **[!UICONTROL Sfoglia]** per selezionare la cartella alternativa in cui è installato AEM Forms, quindi fai clic su **[!UICONTROL Avanti]**.
+1. Nella schermata **Scegli cartella di installazione**, verifica che il percorso predefinito sia corretto per l&#39;installazione esistente oppure fai clic su **[!UICONTROL Sfoglia]** per selezionare la cartella alternativa in cui è installato AEM Forms, quindi fai clic su **[!UICONTROL Avanti]**.
 1. Leggi le informazioni di riepilogo della patch di correzione rapida e fai clic su **[!UICONTROL Avanti]**.
 1. Leggi le informazioni di riepilogo di pre-installazione e fai clic su **[!UICONTROL Installa]**.
 1. Al termine dell’installazione, fai clic su **[!UICONTROL Avanti]** per applicare gli aggiornamenti della correzione rapida ai file installati.
@@ -80,7 +80,7 @@ Il programma di installazione delle patch di AEM 6.5 Forms JEE include tutti i p
 
 1. **[Solo per Unix]:**
 
-   * La casella di controllo **Avvia Configuration Manager** è selezionata per impostazione predefinita. Fai clic su **[!UICONTROL Fine]** per eseguire Configuration Manager immediatamente o su **Configuration Manager** in un secondo momento, deseleziona l&#39;opzione **Avvia Configuration Manager** prima di fare clic su **[!UICONTROL Fine]**. È possibile avviare **Configuration Manager** in un secondo momento utilizzando lo script appropriato nella directory `[AEM_forms_root]/configurationManager/bin`.
+   * Per impostazione predefinita, il sistema seleziona la casella di controllo **Avvia Configuration Manager**. Fai clic su **[!UICONTROL Fine]** per eseguire Configuration Manager immediatamente o su **Configuration Manager** in un secondo momento, deseleziona l&#39;opzione **Avvia Configuration Manager** prima di fare clic su **[!UICONTROL Fine]**. È possibile avviare **Configuration Manager** in un secondo momento utilizzando lo script appropriato nella directory `[AEM_forms_root]/configurationManager/bin`.
 
 1. A seconda del server applicazioni in uso, scegliere uno dei seguenti documenti e seguire le istruzioni riportate nella sezione *Configurazione e distribuzione di AEM Forms*.
 
@@ -93,7 +93,7 @@ Il programma di installazione delle patch di AEM 6.5 Forms JEE include tutti i p
 
 ### Configurazioni SAML {#saml-configurations}
 
-Se l’autenticazione SAML è configurata e si verificano problemi con metadati IDP di grandi dimensioni, dopo l’installazione della patch effettua le seguenti operazioni:
+Se è stata configurata l&#39;autenticazione SAML e si verificano problemi con metadati IDP di grandi dimensioni, dopo l&#39;installazione della patch eseguire le operazioni seguenti:
 
 1. Impostare la seguente proprietà di sistema nel server applicazioni:\
    `um.saml.enable.large.xml=true`
@@ -102,7 +102,7 @@ Se l’autenticazione SAML è configurata e si verificano problemi con metadati 
 
 >[!NOTE]
 >
-> Si consiglia di utilizzare il comando “Ctrl + C” per riavviare SDK. Il riavvio di AEM SDK utilizzando metodi alternativi, ad esempio l’arresto dei processi Java, può causare incoerenze nell’ambiente di sviluppo AEM.
+> Si consiglia di utilizzare la scelta rapida da tastiera &#39;Ctrl + C&#39; per arrestare SDK. Il riavvio di AEM SDK con metodi alternativi, ad esempio l’arresto dei processi Java, causa incoerenze nell’ambiente di sviluppo AEM.
 
 ## Moduli interessati {#impacted-modules}
 

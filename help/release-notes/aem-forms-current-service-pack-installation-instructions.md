@@ -1,6 +1,6 @@
 ---
-title: Istruzioni di installazione delle patch AEM Forms per AEM Forms
-description: Istruzioni di installazione del service pack di AEM Forms per l’ambiente OSGi e JEE
+title: Istruzioni di installazione delle patch AEM Forms
+description: Istruzioni di installazione del service pack di AEM Forms per l’ambiente OSGi e JEE.
 solution: Experience Manager
 feature: Release Information
 role: User,Admin,Developer
@@ -21,17 +21,18 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 7d781d6f338b6f06230cf712b84080b92f600875
+source-git-commit: 24e0a5b3ec2d9d63a10e8e155788c1c8dfd6b9d4
 workflow-type: tm+mt
-source-wordcount: '2296'
-ht-degree: 14%
+source-wordcount: '2291'
+ht-degree: 15%
 ---
-# Istruzioni di installazione di AEM 6.5 Forms Service Pack {#aem-form-patch-installation-instructions}
+# Istruzioni per l’installazione delle patch di AEM Forms {#aem-forms-patch-installation-instructions}
+
 
 ## Informazioni sulla versione
 
 | Prodotto | Forms Adobe Experience Manager 6.5 |
-|---|---|
+| --- | --- |
 | Versione | 6.5.25.0 |
 | Tipo | Versione del Service Pack |
 | Data | 10 giugno 2026 |
@@ -126,7 +127,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 1. Leggere le informazioni di riepilogo del Service Pack e fare clic su **[!UICONTROL Avanti]**.
 1. Leggi le informazioni di riepilogo di pre-installazione e fai clic su **[!UICONTROL Installa]**.
 1. Al termine dell’installazione, fai clic su **[!UICONTROL Avanti]** per applicare gli aggiornamenti della correzione rapida ai file installati.
-1. **[Solo per Windows]:** Effettuare una delle seguenti operazioni:
+1. **Solo per Windows:** Effettuare una delle seguenti operazioni:
 
    * Deselezionare l&#39;opzione **Avvia Configuration Manager** prima di fare clic su **[!UICONTROL Fine]**. Eseguire **Configuration Manager** utilizzando il file **ConfigurationManager.bat** in `[aem-forms root]\configurationManager\bin`.
 
@@ -136,7 +137,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      >
      >* L&#39;aggiornamento o la sostituzione del file **ConfigurationManager.bat** consente di evitare l&#39;aggiornamento manuale dei file con estensione lax.
 
-1. **[Solo per Unix]:** Il sistema seleziona la casella di controllo **Avvia Configuration Manager** per impostazione predefinita. Fai clic su **[!UICONTROL Fine]** per eseguire Configuration Manager immediatamente o su **Configuration Manager** in un secondo momento, deseleziona l&#39;opzione **Avvia Configuration Manager** prima di fare clic su **[!UICONTROL Fine]**. È possibile avviare **Configuration Manager** in un secondo momento utilizzando lo script appropriato nella directory `[AEM_forms_root]/configurationManager/bin`.
+1. **Solo per Unix:** Il sistema seleziona la casella di controllo **Avvia Configuration Manager** per impostazione predefinita. Fai clic su **[!UICONTROL Fine]** per eseguire Configuration Manager immediatamente o su **Configuration Manager** in un secondo momento, deseleziona l&#39;opzione **Avvia Configuration Manager** prima di fare clic su **[!UICONTROL Fine]**. È possibile avviare **Configuration Manager** in un secondo momento utilizzando lo script appropriato nella directory `[AEM_forms_root]/configurationManager/bin`.
 
 1. A seconda del server applicazioni in uso, scegliere uno dei seguenti documenti e seguire le istruzioni riportate nella sezione *Configurazione e distribuzione di AEM Forms*.
 
@@ -303,7 +304,7 @@ Per installare automaticamente il service pack [!DNL Experience Manager] è poss
 
 +++
 
-## Risoluzione di problemi
+## Risoluzione dei problemi
 
 * Se durante l&#39;installazione del service pack si chiude la **finestra di dialogo sull&#39;interfaccia utente di Gestione pacchetti**, per accedere alla distribuzione attendere la stabilizzazione dei log degli errori. Attendi i registri specifici relativi alla disinstallazione del bundle di aggiornamento prima di confermare che le installazioni sono state completate correttamente. In genere, questo problema si verifica nel browser Safari ma può verificarsi in modo intermittente su qualsiasi browser.
 

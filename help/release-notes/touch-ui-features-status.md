@@ -21,16 +21,16 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 751e1826ed53df7522418e50a206f0fe622256a4
+source-git-commit: 0ebbe05729efef4b6dab6b77f7176ca7566a352d
 workflow-type: tm+mt
-source-wordcount: '1137'
+source-wordcount: '1144'
 ht-degree: 14%
 ---
-# Stato delle funzioni dell’interfaccia touch {#touch-ui-feature-status}
+# Stato delle funzioni dell’interfaccia utente touch {#touch-ui-feature-status}
 
-Adobe Experience Manager (AEM) versione 6.4 e successive [L&#39;interfaccia utente classica è obsoleta](../release-notes/deprecated-removed-features.md). Adobe non sta apportando ulteriori miglioramenti all’interfaccia classica e gli utenti sono invitati a utilizzare le nuove potenti funzioni disponibili nell’interfaccia touch.
+Adobe Experience Manager (AEM) versione 6.4 e successive [L&#39;interfaccia utente classica è obsoleta](../release-notes/deprecated-removed-features.md). Adobe non apporta ulteriori miglioramenti all’interfaccia classica e gli utenti sono invitati a utilizzare le nuove funzioni disponibili nell’interfaccia touch.
 
-A partire dalla versione 6.0, AEM ha introdotto una nuova interfaccia utente denominata &quot;interfaccia touch&quot; (denominata &quot;interfaccia touch&quot;), allineata a [!DNL Adobe Experience Cloud] e alle linee guida generali dell&#39;interfaccia utente di Adobe. Con la parità delle funzioni quasi raggiunta, questa è diventata l’interfaccia standard in AEM con l’interfaccia legacy orientata al desktop denominata &quot;interfaccia classica&quot;.
+A partire dalla versione 6.0, AEM ha introdotto una nuova interfaccia utente denominata &quot;interfaccia touch&quot; (denominata &quot;interfaccia touch&quot;), allineata a [!DNL Adobe Experience Cloud] e alle linee guida generali dell&#39;interfaccia utente di Adobe. Con la parità delle funzioni quasi raggiunta, questa interfaccia è diventata l’interfaccia standard in AEM con l’interfaccia legacy, orientata al desktop denominata &quot;interfaccia classica&quot;.
 
 Anche se la maggior parte delle funzionalità sono presenti nell’interfaccia utente touch, alcune non sono ancora complete e verranno aggiunte nelle versioni future.
 
@@ -44,7 +44,7 @@ Per i consigli per i clienti che eseguono l&#39;aggiornamento ad AEM 6.5, consul
 
 >[!NOTE]
 >
->Questo elenco è completo, ma non esaustivo.
+>L&#39;elenco deve essere completo, ma non esaustivo.
 
 ## Legenda {#legend}
 
@@ -52,11 +52,11 @@ Per i consigli per i clienti che eseguono l&#39;aggiornamento ad AEM 6.5, consul
 * **Principalmente**: la funzione è disponibile principalmente nell&#39;interfaccia utente touch.
 * **Mancante**: la funzione non è presente nell&#39;interfaccia touch. Per eseguire questa azione è necessario utilizzare l&#39;interfaccia classica.
 * **Sostituito**: la funzionalità è stata sostituita con una nuova implementazione che funziona in modo diverso.
-* **Rimossa**: la funzionalità non esiste più nell&#39;interfaccia utente touch e non verrà sostituita.
+* **Rimossa**: la funzionalità non esiste più nell&#39;interfaccia utente touch e non viene sostituita.
 
-## Stato della funzione: Amministratore siti {#feature-status-sites-admin}
+## Stato delle funzioni: Amministratore siti {#feature-status-sites-admin}
 
-Elenco delle funzionalità di cui dispone l&#39;amministratore del sito dell&#39;interfaccia utente classica (`/siteadmin`) e dello stato nell&#39;interfaccia utente touch (`/sites.html`).
+Questo elenco è un riepilogo delle funzionalità dell&#39;amministratore sito dell&#39;interfaccia utente classica (`/siteadmin`) e dello stato dell&#39;interfaccia utente touch (`/sites.html`).
 
 | Funzione | Stato | Commenti |
 |--- |--- |--- |
@@ -92,9 +92,9 @@ Elenco delle funzionalità di cui dispone l&#39;amministratore del sito dell&#39
 | Casella in entrata delle notifiche (eventi JCR) | Mancante | Utilizza l’interfaccia classica. Sostituito con un’implementazione diversa in futuro. |
 | Riferimenti | Completato | Visualizzazione dei collegamenti alle pagine in arrivo aggiunti ad AEM 6.5. Per motivi di prestazioni, vengono visualizzati solo i collegamenti diretti alla pagina. |
 
-## Stato delle funzioni: Editor pagina {#feature-status-page-editor}
+## Stato delle funzioni: editor pagina {#feature-status-page-editor}
 
-Questo è un elenco delle funzionalità dell&#39;Editor pagina per interfaccia utente classica (`/cf#`) e dello stato nel touch abilitato (`/editor.html`).
+Questo elenco contiene un riepilogo delle funzionalità dell&#39;Editor pagina per l&#39;interfaccia utente classica (`/cf#`) e dello stato dell&#39;interfaccia utente touch (`/editor.html`).
 
 | Funzione | Stato | Commenti |
 |--- |--- |--- |
@@ -141,10 +141,10 @@ Questo è un elenco delle funzionalità dell&#39;Editor pagina per interfaccia u
 
 ## Stato delle funzioni: editor di testo, tabelle e immagini {#feature-status-text-table-and-image-editors}
 
-Elenco delle funzionalità dell’editor di testo, tabelle e immagini dell’interfaccia classica e dello stato dell’interfaccia touch.
+Questo elenco contiene un riepilogo delle funzionalità dell’editor di testo, tabelle e immagini dell’interfaccia classica e dello stato dell’interfaccia touch.
 
 | Funzione | Stato | Commenti |
-|--- |--- |--- |
+| --- | --- | --- |
 | Editor Rich Text | Completato | Utilizzabile sul posto, nella finestra di dialogo e a schermo intero. |
 | Abilitare/disabilitare i plug-in dell’editor Rich Text | Completato | È possibile eseguire questa operazione utilizzando [Editor modelli](/help/sites-authoring/templates.md). |
 | Usa editor Rich Text per testo normale | Completato |  |
@@ -175,9 +175,9 @@ Elenco delle funzionalità dell’editor di testo, tabelle e immagini dell’int
 | Plug-in IPE: rotazione | Completato |  |
 | Plug-in IPE: zoom | Completato |  |
 
-## Stato della funzione: Strumenti {#feature-status-tools}
+## Stato della funzione: strumenti {#feature-status-tools}
 
-Questo è un elenco di vari strumenti di cui dispone l’interfaccia classica e lo stato dell’interfaccia touch.
+Questo elenco contiene un riepilogo dei vari strumenti inclusi nell’interfaccia classica e lo stato dell’interfaccia touch.
 
 | Funzione | Stato | Commenti |
 |--- |--- |--- |

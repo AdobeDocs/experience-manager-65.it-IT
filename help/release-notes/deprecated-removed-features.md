@@ -21,10 +21,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: efd3c8e390cdbb5b5cc526906f7a2d756a978c21
+source-git-commit: c4ebc0b7aff095df852f918b1323a66412b19eb1
 workflow-type: tm+mt
-source-wordcount: '1909'
-ht-degree: 20%
+source-wordcount: '1902'
+ht-degree: 17%
 ---
 # Funzioni obsolete e rimosse {#deprecated-and-removed-features}
 
@@ -33,20 +33,20 @@ Search&Promote is end-of-life September 1, 2022 | Assets | If a user does not ha
 |Adobe Search & Promote|The integration with Adobe Search & Promote is deprecated. Adobe does not plan to make further enhancements to the Search & Promote integration. Adobe Search & Promote integration remains fully supported while being deprecated.|||
 -->
 
-Adobe valuta costantemente le funzionalità dei prodotti per reinventare o sostituire nel tempo le funzioni meno recenti con alternative più moderne al fine di migliorare il valore complessivo per il cliente, tenendo comunque in considerazione la compatibilità con le versioni precedenti.
+Adobe valuta le funzionalità dei prodotti per aggiornare o sostituire le funzioni meno recenti con alternative moderne al fine di migliorare il valore per il cliente, considerando al contempo la compatibilità con le versioni precedenti.
 
 Per comunicare l’imminente rimozione o sostituzione delle funzionalità di Adobe Experience Manager (AEM), si applicano le seguenti regole:
 
 1. Innanzitutto viene annunciato che una specifica funzione diventerà obsoleta. Anche se obsolete, le funzionalità sono ancora disponibili ma non vengono migliorate ulteriormente.
-1. La rimozione delle funzionalità obsolete avviene non prima della versione principale successiva. La data effettiva di rimozione verrà annunciata in seguito.
+1. La rimozione delle funzionalità obsolete avviene non prima della versione principale successiva. La data effettiva di rimozione viene annunciata successivamente.
 
 Questo processo offre alla clientela almeno un ciclo di rilascio per adattare la loro implementazione a una nuova versione o alla funzionalità che prenderà il posto di quella dichiarata obsoleta, prima che venga definitivamente rimossa.
 
 ## Funzioni obsolete {#deprecated-features}
 
-In questa sezione sono elencate le funzionalità contrassegnate come obsolete con AEM 6.5. In genere, le funzioni pianificate per la rimozione in una versione futura vengono inizialmente impostate come obsolete e ne viene indicata un’alternativa.
+In questa sezione sono elencate le funzionalità contrassegnate come obsolete con AEM 6.5. Le funzioni pianificate per la rimozione in una versione futura vengono inizialmente impostate come obsolete e ne viene indicata un’alternativa.
 
-Consigliamo alla clientela di verificare se utilizzano la funzione/funzionalità nella loro implementazione corrente e di pianificarne la modifica adottando l’alternativa fornita.
+Consigliamo ai clienti di verificare se utilizzano la funzione/funzionalità nella distribuzione corrente. Essi dovrebbero prevedere di modificare la loro attuazione per utilizzare l&#39;alternativa fornita.
 
 | Area | Funzione | Sostituzione | Versione (SP) |
 |---|---|---|---|
@@ -63,7 +63,7 @@ Consigliamo alla clientela di verificare se utilizzano la funzione/funzionalità
 | Dynamic Tag Manager (DTM) | L’integrazione con DTM è stata dichiarata obsoleta. | Passa a utilizzare Adobe Experience Platform Launch come gestore di tag. |   |
 | Adobe Target | Aggiungendo la possibilità per AEM di connettersi al servizio Adobe Target utilizzando l&#39;API Adobe Target Standard basata su [!DNL Adobe I/O] (Rest API) in AEM 6.5, il metodo API di Target Classic (XML) è diventato obsoleto. | Riconfigura l&#39;integrazione in [utilizza la nuova API](/help/sites-administering/target.md). |  |
 | Adobe Target | L&#39;utilizzo dell&#39;integrazione basata su `mbox.js` con Adobe Target in AEM è obsoleto. | Passa a utilizzare `at.js` 1.x. |  |
-| Commerce | [CIF REST](https://github.com/adobe/commerce-cif-api) è stato fornito nel 2018 come set di microservizi per abilitare le integrazioni tra AEM e i motori commerce. Dopo che Adobe ha acquisito Adobe Commerce (precedentemente Magento) a metà 2018, Adobe ha deciso di cambiare il suo approccio per due motivi. Commerce dispone di un proprio set di API Commerce (REST e GraphQL) e non è buona prassi mantenere due set di API. Le tendenze del mercato indicano che i clienti si stavano muovendo verso GraphQL, perché è un modo più efficiente di interrogare i dati. Nel 2019, Adobe ha rilasciato la nuova Commerce integration framework utilizzando le API GraphQL di Commerce come fonte di verità. Adobe non prevede di effettuare ulteriori investimenti in CIF REST. Si consiglia ai clienti di utilizzare la soluzione sostitutiva. | Per le integrazioni AEM-Commerce, passa a [AEM CIF Archetype](https://github.com/adobe/aem-cif-project-archetype) e [AEM CIF Core Components](https://github.com/adobe/aem-core-cif-components). Consulta Integrazione di AEM e Adobe Commerce [con Commerce integration framework](/help/commerce/cif/integrating/magento.md). Il supporto per le integrazioni di terze parti (diverse da Commerce) con il nuovo approccio è nella roadmap di Adobe. |  |
+| Commerce | [CIF REST](https://github.com/adobe/commerce-cif-api) è stato fornito nel 2018 come set di microservizi per abilitare le integrazioni tra AEM e i motori commerce. Dopo che Adobe ha acquisito Adobe Commerce (precedentemente Magento) a metà del 2018, Adobe ha deciso di cambiare il suo approccio per due motivi. Commerce dispone di un proprio set di API Commerce (REST e GraphQL) e non è buona prassi mantenere due set di API. Le tendenze del mercato indicano che i clienti si stavano muovendo verso GraphQL, perché è un modo più efficiente di interrogare i dati. Nel 2019, Adobe ha rilasciato la nuova Commerce integration framework utilizzando le API GraphQL di Commerce come fonte di verità. Adobe non prevede di effettuare ulteriori investimenti in CIF REST. Si consiglia ai clienti di utilizzare la soluzione sostitutiva. | Per le integrazioni AEM-Commerce, passa a [AEM CIF Archetype](https://github.com/adobe/aem-cif-project-archetype) e [AEM CIF Core Components](https://github.com/adobe/aem-core-cif-components). Consulta Integrazione di AEM e Adobe Commerce [con Commerce integration framework](/help/commerce/cif/integrating/magento.md). Il supporto per le integrazioni di terze parti (diverse da Commerce) con il nuovo approccio è nella roadmap di Adobe. |  |
 | Componenti (AEM Sites) | Adobe non prevede di apportare ulteriori miglioramenti alla maggior parte dei componenti di base memorizzati in `/libs/foundation/components`. Cercare le proprietà `cq:deprecated` e `cq:deprecatedReason` nella cartella dei componenti. In AEM 6.5 sono inclusi i Componenti di base e i clienti che eseguono l’aggiornamento da versioni precedenti possono continuare a utilizzarli nello stato corrente. Inoltre, i Componenti di base sono supportati anche se obsoleti. | Adobe consiglia di utilizzare i Componenti core per i progetti futuri. I siti esistenti possono rimanere invariati oppure utilizzare la [suite di strumenti di modernizzazione AEM](https://github.com/adobe/aem-modernize-tools) per eseguire il refactoring del sito in modo da utilizzare i Componenti core. |  |
 | Componenti (AEM Sites) | I componenti Importazione progettazione `/libs/wcm/designimporter/components` sono stati contrassegnati come obsoleti a partire dalla versione 6.5. Adobe non prevede di apportare ulteriori miglioramenti a tale implementazione dell’importazione progettazione. | Adobe prevede di fornire un’implementazione alternativa del caso d’uso nelle versioni future. |  |
 | Foundation | Framework di offload Granite. Adobe non prevede di apportare ulteriori miglioramenti al framework di offload introdotto in CQ 5.6.1 per esternalizzare l’elaborazione delle risorse. | Adobe sta lavorando a un framework di offload nativo per il cloud di nuova generazione. |  |
