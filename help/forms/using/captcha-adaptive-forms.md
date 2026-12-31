@@ -77,13 +77,13 @@ Gli utenti di AEM Forms possono utilizzare il servizio reCAPTCHA di Google per i
 
    1. Nel browser configurazioni, selezionare **[!UICONTROL Crea]**.
    1. Nella finestra di dialogo Crea configurazione, specifica un titolo per la cartella e abilita **[!UICONTROL Configurazioni cloud]**.
-   1. Seleziona **[!UICONTROL Crea]** per creare la cartella abilitata per le configurazioni del servizio cloud.
+   1. Select **[!UICONTROL Crea]** per creare la cartella abilitata per le configurazioni del servizio cloud.
 1. Configura il servizio cloud per reCAPTCHA Enterprise.
 
    1. Nell&#39;istanza Autore Experience Manager, vai a ![strumenti-1](assets/tools-1.png) > **[!UICONTROL Servizi cloud]**.
-   1. Selezionare **[!UICONTROL reCAPTCHA]**. Viene visualizzata la pagina Configurazioni. Seleziona il contenitore di configurazione creato nel passaggio precedente e seleziona **[!UICONTROL Crea]**.
-   1. Seleziona la versione come Enterprise reCAPTCHA e specifica Nome; ID progetto, Chiave sito e Chiave API (ottenuta nei passaggi 2 e 3) per il servizio Enterprise reCAPTCHA.
-   1. Selezionare il tipo di chiave. Il tipo di chiave deve essere uguale a quello configurato nel progetto cloud Google, ad esempio **Chiave sito di casella di controllo** o **Chiave sito basata su punteggio**.
+   1. Select **[!UICONTROL reCAPTCHA]**. Viene visualizzata la pagina Configurazioni. Select il contenitore di configurazione creato nel passaggio precedente e selezionare **[!UICONTROL Crea]**.
+   1. Versione di Select come organizzazione reCAPTCHA e specifica Nome; ID progetto, Chiave sito e Chiave API (ottenuta nei passaggi 2 e 3) per il servizio Enterprise reCAPTCHA.
+   1. Tipo di chiave Select, il tipo di chiave deve essere uguale alla chiave del sito configurata nel progetto cloud Google, ad esempio **Chiave del sito di checkbox** o **Chiave del sito basata su punteggio**.
    1. Specifica un punteggio di soglia nell&#39;intervallo 0-1 ([Fai clic per ulteriori informazioni sul punteggio](https://cloud.google.com/recaptcha-enterprise/docs/interpret-assessment#interpret_scores)). I punteggi superiori o uguali ai punteggi di soglia identificano l’interazione umana, altrimenti considerata interazione da bot.
 
       > Nota:
@@ -92,7 +92,7 @@ Gli utenti di AEM Forms possono utilizzare il servizio reCAPTCHA di Google per i
 
    1. Seleziona **[!UICONTROL Crea]** per creare la configurazione del servizio cloud.
 
-   1. Nella finestra di dialogo Modifica componente, specifica il nome, l’ID progetto, la chiave del sito e la chiave API (ottenuta nei passaggi 2 e 3), seleziona il tipo di chiave e immetti il punteggio di soglia. Seleziona **[!UICONTROL Salva impostazioni]**, quindi seleziona **[!UICONTROL OK]** per completare la configurazione.
+   1. Nella finestra di dialogo Modifica componente, specifica il nome, l’ID progetto, la chiave del sito e la chiave API (ottenuta nei passaggi 2 e 3), seleziona il tipo di chiave e immetti il punteggio di soglia. Select **[!UICONTROL Salva impostazioni]**, quindi seleziona **[!UICONTROL OK]** per completare la configurazione.
 
 Una volta abilitato, il servizio reCAPTCHA Enterprise è disponibile per l’utilizzo in moduli adattivi. Vedi [utilizzo del CAPTCHA nei moduli adattivi](#using-reCAPTCHA).
 
@@ -113,14 +113,14 @@ Una volta abilitato, il servizio reCAPTCHA Enterprise è disponibile per l’uti
 
    1. Nel browser configurazioni, selezionare **[!UICONTROL Crea]**.
    1. Nella finestra di dialogo Crea configurazione, specifica un titolo per la cartella e abilita **[!UICONTROL Configurazioni cloud]**.
-   1. Seleziona **[!UICONTROL Crea]** per creare la cartella abilitata per le configurazioni del servizio cloud.
+   1. Select **[!UICONTROL Crea]** per creare la cartella abilitata per le configurazioni del servizio cloud.
 
 1. Configura il servizio cloud per reCAPTCHA v2.
 
    1. Nell&#39;istanza Autore AEM, vai a ![strumenti-1](assets/tools-1.png) > **Servizi cloud**.
-   1. Selezionare **[!UICONTROL reCAPTCHA]**. Viene visualizzata la pagina Configurazioni. Seleziona il contenitore di configurazione creato nel passaggio precedente e seleziona **[!UICONTROL Crea]**.
-   1. Seleziona la versione come reCAPTCHA v2, specifica il nome, la chiave del sito e la chiave segreta per il servizio reCAPTCHA (ottenuti nel passaggio 1), quindi seleziona **[!UICONTROL Crea]** per creare la configurazione del servizio cloud.
-   1. Nella finestra di dialogo Modifica componente, specifica il sito e le chiavi segrete ottenuti nel passaggio 1. Seleziona **[!UICONTROL Salva impostazioni]**, quindi seleziona **OK** per completare la configurazione.
+   1. Select **[!UICONTROL reCAPTCHA]**. Viene visualizzata la pagina Configurazioni. Select il contenitore di configurazione creato nel passaggio precedente e selezionare **[!UICONTROL Crea]**.
+   1. Versione di Select come reCAPTCHA v2, specifica Nome, Chiave sito e Chiave segreta per il servizio reCAPTCHA (ottenuta nel passaggio 1) e seleziona **[!UICONTROL Crea]** per creare la configurazione del servizio cloud.
+   1. Nella finestra di dialogo Modifica componente, specifica il sito e le chiavi segrete ottenuti nel passaggio 1. Select **[!UICONTROL Salva impostazioni]**, quindi seleziona **OK** per completare la configurazione.
 
    Una volta configurato, il servizio reCAPTCHA è disponibile per l’utilizzo nei moduli adattivi. Per ulteriori informazioni, vedi [utilizzo del CAPTCHA nei moduli adattivi](#using-captcha).
 
@@ -147,10 +147,10 @@ Per utilizzare reCAPTCHA nei moduli adattivi:
    >
    >Il Captcha è sensibile al tempo e scade tra circa un minuto. Pertanto, si consiglia di inserire il componente Captcha subito prima del pulsante Invia nel modulo adattivo.
 
-1. Seleziona il componente Captcha aggiunto e seleziona ![cmppr](assets/cmppr.png) per modificarne le proprietà.
-1. Specificate un titolo per il widget CAPTCHA. Il valore predefinito è **Captcha**. Selezionare **Nascondi titolo** se non si desidera visualizzare il titolo.
+1. Select il componente Captcha aggiunto e seleziona ![cmppr](assets/cmppr.png) per modificarne le proprietà.
+1. Specificate un titolo per il widget CAPTCHA. Il valore predefinito è **Captcha**. Select **Nascondi titolo** se non vuoi che il titolo venga visualizzato.
 1. Dall&#39;elenco a discesa del servizio **Captcha**, selezionare **reCAPTCHA** per abilitare il servizio reCAPTCHA se è stato configurato come descritto nel servizio [reCAPTCHA da Google](#google-reCAPTCHA).
-1. Seleziona una configurazione dal menu a discesa Impostazioni.
+1. Select una configurazione dal menu a discesa Impostazioni.
 1. **Se la configurazione selezionata include la versione reCAPTCHA Enterprise**:
    1. È possibile selezionare la configurazione cloud reCAPTCHA con **tipo chiave** come **casella di controllo**. In tasto casella di controllo, digita il messaggio di errore personalizzato come messaggio in linea se la convalida captcha non riesce. È possibile selezionare le dimensioni come **[!UICONTROL Normale]** e **[!UICONTROL Compatta]**.
    1. È possibile selezionare la configurazione cloud reCAPTCHA con **tipo chiave** come **punteggio basato**. In chiave basata su punteggio, il messaggio di errore personalizzato viene visualizzato come messaggio a comparsa se la convalida captcha non riesce.
@@ -231,7 +231,7 @@ Per utilizzare reCAPTCHA nei moduli adattivi:
 
 
    **Se la configurazione selezionata include la versione reCAPTCHA v2**:
-   1. Selezionare la dimensione come **[!UICONTROL Normale]** o **[!UICONTROL Compatta]** per il widget reCAPTCHA. È inoltre possibile selezionare l&#39;opzione **[!UICONTROL Invisibile]** per visualizzare la richiesta CAPTCHA solo se è presente un&#39;attività sospetta. Il badge **protetto da reCAPTCHA**, visualizzato di seguito, viene visualizzato nei moduli protetti.
+   1. Select le dimensioni sono **[!UICONTROL Normal]** o **[!UICONTROL Compact]** per il widget reCAPTCHA. È inoltre possibile selezionare l&#39;opzione **[!UICONTROL Invisibile]** per visualizzare la richiesta CAPTCHA solo se è presente un&#39;attività sospetta. Il badge **protetto da reCAPTCHA**, visualizzato di seguito, viene visualizzato nei moduli protetti.
 
       ![Google protetto da badge reCAPTCHA](/help/forms/using/assets/google-recaptcha-v2.png)
 
@@ -246,11 +246,11 @@ Per utilizzare reCAPTCHA nei moduli adattivi:
 
 ### Mostrare o nascondere il componente CAPTCHA in base alle regole {#show-hide-captcha}
 
-Puoi scegliere di mostrare o nascondere il componente CAPTCHA in base alle regole applicate a un componente in un modulo adattivo. Selezionare il componente, selezionare ![modifica regole](assets/edit-rules-icon.svg) e selezionare **[!UICONTROL Crea]** per creare una regola. Per ulteriori informazioni sulla creazione di regole, vedere [Editor regole](rule-editor.md).
+Puoi scegliere di mostrare o nascondere il componente CAPTCHA in base alle regole applicate a un componente in un modulo adattivo. Select il componente, selezionare ![modifica regole](assets/edit-rules-icon.svg) e selezionare **[!UICONTROL Crea]** per creare una regola. Per ulteriori informazioni sulla creazione di regole, vedere [Editor regole](rule-editor.md).
 
 Ad esempio, il componente CAPTCHA deve essere visualizzato in un modulo adattivo solo se il campo Valore valuta nel modulo ha un valore superiore a 25000.
 
-Selezionare il campo **[!UICONTROL Valore valuta]** nel modulo e creare le regole seguenti:
+Select il campo **[!UICONTROL Valore valuta]** nel modulo e crea le regole seguenti:
 
 ![Mostra o nascondi regole](assets/rules-show-hide-captcha.png)
 
@@ -266,17 +266,17 @@ Selezionare il campo **[!UICONTROL Valore valuta]** nel modulo e creare le regol
 
 Per convalidare automaticamente un CAPTCHA quando si invia un modulo adattivo:
 
-1. Selezionare il componente CAPTCHA e selezionare ![cmppr](assets/configure-icon.svg) per visualizzare le proprietà del componente.
+1. Select il componente CAPTCHA e seleziona ![cmppr](assets/configure-icon.svg) per visualizzare le proprietà del componente.
 1. Nella sezione **[!UICONTROL Convalida CAPTCHA]**, seleziona **[!UICONTROL Convalida CAPTCHA all&#39;invio del modulo]**.
-1. Seleziona ![Fine](assets/save_icon.svg) per salvare le proprietà del componente.
+1. Select ![Fine](assets/save_icon.svg) per salvare le proprietà del componente.
 
 #### Convalida CAPTCHA per azioni e condizioni dell’utente {#validate-captcha-user-action}
 
 Per convalidare un CAPTCHA in base a condizioni e azioni dell’utente:
 
-1. Selezionare il componente CAPTCHA e selezionare ![cmppr](assets/configure-icon.svg) per visualizzare le proprietà del componente.
+1. Select il componente CAPTCHA e seleziona ![cmppr](assets/configure-icon.svg) per visualizzare le proprietà del componente.
 1. Nella sezione **[!UICONTROL Convalida CAPTCHA]**, selezionare **[!UICONTROL Convalida CAPTCHA per un&#39;azione utente]**.
-1. Seleziona ![Fine](assets/save_icon.svg) per salvare le proprietà del componente.
+1. Select ![Fine](assets/save_icon.svg) per salvare le proprietà del componente.
 
    >[!NOTE]
    >
@@ -306,7 +306,7 @@ L&#39;esempio indica che l&#39;API `ValidateCAPTCHA` convalida il CAPTCHA nel mo
 Per utilizzare l&#39;API `ValidateCAPTCHA` per convalidare il CAPTCHA tramite un&#39;azione di invio personalizzata, eseguire la procedura seguente:
 
 1. Aggiungere lo script che include l&#39;API `ValidateCAPTCHA` all&#39;azione di invio personalizzata. Per ulteriori informazioni sulle azioni di invio personalizzate, vedere [Creare un&#39;azione di invio personalizzata per Forms adattivo](custom-submit-action-form.md).
-1. Seleziona il nome dell&#39;azione di invio personalizzata dall&#39;elenco a discesa **[!UICONTROL Azione di invio]** nelle proprietà **[!UICONTROL Invio]** di un modulo adattivo.
+1. Select il nome dell&#39;azione di invio personalizzata dall&#39;elenco a discesa **[!UICONTROL Azione di invio]** nelle proprietà **[!UICONTROL Invio]** di un modulo adattivo.
 1. Seleziona **[!UICONTROL Invia]**. Il CAPTCHA viene convalidato in base alle condizioni definite nell&#39;API `ValidateCAPTCHA` dell&#39;azione di invio personalizzata.
 
 **Opzione 2: utilizzare l&#39;API ValidateCAPTCHA [!DNL Experience Manager Forms] per convalidare CAPTCHA in un&#39;azione utente prima di inviare il modulo**

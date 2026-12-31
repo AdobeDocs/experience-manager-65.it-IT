@@ -63,7 +63,7 @@ Per integrare AEM Forms con il servizio hCaptcha®, effettua le seguenti operazi
 1. Configura i servizi cloud:
    1. Nell&#39;istanza Autore AEM, vai a ![tools-1](assets/tools-1.png) > **[!UICONTROL Cloud Services]** e fai clic su **[!UICONTROL hCaptcha®]**.
       ![hCaptcha® nell&#39;interfaccia utente](assets/hcaptcha-in-ui.png)
-   1. Seleziona un Contenitore di configurazione, creato o aggiornato, come descritto nella sezione precedente. Seleziona **[!UICONTROL Crea]**.
+   1. Select un Contenitore di configurazione, creato o aggiornato, come descritto nella sezione precedente. Seleziona **[!UICONTROL Crea]**.
       ![Configurazione hCaptcha®](assets/config-hcaptcha.png)
    1. Specifica **[!UICONTROL Titolo]**, <!--**[!UICONTROL Name]**--> **[!UICONTROL Chiave sito]** e **[!UICONTROL Chiave segreta]** per il servizio hCaptcha® [ottenuti nel prerequisito](#prerequisite).
    1. Fai clic su **[!UICONTROL Crea]**.
@@ -79,24 +79,24 @@ Per integrare AEM Forms con il servizio hCaptcha®, effettua le seguenti operazi
 
 1. Apri il tuo ambiente AEM Forms.
 1. Vai a **[!UICONTROL Forms]** > **[!UICONTROL Forms e documenti]**.
-1. Selezionare un modulo adattivo e fare clic su **[!UICONTROL Proprietà]**.
+1. Select un modulo adattivo e fare clic su **[!UICONTROL Proprietà]**.
 1. In **[!UICONTROL Contenitore configurazione]**, selezionare il Contenitore configurazione che contiene la configurazione cloud che connette AEM Forms con hCaptcha.
 1. Fai clic su **[!UICONTROL Salva e chiudi]**.
 
    Se non disponi di un contenitore di configurazione per hCaptcha, consulta la sezione [Connettere l&#39;ambiente AEM Forms con hCaptcha®](#configure-hcaptcha-steps-to-configure-hcaptcha) per scoprire come creare un contenitore di configurazione.
 
-   ![Seleziona contenitore configurazione](/help/forms/using/assets/captcha-properties.png)
+   ![Contenitore configurazione Select](/help/forms/using/assets/captcha-properties.png)
 
-1. Seleziona un modulo adattivo e fai clic su **[!UICONTROL Modifica]** per aprire il modulo nell&#39;editor.
+1. Select un modulo adattivo e fare clic su **[!UICONTROL Modifica]** per aprire il modulo nell&#39;editor.
 1. Dal browser componenti, trascina il componente **[!UICONTROL Captcha]** nel modulo adattivo.
-1. Selezionare il componente **[!UICONTROL Captcha]** e fare clic su proprietà ![icona Proprietà](assets/configure-icon.svg) per aprire la finestra di dialogo delle proprietà. Specifica le seguenti proprietà:
+1. Select il componente **[!UICONTROL Captcha]** e fai clic su proprietà ![icona Proprietà](assets/configure-icon.svg) per aprire la finestra di dialogo delle proprietà. Specifica le seguenti proprietà:
 
    ![hCaptcha® v1](assets/config-hcaptcha-v1-img.png)
 
    * **[!UICONTROL Titolo]:** Specifica il titolo del componente Captcha.
    * **[!UICONTROL Messaggio di convalida]:** Fornisci un messaggio di convalida per la convalida Captcha all&#39;invio del modulo o a un&#39;azione dell&#39;utente.
-   * **[!UICONTROL Servizio Captcha]:** Seleziona il servizio CAPTCHA per l&#39;invio del modulo, qui selezioni hCaptcha®.
-   * **[!UICONTROL Impostazioni di configurazione]:** Seleziona la configurazione cloud configurata per hCaptcha®.
+   * **[!UICONTROL Servizio Captcha]:** Select il servizio CAPTCHA per l&#39;invio del modulo. Selezionare hCaptcha®.
+   * **[!UICONTROL Impostazioni di configurazione]:** Select Configurazione cloud configurata per hCaptcha®.
      >[!NOTE]
      >Puoi avere più configurazioni cloud nell’ambiente per uno scopo simile. Quindi, scegli il servizio con attenzione. Se non è elencato alcun servizio, consulta [Connettere l&#39;ambiente AEM Forms con hCaptcha®](#connect-your-forms-environment-with-hcaptcha-service) per scoprire come creare un Cloud Service che colleghi l&#39;ambiente AEM Forms con il servizio hCaptcha®.
 
