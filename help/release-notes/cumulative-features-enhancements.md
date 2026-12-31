@@ -25,7 +25,7 @@ role_v2:
     internal-label: Developer
 source-git-commit: 7b45d6cdf417d693fd0b9ae095129d115550166a
 workflow-type: tm+mt
-source-wordcount: '3287'
+source-wordcount: '3308'
 ht-degree: 7%
 ---
 # Funzioni principali e miglioramenti cumulativi
